@@ -1,0 +1,3018 @@
+{
+ "intro": [
+  "Moverse es la mejor «medicina» para el cerebro: el cardio hace producir **BDNF**, una especie de abono para las neuronas, sobre todo las de la memoria. También mejora el sueño, el ánimo y ayuda a adelgazar con suavidad.",
+  {
+   "note": "Las recomendaciones de la Organización Mundial de la Salud para adultos: **de 150 a 300 minutos por semana de actividad moderada** (caminar rápido: puedes hablar pero no cantar) **o de 75 a 150 minutos de actividad intensa** (solo puedes decir unas pocas palabras), **más 2 sesiones de fuerza**. Y estar sentado el menor tiempo posible. Pero **cada minuto cuenta**: 10 minutos ya es mejor que nada.",
+   "titre": "¿Cuánto?"
+  },
+  "Elige tu nivel aquí abajo. Cada nivel tiene su semana tipo y sus sesiones con **temporizador sonoro**: solo tienes que escuchar los pitidos."
+ ],
+ "securite": [
+  "Antes de empezar un deporte intenso, **pide consejo a tu médico** si tienes más de 40-45 años y no te movías, si tienes un problema de corazón, de tensión, de diabetes, de espalda o de articulaciones, o un peso elevado.",
+  "**Para inmediatamente** y llama a urgencias (**112**) en caso de dolor en el pecho, falta de aire anormal, palpitaciones, malestar o mareo.",
+  "Dolor que baja por la pierna, o más fuerte al día siguiente: reduce, haz una pausa y háblalo con un profesional.",
+  "Nada de esfuerzo intenso en las 2 h antes de acostarte. Bebe agua antes, durante y después."
+ ],
+ "niveaux": [
+  {
+   "id": "reprise",
+   "em": "🐢",
+   "nom": "Vuelta suave",
+   "pour": "Casi no te mueves, tienes un peso elevado, dolor de espalda o de rodillas, o vuelves después de una lesión.",
+   "resume": "caminar tranquilo de 10 a 30 min",
+   "texte": [
+    "Aquí **no se corre ni se salta**. Se camina a paso tranquilo: tienes que poder **hablar sin quedarte sin aliento**. Cada día eliges el plan que va con tu forma.",
+    {
+     "table": {
+      "head": [
+       "Plan",
+       "Para qué día",
+       "Lo que haces"
+      ],
+      "rows": [
+       [
+        "**Plan suave**",
+        "Día en que el cuerpo tira",
+        "2 paseos cortos de 10 min (mañana y tarde), en llano"
+       ],
+       [
+        "**Plan normal**",
+        "Día corriente",
+        "De 25 a 30 minutos de una vez"
+       ],
+       [
+        "**Plan en forma**",
+        "Día en que te sientes bien",
+        "De 35 a 40 minutos, con una pausa sentado si hace falta"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Pasa al nivel Principiante cuando camines 30 minutos sin dolor, 5 días por semana, desde hace 3 semanas (y con el visto bueno de tu médico o fisio si tienes algún problema de salud).",
+     "titre": "¿Cuándo pasar al nivel siguiente?"
+    }
+   ],
+   "semaine": {
+    "head": [
+     "Semanas",
+     "Objetivo"
+    ],
+    "rows": [
+     [
+      "Semana 1",
+      "4 salidas, el plan que sea"
+     ],
+     [
+      "Semana 2",
+      "5 salidas"
+     ],
+     [
+      "Semanas 3 y 4",
+      "5 salidas, al menos 1 «en forma»"
+     ],
+     [
+      "Después",
+      "Alarga poco a poco, o pasa al nivel Principiante"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Caminata suave guiada",
+     "duree": "20 min",
+     "texte": [
+      "El temporizador te recuerda mantener un paso tranquilo y erguirte.",
+      {
+       "exo": "marche"
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       120,
+       "Caminar despacio para empezar",
+       "marche"
+      ],
+      [
+       "slow",
+       240,
+       "Caminar tranquilo, puedes hablar",
+       "marche"
+      ],
+      [
+       "fast",
+       60,
+       "Un poco más rápido si te sientes bien (siempre sin ahogarte)"
+      ],
+      [
+       "slow",
+       240,
+       "Caminar tranquilo, puedes hablar",
+       "marche"
+      ],
+      [
+       "fast",
+       60,
+       "Un poco más rápido si te sientes bien (siempre sin ahogarte)"
+      ],
+      [
+       "slow",
+       240,
+       "Caminar tranquilo, puedes hablar",
+       "marche"
+      ],
+      [
+       "fast",
+       60,
+       "Un poco más rápido si te sientes bien (siempre sin ahogarte)"
+      ],
+      [
+       "cool",
+       120,
+       "Reduce poco a poco"
+      ]
+     ]
+    },
+    {
+     "nom": "Fuerza en silla",
+     "duree": "10 min",
+     "texte": [
+      "Toca cada ejercicio para ver **el dibujo del movimiento** y los errores que hay que evitar:",
+      {
+       "steps": [
+        {
+         "t": "**Levantarse de la silla**: levantarse y volver a sentarse despacio, sin las manos si es posible.",
+         "exo": "lever-chaise"
+        },
+        {
+         "t": "**Flexiones contra la pared**: manos en la pared, brazos estirados, dobla los codos.",
+         "exo": "pompes-mur"
+        },
+        {
+         "t": "**Elevaciones de puntillas**, agarrándote a una silla.",
+         "exo": "pointes-pieds"
+        },
+        {
+         "t": "**Elevación de rodillas sentado**: sentado, sube una rodilla y luego la otra.",
+         "exo": "lever-genoux-assis"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       120,
+       "Calentamiento: caminar en el sitio, rotaciones de brazos y de tobillos"
+      ],
+      [
+       "fast",
+       30,
+       "Levantarse de la silla · ronda 1/2",
+       "lever-chaise"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Flexiones contra la pared · ronda 1/2",
+       "pompes-mur"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Puntillas · ronda 1/2",
+       "pointes-pieds"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Rodillas sentado · ronda 1/2",
+       "lever-genoux-assis"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Levantarse de la silla · ronda 2/2",
+       "lever-chaise"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Flexiones contra la pared · ronda 2/2",
+       "pompes-mur"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Puntillas · ronda 2/2",
+       "pointes-pieds"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Rodillas sentado · ronda 2/2",
+       "lever-genoux-assis"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "cool",
+       60,
+       "Vuelta a la calma y estiramientos"
+      ]
+     ]
+    },
+    {
+     "nom": "Moverse sentado (oficina o sofá)",
+     "duree": "5 min",
+     "texte": [
+      "Rotaciones de hombros, muñecas y tobillos, estirar una pierna y luego la otra, alargar la espalda. Para hacerlo cada hora."
+     ],
+     "phases": [
+      [
+       "warm",
+       60,
+       "Rotaciones de hombros hacia atrás",
+       "rotations-bras"
+      ],
+      [
+       "slow",
+       60,
+       "Estira una pierna y luego la otra"
+      ],
+      [
+       "slow",
+       60,
+       "Rotaciones de tobillos y muñecas"
+      ],
+      [
+       "slow",
+       60,
+       "Crece, estira los brazos hacia el techo"
+      ],
+      [
+       "cool",
+       60,
+       "Respira despacio, suelta"
+      ]
+     ]
+    }
+   ],
+   "liens": [
+    "mangerbouger",
+    "geocaching"
+   ]
+  },
+  {
+   "id": "debutant",
+   "em": "🌱",
+   "nom": "Principiante",
+   "pour": "Caminas sin problema y quieres empezar a moverte de verdad.",
+   "resume": "15 min alternando rápido y lento",
+   "texte": [
+    "La sesión de 15 minutos no es un deporte concreto: es una **forma de moverse**. Alternas **rápido** (solo puedes decir unas pocas palabras) y **lento** (te recuperas). Elige una opción y quédate con ella:",
+    {
+     "table": {
+      "head": [
+       "Opción",
+       "Rápido",
+       "Lento"
+      ],
+      "rows": [
+       [
+        "**Fuera**",
+        "Caminar muy rápido o trotar un poco",
+        "Caminar"
+       ],
+       [
+        "**En casa, sin material**",
+        "Elevaciones de rodillas, sentadillas, saltos de tijera (cambiando)",
+        "Caminar en el sitio"
+       ],
+       [
+        "**Escaleras**",
+        "Subir rápido (agárrate a la barandilla)",
+        "Bajar tranquilamente"
+       ],
+       [
+        "**Bici**",
+        "Pedalear fuerte",
+        "Pedalear suave"
+       ]
+      ]
+     }
+    },
+    "Por qué bastan 15 minutos: 15 min intensos, 5 días por semana = 75 min, el mínimo recomendado de esfuerzo intenso."
+   ],
+   "semaine": {
+    "head": [
+     "Día",
+     "Sesión"
+    ],
+    "rows": [
+     [
+      "Lunes",
+      "Rápido / lento 15 min"
+     ],
+     [
+      "Martes",
+      "Caminar 30 min"
+     ],
+     [
+      "Miércoles",
+      "Rápido / lento 15 min + fuerza principiante"
+     ],
+     [
+      "Jueves",
+      "Descanso o paseo"
+     ],
+     [
+      "Viernes",
+      "Rápido / lento 15 min"
+     ],
+     [
+      "Sábado",
+      "Actividad por placer (bici, baile, piscina…)"
+     ],
+     [
+      "Domingo",
+      "Descanso"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Rápido / lento principiante",
+     "duree": "15 min",
+     "texte": [
+      "30 segundos rápido, 1 minuto 30 lento, 5 vueltas."
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Calentamiento: camina rápido, mueve los brazos"
+      ],
+      [
+       "fast",
+       30,
+       "RÁPIDO: solo puedes decir unas pocas palabras · vuelta 1/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lento: camina, respira, recupérate · vuelta 1/5"
+      ],
+      [
+       "fast",
+       30,
+       "RÁPIDO: solo puedes decir unas pocas palabras · vuelta 2/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lento: camina, respira, recupérate · vuelta 2/5"
+      ],
+      [
+       "fast",
+       30,
+       "RÁPIDO: solo puedes decir unas pocas palabras · vuelta 3/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lento: camina, respira, recupérate · vuelta 3/5"
+      ],
+      [
+       "fast",
+       30,
+       "RÁPIDO: solo puedes decir unas pocas palabras · vuelta 4/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lento: camina, respira, recupérate · vuelta 4/5"
+      ],
+      [
+       "fast",
+       30,
+       "RÁPIDO: solo puedes decir unas pocas palabras · vuelta 5/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lento: camina, respira, recupérate · vuelta 5/5"
+      ],
+      [
+       "cool",
+       120,
+       "Vuelta a la calma: camina despacio y luego estírate"
+      ]
+     ]
+    },
+    {
+     "nom": "Fuerza principiante",
+     "duree": "10 min",
+     "texte": [
+      "Toca cada ejercicio para ver **el dibujo del movimiento** y los errores que hay que evitar:",
+      {
+       "steps": [
+        {
+         "t": "**Sentadillas** (o levantarse de la silla): 10.",
+         "exo": "squat"
+        },
+        {
+         "t": "**Flexiones** de rodillas o contra una mesa: de 5 a 10.",
+         "exo": "pompes-genoux"
+        },
+        {
+         "t": "**Plancha** sobre los antebrazos y las rodillas: 20 s.",
+         "exo": "gainage"
+        },
+        {
+         "t": "**Puente de glúteos**: tumbado, sube la pelvis: 10.",
+         "exo": "pont-fessier"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Calentamiento: caminar en el sitio, rotaciones de brazos y de tobillos"
+      ],
+      [
+       "fast",
+       30,
+       "Sentadillas · ronda 1/2",
+       "squat"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Flexiones de rodillas · ronda 1/2",
+       "pompes-genoux"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Plancha · ronda 1/2",
+       "gainage"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Puente de glúteos · ronda 1/2",
+       "pont-fessier"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Sentadillas · ronda 2/2",
+       "squat"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Flexiones de rodillas · ronda 2/2",
+       "pompes-genoux"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Plancha · ronda 2/2",
+       "gainage"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       30,
+       "Puente de glúteos · ronda 2/2",
+       "pont-fessier"
+      ],
+      [
+       "rest",
+       30,
+       "Descansa, respira"
+      ],
+      [
+       "cool",
+       120,
+       "Vuelta a la calma y estiramientos"
+      ]
+     ]
+    }
+   ],
+   "liens": [
+    "mangerbouger"
+   ]
+  },
+  {
+   "id": "intermediaire",
+   "em": "🔥",
+   "nom": "Intermedio",
+   "pour": "Ya haces 15 min rápido / lento sin dificultad desde hace 3 semanas.",
+   "resume": "1 min rápido / 1 min lento + fuerza 2 veces",
+   "texte": [
+    "Pasamos a **1 minuto rápido / 1 minuto lento**, y 2 sesiones de fuerza por semana. Puedes alargar a 20-25 minutos y añadir una salida larga tranquila el fin de semana."
+   ],
+   "semaine": {
+    "head": [
+     "Día",
+     "Sesión"
+    ],
+    "rows": [
+     [
+      "Lunes",
+      "Rápido / lento 1/1 (15-20 min)"
+     ],
+     [
+      "Martes",
+      "Fuerza intermedia"
+     ],
+     [
+      "Miércoles",
+      "Salida tranquila 30-40 min"
+     ],
+     [
+      "Jueves",
+      "Rápido / lento 1/1"
+     ],
+     [
+      "Viernes",
+      "Fuerza intermedia"
+     ],
+     [
+      "Sábado",
+      "Salida larga tranquila (45-60 min) o actividad por placer"
+     ],
+     [
+      "Domingo",
+      "Descanso"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Rápido / lento normal",
+     "duree": "15 min",
+     "texte": [
+      "1 minuto rápido, 1 minuto lento, 5 vueltas."
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Calentamiento: camina rápido, mueve los brazos"
+      ],
+      [
+       "fast",
+       60,
+       "RÁPIDO · vuelta 1/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lento, recupérate · vuelta 1/5"
+      ],
+      [
+       "fast",
+       60,
+       "RÁPIDO · vuelta 2/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lento, recupérate · vuelta 2/5"
+      ],
+      [
+       "fast",
+       60,
+       "RÁPIDO · vuelta 3/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lento, recupérate · vuelta 3/5"
+      ],
+      [
+       "fast",
+       60,
+       "RÁPIDO · vuelta 4/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lento, recupérate · vuelta 4/5"
+      ],
+      [
+       "fast",
+       60,
+       "RÁPIDO · vuelta 5/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lento, recupérate · vuelta 5/5"
+      ],
+      [
+       "cool",
+       120,
+       "Vuelta a la calma: camina despacio y luego estírate"
+      ]
+     ]
+    },
+    {
+     "nom": "Fuerza intermedia",
+     "duree": "15 min",
+     "texte": [
+      "Toca cada ejercicio para ver **el dibujo del movimiento** y los errores que evitar:",
+      {
+       "steps": [
+        {
+         "t": "**Sentadillas**: 15.",
+         "exo": "squat"
+        },
+        {
+         "t": "**Flexiones** (sobre los pies o las rodillas): 10.",
+         "exo": "pompes"
+        },
+        {
+         "t": "**Zancadas alternas**: 10 por pierna.",
+         "exo": "fentes"
+        },
+        {
+         "t": "**Plancha**: 30 s.",
+         "exo": "gainage"
+        },
+        {
+         "t": "**Superman**: tumbado boca abajo, levanta brazos y piernas: 10.",
+         "exo": "superman"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Calentamiento: marcha en el sitio, rotaciones de brazos y tobillos"
+      ],
+      [
+       "fast",
+       40,
+       "Sentadillas · ronda 1/3",
+       "squat"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Flexiones · ronda 1/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Zancadas alternas · ronda 1/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Plancha · ronda 1/3",
+       "gainage"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Superman · ronda 1/3",
+       "superman"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Sentadillas · ronda 2/3",
+       "squat"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Flexiones · ronda 2/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Zancadas alternas · ronda 2/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Plancha · ronda 2/3",
+       "gainage"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Superman · ronda 2/3",
+       "superman"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Sentadillas · ronda 3/3",
+       "squat"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Flexiones · ronda 3/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Zancadas alternas · ronda 3/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Plancha · ronda 3/3",
+       "gainage"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Superman · ronda 3/3",
+       "superman"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "cool",
+       120,
+       "Vuelta a la calma y estiramientos"
+      ]
+     ]
+    }
+   ],
+   "liens": [
+    "mangerbouger"
+   ]
+  },
+  {
+   "id": "confirme",
+   "em": "🏆",
+   "nom": "Avanzado",
+   "pour": "Haces deporte con regularidad desde hace varios meses, sin problemas de salud.",
+   "resume": "intervalos 30/30 o Tabata + fuerza",
+   "texte": [
+    "En el nivel avanzado, jugamos con la **intensidad**: intervalos cortos (30 s / 30 s), Tabata (20 s a tope / 10 s de descanso) y una fuerza más completa. Guarda al menos 1 día de descanso total por semana: el cuerpo progresa durante la recuperación.",
+    {
+     "warn": "El Tabata es muy intenso: solo si no tienes ningún problema de corazón y después de un buen calentamiento.",
+     "titre": "Atención"
+    }
+   ],
+   "semaine": {
+    "head": [
+     "Día",
+     "Sesión"
+    ],
+    "rows": [
+     [
+      "Lunes",
+      "Intervalos 30/30 (20 min)"
+     ],
+     [
+      "Martes",
+      "Fuerza avanzada"
+     ],
+     [
+      "Miércoles",
+      "Resistencia tranquila 45 min"
+     ],
+     [
+      "Jueves",
+      "Tabata + plancha"
+     ],
+     [
+      "Viernes",
+      "Fuerza avanzada"
+     ],
+     [
+      "Sábado",
+      "Salida larga o deporte en equipo"
+     ],
+     [
+      "Domingo",
+      "Descanso, estiramientos, yoga suave"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Intervalos 30/30",
+     "duree": "20 min",
+     "texte": [
+      "30 s muy rápido, 30 s lento, 12 vueltas."
+     ],
+     "phases": [
+      [
+       "warm",
+       300,
+       "Calentamiento: camina rápido, mueve los brazos"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 1/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 1/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 2/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 2/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 3/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 3/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 4/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 4/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 5/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 5/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 6/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 6/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 7/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 7/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 8/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 8/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 9/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 9/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 10/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 10/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 11/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 11/12"
+      ],
+      [
+       "fast",
+       30,
+       "A TOPE (pero con control) · vuelta 12/12"
+      ],
+      [
+       "slow",
+       30,
+       "Recupera caminando · vuelta 12/12"
+      ],
+      [
+       "cool",
+       180,
+       "Vuelta a la calma: camina despacio y luego estírate"
+      ]
+     ]
+    },
+    {
+     "nom": "Tabata",
+     "duree": "14 min",
+     "texte": [
+      "8 × (20 s a tope / 10 s de descanso), después de un buen calentamiento. Burpees, sentadillas con salto, rodillas arriba…"
+     ],
+     "phases": [
+      [
+       "warm",
+       300,
+       "Calentamiento completo: trote suave, rodillas arriba, rotaciones",
+       "montees-genoux"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 1/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 1/8"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 2/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 2/8"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 3/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 3/8"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 4/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 4/8"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 5/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 5/8"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 6/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 6/8"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 7/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 7/8"
+      ],
+      [
+       "fast",
+       20,
+       "¡A TOPE! · vuelta 8/8"
+      ],
+      [
+       "slow",
+       10,
+       "Descanso · vuelta 8/8"
+      ],
+      [
+       "cool",
+       300,
+       "Vuelta a la calma 5 min: camina, estírate"
+      ]
+     ]
+    },
+    {
+     "nom": "Fuerza avanzada",
+     "duree": "20 min",
+     "texte": [
+      "Toca cada ejercicio para ver **el dibujo del movimiento** y los errores que evitar:",
+      {
+       "steps": [
+        {
+         "t": "**Sentadillas con salto** o sentadillas con peso: 15.",
+         "exo": "squat-saute"
+        },
+        {
+         "t": "**Flexiones**: 15.",
+         "exo": "pompes"
+        },
+        {
+         "t": "**Zancadas con salto** o zancadas hacia atrás: 10 por pierna.",
+         "exo": "fentes"
+        },
+        {
+         "t": "**Plancha lateral**: 30 s por lado.",
+         "exo": "gainage-lateral"
+        },
+        {
+         "t": "**Burpees**: 8.",
+         "exo": "burpees"
+        },
+        {
+         "t": "**Escaladores**: 30 s.",
+         "exo": "mountain-climbers"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       300,
+       "Calentamiento: marcha en el sitio, rotaciones de brazos y tobillos"
+      ],
+      [
+       "fast",
+       40,
+       "Sentadillas con salto · ronda 1/3",
+       "squat-saute"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Flexiones · ronda 1/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Zancadas · ronda 1/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Plancha lateral · ronda 1/3",
+       "gainage-lateral"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Burpees · ronda 1/3",
+       "burpees"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Escaladores · ronda 1/3",
+       "mountain-climbers"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Sentadillas con salto · ronda 2/3",
+       "squat-saute"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Flexiones · ronda 2/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Zancadas · ronda 2/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Plancha lateral · ronda 2/3",
+       "gainage-lateral"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Burpees · ronda 2/3",
+       "burpees"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Escaladores · ronda 2/3",
+       "mountain-climbers"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Sentadillas con salto · ronda 3/3",
+       "squat-saute"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Flexiones · ronda 3/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Zancadas · ronda 3/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Plancha lateral · ronda 3/3",
+       "gainage-lateral"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Burpees · ronda 3/3",
+       "burpees"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "fast",
+       40,
+       "Escaladores · ronda 3/3",
+       "mountain-climbers"
+      ],
+      [
+       "rest",
+       20,
+       "Descansa, respira"
+      ],
+      [
+       "cool",
+       180,
+       "Vuelta a la calma y estiramientos"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "em": "🚶",
+   "titre": "Moverse durante el día, sin esfuerzo",
+   "texte": [
+    {
+     "ul": [
+      "Levántate y da unos pasos cada 30 a 45 minutos sentado (pon un temporizador).",
+      "Sube por las escaleras en vez del ascensor, al menos 1 o 2 pisos.",
+      "Bájate del autobús una parada antes.",
+      "Camina 10 minutos después de comer: es excelente para el azúcar en sangre.",
+      "Habla por teléfono caminando.",
+      "Objetivo podómetro: supera tu media de la semana anterior, poco a poco (de 7000 a 10 000 pasos al día está muy bien)."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🎈",
+   "titre": "Ideas para no aburrirse",
+   "texte": [
+    {
+     "ul": [
+      "**Geocaching**: una app gratuita de búsqueda del tesoro. Hay miles de cajitas escondidas cerca de tu casa.",
+      "**Un camino nuevo cada semana**: un barrio, la orilla de un río, un pueblo cercano.",
+      "**El paseo grabado**: 10 segundos por salida, una pequeña película al cabo de un mes.",
+      "**Pódcast o audiolibro** mientras caminas: el tiempo pasa el doble de rápido.",
+      "**Baila** en tu salón con 3 canciones.",
+      "Marcha nórdica, bici estática, natación, aquagym, qi gong, taichí, yoga suave, senderismo en grupo."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🔥",
+   "titre": "El calentamiento (¡siempre!)",
+   "texte": [
+    {
+     "steps": [
+      {
+       "t": "2 min de **caminar rápido** o marcha en el sitio.",
+       "exo": "marche"
+      },
+      {
+       "t": "**Rotaciones**: tobillos, rodillas, caderas, hombros, cuello (con suavidad).",
+       "exo": "rotations-bras"
+      },
+      {
+       "t": "Unas cuantas **rodillas arriba** y **talones a los glúteos** lentos.",
+       "exo": "montees-genoux"
+      },
+      "Sube el ritmo poco a poco."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🧘",
+   "titre": "Los estiramientos después del esfuerzo",
+   "texte": [
+    "Con suavidad, sin tirones, de 20 a 30 segundos cada uno, respirando:",
+    {
+     "steps": [
+      {
+       "t": "**Gemelos**, contra una pared.",
+       "exo": "etirement-mollet"
+      },
+      {
+       "t": "**Parte delantera del muslo**: agarra el pie por detrás, apoyándote en algo.",
+       "exo": "etirement-cuisse"
+      },
+      {
+       "t": "**Parte trasera del muslo**: talón en un escalón, inclínate un poco, espalda recta.",
+       "exo": "etirement-ischio"
+      },
+      {
+       "t": "**Espalda**: a cuatro patas, espalda redonda y luego arqueada, 5 veces.",
+       "exo": "chat-vache"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🧠",
+   "titre": "Por qué el deporte te hace más listo",
+   "texte": [
+    "El cardio aumenta el flujo de sangre al cerebro y la producción de **BDNF**, que ayuda a crear nuevas neuronas en el hipocampo (la zona de la memoria). Una sola sesión ya mejora el ánimo y la atención durante 1 o 2 horas. Con los meses, el hipocampo puede incluso crecer.",
+    "La fuerza, por su parte, mejora el sueño, la glucemia y protege las articulaciones."
+   ]
+  },
+  {
+   "em": "🛑",
+   "titre": "Cuándo parar",
+   "texte": [
+    {
+     "ul": [
+      "Dolor en el pecho, mareo, falta de aire anormal, palpitaciones: **para y llama al 112**.",
+      "Dolor articular fuerte o que baja por la pierna: para, descansa y consulta al médico si dura.",
+      "Agujetas leves al día siguiente: es normal, un paseo tranquilo las alivia.",
+      "Cansancio enorme, mal sueño varios días: quizá te pasas, tómate 2 días de descanso."
+     ]
+    }
+   ]
+  }
+ ],
+ "liens": [
+  "oms-activite",
+  "mangerbouger",
+  "ted-sport",
+  "geocaching"
+ ],
+ "exos": [
+  {
+   "id": "jumping-jacks",
+   "nom": "Saltos de tijera",
+   "resume": "Saltar abriendo brazos y piernas, como una estrella.",
+   "legendes": [
+    "Pies juntos, brazos a los lados",
+    "Salta: piernas abiertas, brazos arriba"
+   ],
+   "etapes": [
+    "De pie, pies juntos, brazos a lo largo del cuerpo.",
+    "Pequeño salto: abres las piernas y subes los brazos por encima de la cabeza, por los lados.",
+    "Pequeño salto: vuelves a pies juntos, brazos a lo largo del cuerpo.",
+    "Repite, a tu ritmo."
+   ],
+   "erreurs": [
+    "Caer sobre los talones con las piernas rígidas: aterriza suave sobre la parte delantera del pie, rodillas un poco flexionadas.",
+    "Saltar demasiado alto: bastan unos centímetros."
+   ],
+   "respire": "Respira con normalidad, no contengas la respiración.",
+   "facile": "**Sin saltar**: abre una pierna hacia un lado subiendo los brazos, vuelve, y luego la otra pierna.",
+   "dur": "Más rápido, o 1 minuto sin parar.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        58,
+        92
+       ],
+       "vers": [
+        46,
+        92
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        62,
+        92
+       ],
+       "vers": [
+        74,
+        92
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        44,
+        92
+       ],
+       "vers": [
+        54,
+        92
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        76,
+        92
+       ],
+       "vers": [
+        66,
+        92
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  },
+  {
+   "id": "squat",
+   "nom": "Sentadilla",
+   "resume": "Como sentarse en una silla invisible y volver a levantarse.",
+   "legendes": [
+    "De pie, brazos al frente",
+    "Glúteos atrás, como para sentarse"
+   ],
+   "etapes": [
+    "De pie, pies separados al ancho de los hombros, puntas un poco hacia fuera.",
+    "Estira los brazos al frente para el equilibrio.",
+    "Baja llevando **los glúteos hacia atrás**, como para sentarte en una silla.",
+    "Baja hasta donde te resulte cómodo (como máximo, muslos paralelos al suelo).",
+    "Sube empujando con los talones."
+   ],
+   "erreurs": [
+    "**Las rodillas que se van hacia dentro**: deben seguir la línea de los pies.",
+    "**La espalda redonda**: pecho orgulloso, mirada al frente.",
+    "**Los talones que se levantan**: todo el pie queda apoyado."
+   ],
+   "respire": "Inspira al bajar, suelta el aire al subir.",
+   "facile": "Haz el **levantarse de la silla**: una silla de verdad detrás, te sientas y te levantas.",
+   "dur": "Baja más despacio (3 segundos), o haz sentadillas con salto.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        50,
+        95
+       ],
+       "vers": [
+        70,
+        95
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        70,
+        30
+       ],
+       "vers": [
+        88,
+        30
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        52,
+        62
+       ],
+       "vers": [
+        38,
+        64
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        40,
+        64
+       ],
+       "vers": [
+        70,
+        66
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        40,
+        70
+       ],
+       "vers": [
+        40,
+        50
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lever-chaise",
+   "nom": "Levantarse de la silla",
+   "resume": "Levantarse y volver a sentarse, sin manos si se puede. La sentadilla más fácil.",
+   "legendes": [
+    "Sentado, brazos cruzados",
+    "De pie, sin ayudarte con las manos"
+   ],
+   "etapes": [
+    "Sentado en el borde de una silla estable (contra una pared), pies apoyados.",
+    "Cruza los brazos sobre el pecho.",
+    "Inclínate un poco hacia delante y levántate empujando con las piernas.",
+    "Vuelve a sentarte **despacio**, sin dejarte caer."
+   ],
+   "erreurs": [
+    "Dejarse caer en la silla: controla la bajada.",
+    "Una silla con ruedas: ¡nunca!"
+   ],
+   "respire": "Suelta el aire al levantarte.",
+   "facile": "Ayúdate con las manos en los muslos o en los reposabrazos.",
+   "dur": "Roza la silla sin sentarte y vuelve a subir.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        78,
+        60
+       ],
+       "vers": [
+        78,
+        40
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        40,
+        40
+       ],
+       "vers": [
+        40,
+        58
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompes-mur",
+   "nom": "Flexiones contra la pared",
+   "resume": "La flexión más suave, para empezar.",
+   "legendes": [
+    "Manos en la pared, brazos estirados",
+    "Dobla los codos, acércate a la pared"
+   ],
+   "etapes": [
+    "Frente a una pared, a un paso largo de distancia.",
+    "Manos planas en la pared, a la altura de los hombros.",
+    "Dobla los codos para acercar la cara a la pared. El cuerpo se mantiene recto, como una tabla.",
+    "Empuja para volver con los brazos estirados."
+   ],
+   "erreurs": [
+    "Los glúteos hacia atrás: todo el cuerpo queda alineado.",
+    "Los codos muy abiertos: van un poco hacia atrás, no hacia los lados."
+   ],
+   "respire": "Inspira al bajar, suelta el aire al empujar.",
+   "facile": "Acércate más a la pared.",
+   "dur": "Aleja un poco los pies, y luego pasa a flexiones en una mesa o de rodillas.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        40,
+        95
+       ],
+       "vers": [
+        100,
+        95
+       ]
+      },
+      {
+       "a": "txt",
+       "at": [
+        62,
+        90
+       ],
+       "s": "1 pas",
+       "size": 10
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        80,
+        50
+       ],
+       "vers": [
+        70,
+        58
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompes-genoux",
+   "nom": "Flexiones de rodillas",
+   "resume": "Entre la flexión en la pared y la flexión completa.",
+   "legendes": [
+    "Rodillas en el suelo, brazos estirados",
+    "Baja el pecho hacia el suelo"
+   ],
+   "etapes": [
+    "A cuatro patas, luego adelanta las manos: rodillas en el suelo, pies en el aire.",
+    "Manos bajo los hombros, un poco más abiertas.",
+    "El cuerpo forma una línea recta **de las rodillas a la cabeza**.",
+    "Dobla los codos para bajar el pecho hacia el suelo y luego empuja."
+   ],
+   "erreurs": [
+    "Los glúteos en alto o la barriga que cae: aprieta el abdomen.",
+    "La cabeza que cae hacia el suelo: mira un poco por delante de las manos."
+   ],
+   "respire": "Inspira al bajar, suelta el aire al empujar.",
+   "facile": "Flexiones contra una mesa o contra la pared.",
+   "dur": "Las flexiones completas, sobre los pies.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "g1",
+       "vers": "hd",
+       "dy": -3
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  },
+  {
+   "id": "pompes",
+   "nom": "Flexiones",
+   "resume": "La flexión clásica, sobre los pies.",
+   "legendes": [
+    "Cuerpo recto, brazos estirados",
+    "Baja manteniendo el cuerpo recto"
+   ],
+   "etapes": [
+    "Manos en el suelo bajo los hombros, pies detrás.",
+    "El cuerpo está recto como una tabla, de los talones a la cabeza.",
+    "Baja el pecho cerca del suelo doblando los codos.",
+    "Empuja para subir."
+   ],
+   "erreurs": [
+    "La espalda que se hunde o los glúteos en alto.",
+    "Los codos a 90° hacia los lados: mantenlos un poco pegados al cuerpo."
+   ],
+   "respire": "Inspira al bajar, suelta el aire al empujar.",
+   "facile": "Flexiones de rodillas.",
+   "dur": "Baja en 3 segundos, o con los pies sobre un escalón.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "f1",
+       "vers": "hd",
+       "dy": -4
+      }
+     ]
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        90,
+        90
+       ],
+       "vers": [
+        90,
+        70
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gainage",
+   "nom": "Plancha",
+   "resume": "Aguantar inmóvil, recto como una tabla, sobre los antebrazos.",
+   "legendes": [
+    "Versión fácil: de rodillas",
+    "Versión normal: sobre los pies, espalda plana"
+   ],
+   "etapes": [
+    "Antebrazos en el suelo, codos bajo los hombros.",
+    "De rodillas (fácil) o de puntillas.",
+    "Aprieta el abdomen y los glúteos: tu cuerpo forma una línea recta.",
+    "Aguanta de 20 a 30 segundos respirando."
+   ],
+   "erreurs": [
+    "**Los glúteos muy altos** o **la espalda arqueada** (dolor de espalda): el cuerpo queda plano como una mesa.",
+    "**Contener la respiración**: respira con calma."
+   ],
+   "respire": "Respira con normalidad, por la nariz.",
+   "facile": "De rodillas, o solo 10 segundos.",
+   "dur": "Aguanta más tiempo, o levanta un pie.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "c1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "f1",
+       "vers": "n",
+       "dy": -6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        40,
+        60
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pont-fessier",
+   "nom": "Puente de glúteos",
+   "resume": "Tumbado boca arriba, subir la pelvis. Excelente para la espalda.",
+   "legendes": [
+    "Tumbado, rodillas dobladas",
+    "Sube la pelvis"
+   ],
+   "etapes": [
+    "Tumbado boca arriba, rodillas dobladas, pies apoyados cerca de los glúteos.",
+    "Brazos a lo largo del cuerpo.",
+    "Aprieta los glúteos y sube la pelvis hasta formar una línea de los hombros a las rodillas.",
+    "Aguanta 2 segundos y luego baja despacio."
+   ],
+   "erreurs": [
+    "Subir demasiado arqueando la espalda: para en la línea recta.",
+    "Empujar con la nuca: el peso está en los hombros y los pies."
+   ],
+   "respire": "Suelta el aire al subir.",
+   "facile": "Sube menos.",
+   "dur": "Una pierna estirada en el aire.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "n",
+       "vers": "g1",
+       "dy": -4
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        54,
+        74
+       ],
+       "vers": [
+        54,
+        86
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fentes",
+   "nom": "Zancadas",
+   "resume": "Un paso largo hacia delante y bajamos la rodilla de atrás.",
+   "legendes": [
+    "De pie, manos en las caderas",
+    "Paso largo, rodilla de atrás hacia el suelo"
+   ],
+   "etapes": [
+    "De pie, manos en las caderas.",
+    "Da un paso largo hacia delante.",
+    "Baja la rodilla de atrás hacia el suelo, sin apoyarla. El tronco se mantiene recto.",
+    "Empuja con la pierna de delante para volver. Cambia de pierna."
+   ],
+   "erreurs": [
+    "La rodilla de delante que pasa mucho más allá de los dedos del pie.",
+    "El tronco que se inclina hacia delante."
+   ],
+   "respire": "Suelta el aire al subir.",
+   "facile": "Da pasos más cortos, agarrándote a una silla.",
+   "dur": "Zancadas hacia atrás, o zancadas con salto.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        66,
+        92
+       ],
+       "vers": [
+        84,
+        92
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "g1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        76,
+        80
+       ],
+       "vers": [
+        62,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "montees-genoux",
+   "nom": "Rodillas arriba",
+   "resume": "Correr en el sitio subiendo las rodillas.",
+   "legendes": [
+    "Rodilla derecha arriba",
+    "Rodilla izquierda arriba"
+   ],
+   "etapes": [
+    "De pie, sube una rodilla a la altura de la cadera.",
+    "Bájala y sube la otra, balanceando los brazos como al correr.",
+    "Ve a tu ritmo: rápido para el cardio, despacio para calentar."
+   ],
+   "erreurs": [
+    "Inclinarse hacia atrás: mantente recto.",
+    "Caer con fuerza: mantente ligero sobre la parte delantera del pie."
+   ],
+   "respire": "Respira con regularidad.",
+   "facile": "**Marcha en el sitio** subiendo un poco las rodillas, sin saltar.",
+   "dur": "Más rápido, más alto.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        60,
+        50
+       ],
+       "vers": [
+        86,
+        50
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0
+    }
+   ]
+  },
+  {
+   "id": "marche",
+   "nom": "Caminar activo (caminar a buen paso)",
+   "resume": "Caminar un poco más rápido de lo habitual, con la espalda recta, dejando que los brazos se muevan.",
+   "legendes": [
+    "Pierna derecha y brazo izquierdo delante",
+    "Y luego al revés"
+   ],
+   "etapes": [
+    {
+     "t": "**Mantente erguido.**",
+     "x": "Imagina un hilo atado a lo alto de tu cabeza que tira suavemente hacia el cielo. Los hombros bajan, relajados."
+    },
+    {
+     "t": "**Mira al frente**, no a tus pies ni al móvil.",
+     "x": "Fija un punto a unos diez metros. La espalda se endereza sola."
+    },
+    {
+     "t": "**Deja que los brazos se muevan**, como cuando caminas rápido.",
+     "x": "Cuando la pierna derecha avanza, avanza el brazo izquierdo, y al revés. Es natural: no fuerces nada."
+    },
+    "**Apoya primero el talón**, y luego el resto del pie.",
+    "**La velocidad adecuada**: puedes hablar, pero no cantar."
+   ],
+   "erreurs": [
+    "Caminar con la espalda redonda mirándose los pies.",
+    "Empezar demasiado rápido: tienes que poder hablar."
+   ],
+   "respire": "Respira con normalidad, por la nariz y por la boca.",
+   "facile": "Paseos cortos de 10 minutos.",
+   "dur": "Acelera 1 minuto de cada 3.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fil"
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "tete",
+     "n": [
+      {
+       "a": "regard",
+       "dx": 34
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        70,
+        48
+       ],
+       "vers": [
+        78,
+        44
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        52,
+        49
+       ],
+       "vers": [
+        46,
+        52
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f2",
+       "r": 5
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        70,
+        12
+       ],
+       "s": "bla bla 💬",
+       "size": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talons-fesses",
+   "nom": "Talones a los glúteos",
+   "resume": "Correr en el sitio llevando los talones hacia los glúteos.",
+   "legendes": [
+    "Talón izquierdo a los glúteos",
+    "Talón derecho a los glúteos"
+   ],
+   "etapes": [
+    "De pie, lleva un talón hacia los glúteos.",
+    "Bájalo y haz el otro, a tu ritmo.",
+    "Brazos doblados, se balancean como al correr."
+   ],
+   "erreurs": [
+    "Arquear la espalda: mantén el abdomen apretado."
+   ],
+   "respire": "Respira con regularidad.",
+   "facile": "Sin saltar, un talón tras otro, agarrándote a una silla.",
+   "dur": "Más rápido.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    }
+   ]
+  },
+  {
+   "id": "pointes-pieds",
+   "nom": "Elevaciones de talones",
+   "resume": "Fortalecer los gemelos y el equilibrio, apoyándote en una silla.",
+   "legendes": [
+    "Pies apoyados, mano en la silla",
+    "Sube de puntillas"
+   ],
+   "etapes": [
+    "De pie, una mano en el respaldo de una silla.",
+    "Sube de puntillas lo más alto posible.",
+    "Baja despacio."
+   ],
+   "erreurs": [
+    "Bajar de golpe: controla."
+   ],
+   "respire": "Suelta el aire al subir.",
+   "facile": "Elevaciones pequeñas.",
+   "dur": "Sobre un solo pie.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        68,
+        96
+       ],
+       "vers": [
+        68,
+        84
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        44,
+        74
+       ],
+       "vers": [
+        44,
+        86
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "superman",
+   "nom": "Superman",
+   "resume": "Tumbado boca abajo, levantar brazos y piernas. Fortalece la espalda.",
+   "legendes": [
+    "Tumbado boca abajo",
+    "Levanta brazos y piernas a la vez"
+   ],
+   "etapes": [
+    "Tumbado boca abajo, brazos estirados al frente.",
+    "Levanta a la vez los brazos, el pecho y las piernas unos centímetros.",
+    "Aguanta 2 segundos y baja."
+   ],
+   "erreurs": [
+    "Subir demasiado o levantar la cabeza: mira al suelo.",
+    "Hacerse daño en la espalda: si duele, para."
+   ],
+   "respire": "Suelta el aire al subir.",
+   "facile": "Levanta solo los brazos, y luego solo las piernas.",
+   "dur": "Aguanta 5 segundos.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        104,
+        86
+       ],
+       "vers": [
+        106,
+        74
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        22,
+        90
+       ],
+       "vers": [
+        20,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        40,
+        66
+       ],
+       "s": "2 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gainage-lateral",
+   "nom": "Plancha lateral",
+   "resume": "La plancha de lado.",
+   "legendes": [
+    "Fácil: sobre la rodilla",
+    "Normal: sobre los pies"
+   ],
+   "etapes": [
+    "Tumbado de lado, codo bajo el hombro.",
+    "Sube la pelvis: el cuerpo forma una línea recta.",
+    "La otra mano en la cadera. Aguanta y cambia de lado."
+   ],
+   "erreurs": [
+    "La pelvis que cae."
+   ],
+   "respire": "Respira con normalidad.",
+   "facile": "De rodillas.",
+   "dur": "Levanta la pierna de arriba.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "c1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "f1",
+       "vers": "n",
+       "dy": -6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        30,
+        58
+       ],
+       "s": "de l'autre côté ↺",
+       "size": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "burpees",
+   "nom": "Burpees",
+   "resume": "Agachado, plancha, salto: el ejercicio completo (nivel avanzado).",
+   "legendes": [
+    "Agachado, manos en el suelo",
+    "Pies atrás: la plancha",
+    "Salta, brazos arriba"
+   ],
+   "etapes": [
+    "Agáchate, manos en el suelo.",
+    "Lanza los pies hacia atrás: estás en plancha.",
+    "Vuelve a llevar los pies hacia las manos.",
+    "Salta subiendo los brazos."
+   ],
+   "erreurs": [
+    "La espalda que se hunde en la plancha.",
+    "Ir demasiado rápido y perder la técnica."
+   ],
+   "respire": "Suelta el aire al saltar.",
+   "facile": "Sin salto y sin plancha: agachado, de pie.",
+   "dur": "Añade una flexión en la plancha.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0
+    },
+    {
+     "i": 2
+    }
+   ]
+  },
+  {
+   "id": "mountain-climbers",
+   "nom": "Escaladores",
+   "resume": "En plancha, llevar las rodillas al pecho, como si escalaras.",
+   "legendes": [
+    "Una rodilla al pecho",
+    "Cambia de pierna"
+   ],
+   "etapes": [
+    "Posición de plancha, brazos estirados.",
+    "Lleva una rodilla al pecho y vuelve a apoyarla.",
+    "Alterna las piernas, cada vez más rápido."
+   ],
+   "erreurs": [
+    "Los glúteos en alto."
+   ],
+   "respire": "Respira con regularidad.",
+   "facile": "Despacio, o con las manos en un escalón.",
+   "dur": "Más rápido.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        52,
+        88
+       ],
+       "vers": [
+        64,
+        88
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  },
+  {
+   "id": "squat-saute",
+   "nom": "Sentadillas con salto",
+   "resume": "Una sentadilla seguida de un salto (nivel avanzado).",
+   "legendes": [
+    "Baja en sentadilla",
+    "Salta y aterriza suave"
+   ],
+   "etapes": [
+    "Baja en sentadilla.",
+    "Salta lo más alto posible subiendo los brazos.",
+    "Aterriza suave, rodillas dobladas, y encadena."
+   ],
+   "erreurs": [
+    "Aterrizar con las piernas rectas: rodillas dobladas, siempre."
+   ],
+   "respire": "Suelta el aire al saltar.",
+   "facile": "Sentadillas normales.",
+   "dur": "Más rápido.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        40,
+        80
+       ],
+       "vers": [
+        40,
+        50
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "pieds"
+    }
+   ]
+  },
+  {
+   "id": "rotations-bras",
+   "nom": "Círculos de brazos",
+   "resume": "Círculos con los brazos estirados, para despertar los hombros.",
+   "legendes": [
+    "Brazos estirados a los lados",
+    "Las manos suben…",
+    "…y luego bajan: un círculo"
+   ],
+   "etapes": [
+    "De pie, brazos estirados a los lados.",
+    "Haz 10 círculos pequeños hacia delante y luego 10 hacia atrás.",
+    "Luego círculos grandes."
+   ],
+   "erreurs": [
+    "Subir los hombros hacia las orejas."
+   ],
+   "respire": "Respira con calma.",
+   "facile": "Un brazo cada vez.",
+   "dur": "Más grandes, más lentos.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 0
+    }
+   ]
+  },
+  {
+   "id": "lever-genoux-assis",
+   "nom": "Elevación de rodillas sentado",
+   "resume": "Para moverse incluso sentado.",
+   "legendes": [
+    "Sentado, espalda recta",
+    "Sube una rodilla"
+   ],
+   "etapes": [
+    "Sentado en el borde de una silla, espalda recta.",
+    "Sube una rodilla hacia el pecho, bájala y luego la otra."
+   ],
+   "erreurs": [
+    "Hundirse en la silla."
+   ],
+   "respire": "Suelta el aire al subir.",
+   "facile": "Sube un poco menos.",
+   "dur": "Aguanta 2 segundos arriba.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "buste"
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        60,
+        64
+       ],
+       "vers": [
+        64,
+        50
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etirement-mollet",
+   "nom": "Estiramiento de gemelos",
+   "resume": "Contra una pared, la pierna de atrás estirada.",
+   "legendes": [
+    "Talón de atrás en el suelo, empuja la pared"
+   ],
+   "etapes": [
+    "Frente a una pared, con las manos en ella.",
+    "Una pierna atrás, estirada, talón en el suelo.",
+    "Dobla la pierna de delante hasta notar el estiramiento en el gemelo de atrás.",
+    "De 20 a 30 segundos, y cambia."
+   ],
+   "erreurs": [
+    "Levantar el talón de atrás.",
+    "Dar tirones."
+   ],
+   "respire": "Respira despacio.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f1",
+       "r": 5
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "g2",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        12,
+        40
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etirement-cuisse",
+   "nom": "Estiramiento de la parte delantera del muslo",
+   "resume": "Agarrarse el pie por detrás.",
+   "legendes": [
+    "Agarra tu pie, apóyate en la silla"
+   ],
+   "etapes": [
+    "De pie, apóyate en una silla.",
+    "Agarra tu pie por detrás y lleva el talón hacia el glúteo.",
+    "Rodillas juntas. De 20 a 30 segundos, y cambia."
+   ],
+   "erreurs": [
+    "Arquear la espalda: aprieta un poco el abdomen."
+   ],
+   "respire": "Respira despacio.",
+   "facile": "Usa una toalla alrededor del pie si no llegas.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "rond",
+       "at": "m2",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        12,
+        40
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etirement-ischio",
+   "nom": "Estiramiento de la parte trasera del muslo",
+   "resume": "El talón en un escalón, nos inclinamos un poco.",
+   "legendes": [
+    "Talón en el escalón, espalda recta"
+   ],
+   "etapes": [
+    "Apoya un talón en un escalón, pierna estirada.",
+    "Inclínate un poco hacia delante, **espalda recta**.",
+    "De 20 a 30 segundos, y cambia."
+   ],
+   "erreurs": [
+    "Redondear la espalda para llegar más lejos."
+   ],
+   "respire": "Respira despacio.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f2",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "p",
+       "vers": "n",
+       "dy": -6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        12,
+        40
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat-vache",
+   "nom": "El gato y la vaca",
+   "resume": "A cuatro patas, espalda redonda y luego arqueada. Alivia la espalda.",
+   "legendes": [
+    "Espalda redonda (el gato)",
+    "Espalda arqueada (la vaca)"
+   ],
+   "etapes": [
+    "A cuatro patas, manos bajo los hombros, rodillas bajo las caderas.",
+    "Redondea la espalda hacia el techo metiendo la cabeza (el gato).",
+    "Luego arquea suavemente la espalda levantando la cabeza (la vaca).",
+    "De 5 a 10 veces, despacio."
+   ],
+   "erreurs": [
+    "Forzar: es un movimiento suave."
+   ],
+   "respire": "Suelta el aire al redondear la espalda, inspira al arquearla.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        64,
+        40
+       ],
+       "vers": [
+        64,
+        30
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        64,
+        72
+       ],
+       "vers": [
+        64,
+        82
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  }
+ ]
+}

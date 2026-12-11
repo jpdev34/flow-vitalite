@@ -1,0 +1,1104 @@
+{
+  "intro": [
+    "Your brain is not fixed: it changes all your life depending on what you make it do. That's **neuroplasticity**. Here you'll find exercises to do right in the app and more than 40 techniques explained step by step.",
+    {
+      "note": "**Flow** (or \"flow state\") is that moment when you're so absorbed in what you're doing that you forget time. The researcher Mihaly Csikszentmihalyi studied it for 40 years. Good news: you can create the conditions for it to happen more often.",
+      "titre": "What is Flow?"
+    }
+  ],
+  "fin": [
+    {
+      "links": [
+        "ted-flow",
+        "yt-flow",
+        "humanbenchmark",
+        "brainworkshop",
+        "pomofocus"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "flow",
+      "porte": "cerveau",
+      "em": "🌊",
+      "nom": "Getting into Flow",
+      "texte": "The conditions, the ritual, the work block"
+    },
+    {
+      "id": "attention",
+      "porte": "cerveau",
+      "em": "🎯",
+      "nom": "Focus and attention",
+      "texte": "Keeping your attention and bringing it back"
+    },
+    {
+      "id": "memoire",
+      "porte": "cerveau",
+      "em": "🏛️",
+      "nom": "Memory",
+      "texte": "The methods of memory champions"
+    },
+    {
+      "id": "apprendre",
+      "porte": "cerveau",
+      "em": "📚",
+      "nom": "Learning and revising",
+      "texte": "Remember for a long time, really understand"
+    },
+    {
+      "id": "plasticite",
+      "porte": "cerveau",
+      "em": "🤹",
+      "nom": "Developing your brain",
+      "texte": "Brain challenges, novelty, long projects"
+    },
+    {
+      "id": "habitudes",
+      "porte": "cerveau",
+      "em": "🔗",
+      "nom": "Habits and motivation",
+      "texte": "Doing without thinking, handling distractions"
+    },
+    {
+      "id": "energie",
+      "porte": "cerveau",
+      "em": "🔋",
+      "nom": "Brain energy",
+      "texte": "Water, caffeine, light, breaks, naps"
+    },
+    {
+      "id": "calme",
+      "porte": "cerveau",
+      "em": "🧘",
+      "nom": "Calm and meditation",
+      "texte": "Stress, mindfulness, relaxation"
+    }
+  ],
+  "liste": [
+    {
+      "id": "defi-flow",
+      "cat": "flow",
+      "em": "🧭",
+      "titre": "The 4 Flow conditions (FACE)",
+      "resume": "Before each task, check 4 things. Their first letters spell **FACE**: easy to remember!",
+      "duree": "30 s",
+      "moment": "Before working",
+      "preuve": 3,
+      "etapes": [
+        "__F__it the difficulty: the task should be a little above your level, neither too easy (boredom) nor too hard (anxiety).",
+        "__A__way with distractions: phone in another room, tabs closed, notifications off.",
+        "__C__lear, precise goal: not \"work on my English\", but \"learn the 20 words of lesson 4\".",
+        "__E__arly feedback: a way to know straight away if you're making progress (a score, a ticked box, a stopwatch)."
+      ],
+      "pourquoi": "Research on Flow shows it appears when challenge and skills are balanced, with a clear goal and immediate feedback. When one of these conditions is missing, the mind looks elsewhere.",
+      "plus": [
+        {
+          "note": "If you're bored: make the task harder (timer, constraint). If you're anxious: cut it into smaller pieces.",
+          "titre": "Fine-tuning"
+        }
+      ],
+      "liens": [
+        "ted-flow",
+        "yt-flow"
+      ]
+    },
+    {
+      "id": "rituel",
+      "cat": "flow",
+      "em": "🔑",
+      "titre": "The start-up ritual",
+      "resume": "The same actions, in the same order, before each session: your focus switch.",
+      "duree": "1 min",
+      "moment": "Before the session",
+      "preuve": 3,
+      "etapes": [
+        {
+          "t": "Put your **phone on airplane mode in another room**.",
+          "x": "Not on the table, not in your pocket: even switched off, seeing it is enough to grab part of your attention."
+        },
+        {
+          "t": "Get a **glass of water** and keep it beside you.",
+          "x": "A brain that lacks water, even a little, focuses less well."
+        },
+        {
+          "t": "Start a **30-minute timer**.",
+          "x": "You know when it stops: it's easier to stay focused to the end.",
+          "outil": "minuteur"
+        },
+        {
+          "t": "Say your **key phrase**: \"**Ports open, I'm connecting.**\"",
+          "x": "Always the same phrase, at the same moment. After 2 to 3 weeks, it's enough to put your brain in work mode."
+        }
+      ],
+      "pourquoi": "The brain learns by association (conditioning). After 2 to 3 weeks, the ritual alone is enough to put your brain in work mode, with no willpower needed.",
+      "outil": "rituel"
+    },
+    {
+      "id": "booster",
+      "cat": "flow",
+      "em": "⚡",
+      "titre": "The physical booster",
+      "resume": "2 minutes of movement to wake up the brain before working.",
+      "duree": "2 min",
+      "moment": "Before the session",
+      "preuve": 3,
+      "etapes": [
+        {
+          "t": "**20 jumping jacks** (or 20 knee raises if your knees are fragile).",
+          "exo": "jumping-jacks",
+          "x": "Jumps on the spot: you spread your legs and raise your arms above your head, then come back with feet together, arms by your sides."
+        },
+        {
+          "t": "**10 squats** (or 10 sit-to-stands from a chair).",
+          "exo": "squat",
+          "x": "As if you were going to sit on a chair behind you: bottom back, back straight, then come back up."
+        },
+        {
+          "t": "**10 arm circles** in each direction.",
+          "exo": "rotations-bras",
+          "x": "Arms out to the sides, make small circles, then big ones."
+        },
+        {
+          "t": "**3 slow breaths.** You should feel a little warm, without being out of breath.",
+          "respi": "soupir"
+        }
+      ],
+      "pourquoi": "More blood to the brain, a little noradrenaline and dopamine: the chemical messengers of alertness and motivation.",
+      "attention": "Knee or back pain: replace the jumps with brisk walking on the spot."
+    },
+    {
+      "id": "bloc25",
+      "cat": "flow",
+      "em": "⏳",
+      "titre": "The 25-minute block",
+      "resume": "One task, one goal, no interruptions. Flow's playground.",
+      "duree": "25 min",
+      "moment": "Session",
+      "preuve": 3,
+      "outil": "bloc",
+      "etapes": [
+        "Write the precise goal of your block.",
+        "Do your start-up ritual.",
+        "Start the timer and do **only** this task.",
+        "A distracting idea? Write it on the parking list and come back.",
+        "At the end: a 5-minute **active** break (walk, stretch, drink), no phone."
+      ],
+      "pourquoi": "It often takes 10 to 15 minutes to get through the \"struggle phase\" and into Flow. Every interruption resets the counter. The block protects that time.",
+      "plus": [
+        {
+          "p": "When 25 minutes become easy: move to the **double block** (2 × 25 min with a 5-min break), then to blocks of 45 to 90 minutes."
+        }
+      ],
+      "liens": [
+        "pomofocus"
+      ]
+    },
+    {
+      "id": "phase-lutte",
+      "cat": "flow",
+      "em": "🧗",
+      "titre": "Getting through the struggle phase",
+      "resume": "The start is hard? That's normal, and it's the entrance to Flow.",
+      "duree": "10 min",
+      "moment": "Start of a task",
+      "preuve": 2,
+      "etapes": [
+        "Know that the first 10 minutes are often unpleasant: restlessness, urge to check your phone.",
+        "Tell yourself: \"This is the struggle, which means I'm almost there.\"",
+        "Start with the easiest part to get going.",
+        "Hold on for 10 minutes before judging whether \"it works today\"."
+      ],
+      "pourquoi": "Flow often follows a cycle: struggle, release, Flow, recovery. Those who give up during the struggle never reach the rest."
+    },
+    {
+      "id": "ancre",
+      "cat": "flow",
+      "em": "⚓",
+      "titre": "The Flow anchor",
+      "resume": "An always-identical trigger (sound, drink, place) linked to your focus.",
+      "duree": "1 min",
+      "moment": "Before the session",
+      "preuve": 2,
+      "etapes": [
+        "Choose ONE trigger: the same playlist without lyrics, the same tea, the same corner of the table.",
+        "Use it **only** for focused work.",
+        "Link it to your ritual for 2 to 3 weeks."
+      ],
+      "pourquoi": "The brain links places, sounds and smells to states. Over time, the trigger starts the state by itself."
+    },
+    {
+      "id": "chronotype",
+      "cat": "flow",
+      "em": "🕐",
+      "titre": "Find your peak time",
+      "resume": "Do difficult tasks when your brain is most awake.",
+      "duree": "3 days",
+      "moment": "Day",
+      "preuve": 3,
+      "etapes": [
+        "For 3 days, note your energy from 1 to 5 every 2 hours.",
+        "Spot your 2 best time slots.",
+        "Keep them for tasks that need focus. Put the rest (emails, tidying) in the dips."
+      ],
+      "pourquoi": "Everyone has their own clock (chronotype): some are morning people, others evening people. Working against the current takes much more effort."
+    },
+    {
+      "id": "monotache",
+      "cat": "attention",
+      "em": "1️⃣",
+      "titre": "Single-tasking",
+      "resume": "One thing at a time. \"Multitasking\" is a tiring illusion.",
+      "duree": "all day",
+      "moment": "Day",
+      "preuve": 4,
+      "etapes": [
+        "Close everything that isn't used for the current task (tabs, apps).",
+        "Finish one step before starting another.",
+        "Group small tasks (emails, messages) at 2 or 3 moments in the day."
+      ],
+      "pourquoi": "The brain can't do two thinking tasks at the same time: it jumps from one to the other. Each jump costs time and leaves \"attention residue\" on the previous task."
+    },
+    {
+      "id": "parking",
+      "cat": "attention",
+      "em": "🅿️",
+      "titre": "The parking list",
+      "resume": "A sheet to park distracting ideas instead of following them.",
+      "duree": "while working",
+      "moment": "Session",
+      "preuve": 3,
+      "outil": "bloc",
+      "etapes": [
+        "Put a sheet beside you (or use the list in the Flow block timer).",
+        "An idea comes up (\"call the garage\"): write it in 3 words.",
+        "Go straight back to your task.",
+        "At the end of the block, reread the list: what could wait?"
+      ],
+      "pourquoi": "An unfinished task stays active in your head (the Zeigarnik effect). Writing it down reassures the brain: the idea is saved, it can let go."
+    },
+    {
+      "id": "pointfixe",
+      "cat": "attention",
+      "em": "⚫",
+      "titre": "The fixed point",
+      "resume": "Staring at a point and coming back each time the mind wanders: the attention \"muscle\".",
+      "duree": "4 to 8 min",
+      "moment": "Session",
+      "preuve": 3,
+      "outil": "pointfixe",
+      "etapes": [
+        "Stare at a point (in the app or a black dot on a sheet 1 m away).",
+        "Each time your mind wanders: a tick (or the button), then come back.",
+        "Count the wanderings. The goal isn't zero: it's coming back faster."
+      ],
+      "pourquoi": "Noticing you've drifted and bringing your attention back is exactly the skill that's missing when you \"can't focus\"."
+    },
+    {
+      "id": "surfer-envie",
+      "cat": "attention",
+      "em": "🏄",
+      "titre": "Surfing the urge to get distracted",
+      "resume": "Watching the urge to switch off like a wave, without giving in.",
+      "duree": "15 min",
+      "moment": "Session",
+      "preuve": 3,
+      "etapes": [
+        "Work for 15 minutes on a real task.",
+        "An urge to check your phone comes up? Make a tick on a sheet.",
+        "Don't fight, don't obey: watch the urge rise, then fall (often in under a minute).",
+        "At the end, note what distracted you most and why."
+      ],
+      "pourquoi": "An urge is a wave: it rises, peaks, then falls. Each time you let it pass without giving in, it gets weaker the next time. This technique comes from addiction therapies."
+    },
+    {
+      "id": "si-alors",
+      "cat": "attention",
+      "em": "🔀",
+      "titre": "\"If… then…\" plans",
+      "resume": "Planning your response to distractions in advance.",
+      "duree": "5 min",
+      "moment": "Once",
+      "preuve": 4,
+      "etapes": [
+        "List your 5 most frequent distractions.",
+        "For each one, write a ready-made response: \"**If** my phone buzzes, **then** I finish my sentence and carry on.\"",
+        "\"**If** I want to snack while working, **then** I drink a glass of water.\"",
+        "Reread them before each session for a week."
+      ],
+      "pourquoi": "It's one of the best-proven techniques in psychology (\"implementation intentions\"): the brain no longer has to decide in the moment, the response is automatic."
+    },
+    {
+      "id": "lecture-active",
+      "cat": "attention",
+      "em": "📖",
+      "titre": "Active reading",
+      "resume": "Reading without \"switching off\": skim, question, read, recite, review.",
+      "duree": "20 min",
+      "moment": "Session",
+      "preuve": 3,
+      "etapes": [
+        "**Skim** the text for 1 minute: headings, words in bold, pictures.",
+        "Write **3 questions** the text should answer.",
+        "**Read** to find the answers.",
+        "**Recite** the answers without looking.",
+        "**Review** the next day by answering the 3 questions."
+      ],
+      "pourquoi": "Reading with questions gives your attention a goal. Reciting is active recall: the most effective method for remembering."
+    },
+    {
+      "id": "ecoute",
+      "cat": "attention",
+      "em": "🎧",
+      "titre": "Selective listening",
+      "resume": "Training auditory attention with a podcast.",
+      "duree": "10 min",
+      "moment": "Session",
+      "preuve": 2,
+      "etapes": [
+        "Choose a 10-minute podcast.",
+        "Choose a specific word (for example \"but\" or \"so\").",
+        "Count each time it's said, while following the meaning.",
+        "Then summarise the podcast in 5 lines."
+      ],
+      "pourquoi": "You train two things at once: filtering a detail and keeping the overall meaning. That's what the brain does in a noisy conversation."
+    },
+    {
+      "id": "schulte",
+      "cat": "attention",
+      "em": "🔢",
+      "titre": "The Schulte table",
+      "resume": "A grid of numbers (or letters) placed at random. You find them in order, eyes fixed on the centre. It trains peripheral vision, focus and reading speed.",
+      "duree": "2 min 30",
+      "moment": "Warm-up",
+      "preuve": 1,
+      "outil": "schulte",
+      "etapes": [
+        "**Stare at the centre** of the grid.",
+        "**Find them in order**, from 1 to 25, as fast as possible.",
+        "**Use the corner of your eye**: don't scan the grid.",
+        "**Change grid** every time (the app does it for you) so you don't memorise where the numbers are.",
+        "Progression: 5 × 5, then backwards (end → 1), then letters, then 6 × 6."
+      ],
+      "pourquoi": "Created by the German psychiatrist Walter Schulte to measure attention. It wakes up attention in 2 minutes and gives a simple number to track your progress. It won't make you \"smarter\" on its own: it's a warm-up and a measurement.",
+      "liens": [
+        "yt-schulte-fr",
+        "yt-schulte"
+      ]
+    },
+    {
+      "id": "stroop",
+      "cat": "attention",
+      "em": "🎨",
+      "titre": "The Stroop effect",
+      "resume": "Saying the ink colour, not the word: training the brain's \"brake\".",
+      "duree": "3 min",
+      "moment": "Warm-up",
+      "preuve": 1,
+      "outil": "stroop",
+      "etapes": [
+        "Warm-up: coloured XXXX.",
+        "Conflict: colour names written in another colour.",
+        "Reversed: read the word, ignoring the colour.",
+        "Mixed (advanced): every other card, colour then word."
+      ],
+      "pourquoi": "Reading is automatic: it takes effort to stop it. That effort is inhibitory control, the ability to ignore what isn't important. Effect discovered by John Ridley Stroop in 1935."
+    },
+    {
+      "id": "nback",
+      "cat": "attention",
+      "em": "🔁",
+      "titre": "The N-back",
+      "resume": "Comparing each letter with the one N letters ago: working memory at full power.",
+      "duree": "3 to 9 min",
+      "moment": "Session",
+      "preuve": 1,
+      "outil": "nback",
+      "etapes": [
+        "Start at level 1.",
+        "Move to the next level after 2 rounds without mistakes.",
+        "3 rounds of 3 minutes maximum: it's very tiring."
+      ],
+      "pourquoi": "You have to keep in mind, update and compare information continuously: that's the definition of working memory. You can get very good at N-back, but the effect on general intelligence is debated: keep it as an exercise and a measurement.",
+      "liens": [
+        "brainworkshop"
+      ]
+    },
+    {
+      "id": "palais",
+      "cat": "memoire",
+      "em": "🏛️",
+      "titre": "The memory palace",
+      "resume": "Storing what you want to remember in the rooms of your home. The champions' method.",
+      "duree": "10 min",
+      "moment": "Session",
+      "preuve": 4,
+      "outil": "mots",
+      "etapes": [
+        "Choose a route you know by heart (your home) and 10 places in order: front door, doormat, coat rack, sofa…",
+        "For each thing to remember, create an **exaggerated, moving scene** in that place: a giant pineapple smashing through the front door.",
+        "To get the list back, walk the route again in your head.",
+        "Advanced: 2 objects per place, 20 places, several homes (your parents', your workplace…)."
+      ],
+      "pourquoi": "Our brain is excellent at remembering places and images, and less good at abstract lists. This method (called \"the method of loci\") has been used since ancient Greece, and by almost all memory champions.",
+      "liens": [
+        "yt-palais"
+      ],
+      "plus": [
+        {
+          "box": [
+            {
+              "h3": "🛒 Quick example: the shopping list"
+            },
+            "You want to remember: **milk, eggs, bread**.",
+            {
+              "ul": [
+                "🚪 **Front door**: a giant cow blocks the door and sprays you with milk.",
+                "🛋️ **Sofa**: giant eggs bounce on the cushions like balloons.",
+                "🪑 **Coffee table**: a huge baguette is your cat's seat."
+              ]
+            },
+            "At the shop, walk the route in your head: the objects jump out at you."
+          ]
+        },
+        {
+          "box": [
+            {
+              "h3": "🏠 Live in a studio flat? 3 other solutions"
+            },
+            {
+              "steps": [
+                {
+                  "t": "**The palace… on your body.**",
+                  "x": "No need for a house: your body has 10 places you know by heart, in order: **feet, knees, thighs, belly, chest, shoulders, hands, mouth, nose, top of the head**. Example: milk runs over your feet, eggs break on your knees, a baguette is stuck between your thighs… It works anywhere, even on the bus."
+                },
+                {
+                  "t": "**A route you often take.**",
+                  "x": "Your street, the way to work, school or the bakery: the building door, the letterbox, the traffic light, the bus stop, the bakery…"
+                },
+                {
+                  "t": "**A place from your past or your life.**",
+                  "x": "Your parents' or grandparents' house, your school, your workplace, your supermarket, and even a video game you know well."
+                }
+              ]
+            },
+            "And even a studio has more than 10 places: the door, the light switch, the coat rack, the sink, the fridge, the hob, the window, the bed, the wardrobe, the bathroom mirror, the shower…"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chaine",
+      "cat": "memoire",
+      "em": "⛓️",
+      "titre": "The memory chain",
+      "resume": "Linking each word to the next with a strange image, like a story.",
+      "duree": "7 min",
+      "moment": "Session",
+      "preuve": 3,
+      "outil": "mots",
+      "etapes": [
+        "Take the 1st and 2nd word: imagine a scene where they act together (an elephant crushing a clock).",
+        "Then the 2nd and 3rd (the clock crying jam), and so on.",
+        "The more **exaggerated, funny, colourful and moving** it is, the better it works.",
+        "To recite, start from the first word and follow the chain."
+      ],
+      "pourquoi": "Images and emotions signal to the hippocampus (the brain's \"librarian\") that the information is important."
+    },
+    {
+      "id": "paquets",
+      "cat": "memoire",
+      "em": "🔟",
+      "titre": "Digits in chunks",
+      "resume": "Cutting a long series into small chunks that mean something.",
+      "duree": "4 min",
+      "moment": "Session",
+      "preuve": 4,
+      "outil": "chiffres",
+      "etapes": [
+        "Cut the series into chunks of 2 or 3: 0612458831 → 06 12 45 88 31.",
+        "Give each chunk a meaning: an age, a year, a time, a score.",
+        "Recite the chunks, not the digits one by one."
+      ],
+      "pourquoi": "Working memory holds about 4 \"items\" at a time. 10 digits is too many; 5 chunks is fine. That's \"chunking\"."
+    },
+    {
+      "id": "chiffres-images",
+      "cat": "memoire",
+      "em": "🖼️",
+      "titre": "Digits as images",
+      "resume": "Each digit becomes an object that looks like it: you remember numbers like a story.",
+      "duree": "15 min",
+      "moment": "Session",
+      "preuve": 3,
+      "etapes": [
+        "Learn your list: 0 = ball, 1 = candle, 2 = swan, 3 = heart on its side, 4 = sailing boat, 5 = hook, 6 = cherry, 7 = boomerang, 8 = snowman, 9 = balloon on a string.",
+        "For a number, turn each digit into an object.",
+        "Make a story with the objects in order (or store them in your memory palace).",
+        "Practise with a 10-digit number."
+      ],
+      "pourquoi": "Digits are abstract and quickly forgotten; concrete images much less so. That's the principle of \"dual coding\": information in words AND in images."
+    },
+    {
+      "id": "aveugle",
+      "cat": "apprendre",
+      "em": "🙈",
+      "titre": "Blind recall",
+      "resume": "Rewriting from memory what you've just learned, on a blank page.",
+      "duree": "4 min",
+      "moment": "End of session",
+      "preuve": 4,
+      "etapes": [
+        "Close your notebook or the app.",
+        "On a blank page, write everything you remember.",
+        "Compare with the lesson and circle what you forgot.",
+        "Those are the points to review tomorrow."
+      ],
+      "pourquoi": "Retrieving information from memory strengthens it much more than rereading it (the testing effect). Rereading gives a false impression of knowing."
+    },
+    {
+      "id": "repetition-espacee",
+      "cat": "apprendre",
+      "em": "📅",
+      "titre": "Spaced repetition",
+      "resume": "Reviewing just before you forget: 1 day, 3 days, 7 days, 2 weeks, 1 month.",
+      "duree": "10 min/day",
+      "moment": "Day",
+      "preuve": 4,
+      "etapes": [
+        "Turn what you want to remember into question / answer cards.",
+        "Review the \"to review\" cards every day (the Cards tab does it for you).",
+        "Be honest: \"Didn't know\", \"Hard\" or \"I knew it\".",
+        "Well-known cards come back less and less often."
+      ],
+      "pourquoi": "The researcher Hermann Ebbinghaus showed in the 19th century that we forget very quickly (the \"forgetting curve\"), but that each review slows down forgetting. Reviewing at the right moment saves a huge amount of time.",
+      "plus": [
+        {
+          "go": "#fiches",
+          "label": "Open my cards"
+        }
+      ],
+      "liens": [
+        "anki"
+      ]
+    },
+    {
+      "id": "feynman",
+      "cat": "apprendre",
+      "em": "👶",
+      "titre": "The Feynman technique (the blank sheet)",
+      "resume": "Explaining a topic in simple words, as if to a 10-year-old, to check you've **really** understood it.",
+      "duree": "15 min",
+      "moment": "Session",
+      "preuve": 3,
+      "etapes": [
+        {
+          "t": "**Choose a topic** and write it at the top of a blank sheet, without looking at your notes.",
+          "x": "A grammar rule, a history chapter, how an app works…"
+        },
+        {
+          "t": "**Explain it in your own words**, as if to a 10-year-old.",
+          "x": "No complicated words. Use examples and comparisons (\"it's like…\")."
+        },
+        {
+          "t": "**Spot where you get stuck**, and go back to learn that point.",
+          "x": "Where you hesitate or use a vague word, there's a gap in your understanding. That's good news: you know exactly what to review."
+        },
+        {
+          "t": "**Simplify, then say it out loud** (or to someone).",
+          "x": "If the other person understands, you've won. If not, go back to step 3."
+        }
+      ],
+      "pourquoi": "You can no longer hide behind fancy words: either you've understood, or you're stuck. And what you've understood is remembered much longer than what you've learned by heart. The physicist Richard Feynman (Nobel prize) said: if you can't explain it simply, you don't understand it.",
+      "plus": [
+        {
+          "box": [
+            {
+              "h3": "🧪 A concrete example: explaining photosynthesis"
+            },
+            {
+              "p": "**1. Complicated version** (what you read): \"Photosynthesis is a process that converts light energy into chemical energy in the chloroplasts.\""
+            },
+            {
+              "p": "**2. I try to explain it to a 10-year-old**: \"Plants make their food with sunlight…\" And there, I'm stuck: with what else? I don't know. **There's my gap.**"
+            },
+            {
+              "p": "**3. I go back to learn that point**: the plant also takes in **water** through its roots and a gas from the air, **carbon dioxide**, through its leaves."
+            },
+            {
+              "p": "**4. Final, simple version**: \"A plant is like a little kitchen. Its ingredients: water from the roots and air. Its oven: sunlight. It makes sugar to grow, and it gives off oxygen, the one we breathe.\""
+            },
+            {
+              "p": "✅ If a child understands your version, **you've understood**. Do the same with your lessons, your work, a recipe, the rules of a game…"
+            }
+          ]
+        }
+      ],
+      "liens": [
+        "yt-feynman"
+      ]
+    },
+    {
+      "id": "carte-mentale",
+      "cat": "apprendre",
+      "em": "🕸️",
+      "titre": "The mind map",
+      "resume": "A tree-shaped diagram: the topic in the centre, ideas on branches. For revising, organising your ideas or preparing a project.",
+      "duree": "15 min",
+      "moment": "Session",
+      "preuve": 3,
+      "etapes": [
+        "Take a **blank, unlined sheet**, placed **landscape**.",
+        "In the **centre**: the topic, circled, with a small drawing.",
+        "Draw **one big branch per main idea**, each in a different colour.",
+        "On each branch: small branches with **a single keyword** (no sentences).",
+        "Add **small drawings** and arrows between linked ideas.",
+        "The next day, **redo it from memory**: that's when it helps you remember."
+      ],
+      "pourquoi": "The map shows the links between ideas, the way the brain stores them. Colours and drawings help you remember.",
+      "plus": [
+        {
+          "h3": "✏️ Example: a mind map about sleep"
+        },
+        {
+          "dessin": "carte-mentale",
+          "legende": "In the centre: the topic. Around it: 4 big coloured branches (the main ideas). At the ends: small branches with **a single word**."
+        }
+      ],
+      "liens": [
+        "carte-mentale-guide"
+      ]
+    },
+    {
+      "id": "alterner",
+      "cat": "apprendre",
+      "em": "🔄",
+      "titre": "Mixing topics",
+      "resume": "Mixing types of exercise instead of doing 20 identical ones in a row.",
+      "duree": "while revising",
+      "moment": "Session",
+      "preuve": 4,
+      "etapes": [
+        "Instead of doing 10 type-A exercises, then 10 type-B: do A, B, C, A, C, B…",
+        "It feels harder: that's normal, it's what makes you progress."
+      ],
+      "pourquoi": "Mixing forces the brain to choose the right method each time, as in real life or in an exam. Studies show better long-term memory."
+    },
+    {
+      "id": "double-codage",
+      "cat": "apprendre",
+      "em": "✏️",
+      "titre": "Words + images",
+      "resume": "Linking each idea to a small drawing or diagram.",
+      "duree": "5 min",
+      "moment": "Session",
+      "preuve": 3,
+      "etapes": [
+        "For each important idea, make a small drawing, a diagram or an arrow.",
+        "Explain the drawing in your own words.",
+        "To revise, look at the drawing and recall the explanation."
+      ],
+      "pourquoi": "Information stored in words AND images has two paths to be found again."
+    },
+    {
+      "id": "petit-changement",
+      "cat": "plasticite",
+      "em": "🔁",
+      "titre": "Brain challenge: the small change",
+      "resume": "Doing a usual action differently: non-dominant hand, another route…",
+      "duree": "2 min",
+      "moment": "Day",
+      "preuve": 2,
+      "etapes": [
+        "Brush your teeth with your other hand.",
+        "Take a different route to go shopping.",
+        "Write your first name with your other hand, then a whole sentence.",
+        "Change the order of your morning routine."
+      ],
+      "pourquoi": "Novelty forces the brain out of autopilot and to create new connections."
+    },
+    {
+      "id": "jongler",
+      "cat": "plasticite",
+      "em": "🤹",
+      "titre": "Brain challenge: juggling",
+      "resume": "5 minutes a day, from 1 ball to 3 balls in a few weeks.",
+      "duree": "5 min",
+      "moment": "Day",
+      "preuve": 3,
+      "etapes": [
+        "Make 3 balls from rolled-up socks.",
+        "Week 1: one ball from one hand to the other, at eye level.",
+        "Week 2: two balls, crossing.",
+        "Week 3 and beyond: three balls. Count your successful throws."
+      ],
+      "pourquoi": "In a famous 2004 study, adults who learned to juggle for 3 months saw certain areas of their brain grow… then shrink when they stopped. Learning a new movement transforms the brain."
+    },
+    {
+      "id": "coordination",
+      "cat": "plasticite",
+      "em": "👐",
+      "titre": "Brain challenge: hand coordination",
+      "resume": "Doing two different movements with both hands at the same time.",
+      "duree": "2 min",
+      "moment": "Warm-up",
+      "preuve": 2,
+      "etapes": [
+        "One hand pats your head, the other rubs your belly in circles. Then swap.",
+        "Draw a circle with one hand and a square with the other.",
+        "Fast version: change movement every 10 seconds."
+      ],
+      "pourquoi": "Both halves of the brain must cooperate while doing different things: it's an excellent attention wake-up."
+    },
+    {
+      "id": "projet-long",
+      "cat": "plasticite",
+      "em": "🎸",
+      "titre": "A long project",
+      "resume": "An instrument, a language, dancing, drawing… to keep developing your brain all your life.",
+      "duree": "15 min/day",
+      "moment": "Day",
+      "preuve": 4,
+      "etapes": [
+        "Choose ONE activity you fancy and that's really new for you.",
+        "15 minutes a day is better than 2 hours on Sunday.",
+        "Set a small goal per month (play a piece, hold a 2-minute conversation)."
+      ],
+      "pourquoi": "Learning complex, new things over a long time is what best protects the brain with age (\"cognitive reserve\")."
+    },
+    {
+      "id": "nature",
+      "cat": "plasticite",
+      "em": "🌳",
+      "titre": "The nature break (5 to 30 min, your choice)",
+      "resume": "A moment outside, near trees or water, to recharge your attention. **You choose how long.**",
+      "duree": "5 to 30 min",
+      "moment": "Day",
+      "preuve": 3,
+      "etapes": [
+        {
+          "t": "**Choose your time** depending on your time and energy.",
+          "x": "🐇 **5 min**: if you find it hard to sit still, or you're in a hurry. Even 5 minutes do you good.\n🚶 **15 min**: the ideal time for most people.\n🌳 **20 to 30 min**: when you have time. That's when the effect is strongest.",
+          "outil": "minuteur"
+        },
+        "Go somewhere with **trees, water or greenery**: a park, a garden, a riverbank, even a tree-lined street.",
+        "Leave your phone in your pocket, **without earphones** if possible.",
+        "Watch: the leaves moving, the clouds, the birds, the sounds. No need to think about anything."
+      ],
+      "pourquoi": "Nature attracts attention gently, with no effort: it gives your voluntary attention \"tank\" time to refill (attention restoration theory).",
+      "plus": [
+        {
+          "note": "If you find it hard to stay calm without moving, **walk** instead of sitting, or pick up 5 pretty things (a leaf, a pebble…). That counts too!",
+          "titre": "For those who can't sit still"
+        }
+      ]
+    },
+    {
+      "id": "empilement",
+      "cat": "habitudes",
+      "em": "🧱",
+      "titre": "Habit stacking",
+      "resume": "Attaching a new habit to a habit that already exists.",
+      "duree": "5 min",
+      "moment": "Once",
+      "preuve": 3,
+      "etapes": [
+        "List your solid habits (morning coffee, brushing your teeth, getting home).",
+        "Attach a new habit just after: \"**After** my coffee, **I do** the Ignition breathing.\"",
+        "Start very small: 1 minute is enough.",
+        "Only add a new habit when the previous one is automatic (2 to 3 weeks)."
+      ],
+      "pourquoi": "The old habit acts as a trigger. You no longer need to remember or motivate yourself."
+    },
+    {
+      "id": "deux-minutes",
+      "cat": "habitudes",
+      "em": "⏱️",
+      "titre": "The 2-minute rule",
+      "resume": "To start a habit, shrink it to a 2-minute version.",
+      "duree": "2 min",
+      "moment": "Day",
+      "preuve": 2,
+      "etapes": [
+        "\"Do exercise\" becomes \"put on my trainers\".",
+        "\"Read 30 pages\" becomes \"read one page\".",
+        "\"Revise\" becomes \"open my cards and do one\".",
+        "Often, once you've started, you carry on. If not, you've still kept the habit."
+      ],
+      "pourquoi": "The hardest part is starting. A tiny task doesn't trigger the brain's resistance."
+    },
+    {
+      "id": "recompense",
+      "cat": "habitudes",
+      "em": "🎁",
+      "titre": "Tick and congratulate yourself",
+      "resume": "Making every small victory visible.",
+      "duree": "10 s",
+      "moment": "Day",
+      "preuve": 3,
+      "etapes": [
+        "Tick each task done in \"Today\".",
+        "Really congratulate yourself (a \"yes!\", a smile).",
+        "Look at your curve in \"My progress\" once a week."
+      ],
+      "pourquoi": "Dopamine, the motivation messenger, is released when we make progress and see it. A bar that moves forward makes you want to carry on."
+    },
+    {
+      "id": "environnement",
+      "cat": "habitudes",
+      "em": "🏠",
+      "titre": "Setting up your environment",
+      "resume": "Making the good choice easy and the bad choice hard.",
+      "duree": "10 min",
+      "moment": "Once",
+      "preuve": 4,
+      "etapes": [
+        "Fruit visible on the table, biscuits stored at the very top of the cupboard.",
+        "Trainers and sports kit ready the night before.",
+        "Phone charging outside the bedroom.",
+        "Water bottle always within reach."
+      ],
+      "pourquoi": "We think we decide everything with willpower, but most of the time the environment decides for us. Changing the environment works better than forcing yourself."
+    },
+    {
+      "id": "eau",
+      "cat": "energie",
+      "em": "💧",
+      "titre": "Drinking enough water",
+      "resume": "About 1.5 L a day: a glass when you wake up, one before each session.",
+      "duree": "all day",
+      "moment": "Day",
+      "preuve": 3,
+      "etapes": [
+        "A big glass of water when you wake up.",
+        "A bottle always within reach.",
+        "A glass before each work session and with each meal.",
+        "More when it's hot or when you exercise. Your thirst and pale urine are good guides."
+      ],
+      "pourquoi": "Losing just 1 to 2% of the body's water is enough to reduce attention and give you a headache."
+    },
+    {
+      "id": "cafeine",
+      "cat": "energie",
+      "em": "☕",
+      "titre": "Caffeine used well",
+      "resume": "Mornings only, and nothing after 2 pm.",
+      "duree": "",
+      "moment": "Day",
+      "preuve": 4,
+      "etapes": [
+        "Coffee, tea, cola, energy drinks: **only in the morning**.",
+        "**No caffeine after 2 pm.**",
+        "Wait 60 to 90 minutes after waking up for your first coffee, if that's possible for you.",
+        "No more than 3 to 4 coffees a day (400 mg of caffeine maximum for a healthy adult)."
+      ],
+      "pourquoi": "Caffeine blocks adenosine, the tiredness molecule. But half the caffeine is still in your body 5 to 6 hours later: a coffee at 4 pm is still half a coffee at 10 pm, and shallower sleep.",
+      "attention": "Pregnancy, heart problems, anxiety or teenager: less caffeine, ask your doctor for advice."
+    },
+    {
+      "id": "lumiere",
+      "cat": "energie",
+      "em": "☀️",
+      "titre": "Morning light",
+      "resume": "10 minutes outside in the morning, even if it's grey.",
+      "duree": "10 min",
+      "moment": "Morning",
+      "preuve": 4,
+      "etapes": [
+        "Go for a 10-minute walk in the morning (without sunglasses if possible, never looking at the sun).",
+        "If it's grey, stay a bit longer: outdoor light is still much stronger than indoor light.",
+        "In the evening, do the opposite: dim lights after dinner."
+      ],
+      "pourquoi": "Morning light sets your body clock: it wakes you up and brings forward the time you'll feel sleepy in the evening."
+    },
+    {
+      "id": "micro-sieste",
+      "cat": "energie",
+      "em": "😴",
+      "titre": "The power nap",
+      "resume": "10 to 20 minutes before 3 pm to recharge without spoiling the night.",
+      "duree": "10 to 20 min",
+      "moment": "Early afternoon",
+      "preuve": 4,
+      "etapes": [
+        "Between 1 pm and 3 pm, lie down or get comfortable.",
+        "Set an alarm for 20 minutes maximum.",
+        "Even without sleeping, resting with your eyes closed helps.",
+        "Tip: a coffee just before (if before 2 pm), it kicks in when you wake up."
+      ],
+      "pourquoi": "A short nap improves alertness and memory. Over 30 minutes, you fall into deep sleep and wake up groggy. Too late, and you sleep worse at night."
+    },
+    {
+      "id": "pause-active",
+      "cat": "energie",
+      "em": "🚶",
+      "titre": "Active breaks",
+      "resume": "Every 30 to 45 minutes sitting, get up and move for 2 minutes.",
+      "duree": "2 min",
+      "moment": "Day",
+      "preuve": 3,
+      "etapes": [
+        "Set a timer every 30 to 45 minutes.",
+        "Get up, walk, climb a flight of stairs, stretch.",
+        "Look into the distance (out of the window) to rest your eyes."
+      ],
+      "pourquoi": "Sitting for a long time slows down circulation and alertness. Moving for a few minutes restarts attention and protects your back."
+    },
+    {
+      "id": "musique",
+      "cat": "energie",
+      "em": "🎵",
+      "titre": "White, pink or brown noise for focus",
+      "resume": "A steady background sound that covers the noise around you. There are 3 kinds to try: white, pink and brown.",
+      "duree": "while working",
+      "moment": "Session",
+      "preuve": 2,
+      "etapes": [
+        {
+          "t": "**White noise**: a high \"shhhh\", like a badly tuned radio.",
+          "x": "It covers voices and sudden noises well. Some find it a bit harsh: keep the volume low."
+        },
+        {
+          "t": "**Pink noise**: softer, like rain.",
+          "x": "The low sounds are stronger than in white noise, so it's more pleasant. Often used to fall asleep too."
+        },
+        {
+          "t": "**Brown noise**: the deepest, like a waterfall or a distant plane engine.",
+          "x": "It often suits people who are sensitive to high sounds. Many find it soothing for focusing, reading or working, especially those who get distracted easily."
+        },
+        "Try each noise for **2 to 3 days**, then 2 to 3 days of music without lyrics, then 2 to 3 days of silence. Note how you feel.",
+        "Keep what works **for you**. Low volume: the sound should cover the noise, not tire your ears."
+      ],
+      "pourquoi": "Lyrics grab the attention of the brain's language areas. A steady sound can mask annoying noises. The effects vary a lot from person to person.",
+      "liens": [
+        "yt-bruit-brun",
+        "mynoise"
+      ],
+      "outil": "bruit",
+      "plus": [
+        {
+          "dessin": "bruits"
+        }
+      ],
+      "attention": [
+        "The scientific evidence is still **limited**: it helps many people, not everyone.",
+        "It doesn't replace treatment if you have a diagnosed attention disorder.",
+        "**Moderate volume** to protect your ears, especially with earphones."
+      ]
+    },
+    {
+      "id": "soupir",
+      "cat": "calme",
+      "em": "😮‍💨",
+      "titre": "The physiological sigh",
+      "resume": "Two breaths in, one long breath out: the fastest \"calm\" button.",
+      "duree": "1 min",
+      "moment": "Any time",
+      "preuve": 3,
+      "respi": "soupir",
+      "etapes": [
+        "Breathe in through the nose.",
+        "Top up with a 2nd small breath in through the nose, to fill up completely.",
+        "Breathe out very slowly through the mouth, all the way.",
+        "3 to 5 times."
+      ],
+      "pourquoi": "The long breath out activates the vagus nerve, which slows the heart. A Stanford study (2023) showed it lowers stress faster than other breathing exercises."
+    },
+    {
+      "id": "meditation-focalisee",
+      "cat": "calme",
+      "em": "🕯️",
+      "titre": "Focused attention meditation",
+      "resume": "Keeping your attention on your breathing and coming back each time it wanders.",
+      "duree": "10 min",
+      "moment": "Session",
+      "preuve": 4,
+      "respi": "comptee",
+      "etapes": [
+        "Sitting, back straight, eyes closed or resting on the floor.",
+        "Count your breaths out from 1 to 10, then start again at 1.",
+        "If you lose count or go past 10: go back to 1, without judging yourself.",
+        "Note how many times you went back to 1."
+      ],
+      "pourquoi": "It's the same muscle as the fixed point, but on the inside. Thousands of studies show its effects on attention and stress, after a few weeks of regular practice.",
+      "liens": [
+        "petitbambou",
+        "insighttimer"
+      ]
+    },
+    {
+      "id": "pleine-conscience",
+      "cat": "calme",
+      "em": "🌫️",
+      "titre": "Open mindfulness",
+      "resume": "Observing sounds, sensations and thoughts, without holding on.",
+      "duree": "10 min",
+      "moment": "Session",
+      "preuve": 3,
+      "etapes": [
+        "Sitting, eyes closed.",
+        "Listen to the sounds around you, without naming them.",
+        "Then the body's sensations (warmth, contact, tingling).",
+        "Then thoughts: watch them pass like clouds, without following them.",
+        "At the end, note the 3 thoughts that came back most."
+      ],
+      "pourquoi": "You learn to see your thoughts as passing events, not as orders. It reduces rumination and stress."
+    },
+    {
+      "id": "coherence",
+      "cat": "calme",
+      "em": "💗",
+      "titre": "Cardiac coherence",
+      "resume": "6 breaths a minute for 5 minutes, 3 times a day.",
+      "duree": "5 min",
+      "moment": "Morning, noon, late afternoon",
+      "preuve": 2,
+      "respi": "coherence",
+      "etapes": [
+        "Sitting, back straight.",
+        "Breathe in through the nose for 5 seconds, breathe out through the mouth for 5 seconds.",
+        "5 minutes.",
+        "The \"365\" rule: 3 times a day, 6 breaths a minute, 5 minutes."
+      ],
+      "pourquoi": "Breathing at this rhythm synchronises breathing and heart rate. Many people feel calmer; the long-term evidence is still debated.",
+      "liens": [
+        "mymooc-coherence",
+        "respirelax"
+      ]
+    },
+    {
+      "id": "relaxation",
+      "cat": "calme",
+      "em": "💆",
+      "titre": "Progressive muscle relaxation",
+      "resume": "Tensing then relaxing each muscle group.",
+      "duree": "10 min",
+      "moment": "Evening or stress",
+      "preuve": 4,
+      "etapes": [
+        "Lying or sitting, clench your fists hard for 5 seconds.",
+        "Let go all at once and feel the difference for 15 seconds.",
+        "Do the same: arms, shoulders (lift them to your ears), face, belly, thighs, calves, feet.",
+        "Finish with 3 slow breaths."
+      ],
+      "pourquoi": "A method invented by the doctor Edmund Jacobson. By feeling the difference between tension and relaxation, you learn to relax the muscles you tense without realising."
+    },
+    {
+      "id": "ecriture",
+      "cat": "calme",
+      "em": "📓",
+      "titre": "Emptying your head onto paper",
+      "resume": "5 minutes of free writing to get worries out of your head.",
+      "duree": "5 min",
+      "moment": "Evening or stress",
+      "preuve": 3,
+      "etapes": [
+        "Take a sheet, set a 5-minute timer.",
+        "Write everything that goes through your head, without rereading or correcting.",
+        "For each worry, write one tiny possible action (or \"I can't do anything about it tonight\").",
+        "Put the sheet away from the bed."
+      ],
+      "pourquoi": "Putting your worries into words frees up space in working memory and reduces rumination."
+    }
+  ]
+}

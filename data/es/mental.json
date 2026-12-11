@@ -1,0 +1,480 @@
+{
+ "intro": [
+  "El cuerpo y el cerebro están bien. Pero lo que de verdad marca la diferencia es **la mente**: la voluntad de seguir, la fuerza para levantarse y saber protegerse de lo que hace daño.",
+  {
+   "note": "Si estás pasando por un momento difícil, no tienes por qué estar solo. Los teléfonos de ayuda son **gratuitos** y **anónimos**: nadie sabrá que has llamado.",
+   "titre": "No estás solo"
+  }
+ ],
+ "themes": [
+  {
+   "id": "volonte",
+   "em": "💪",
+   "nom": "Lo que da frutos es tu voluntad",
+   "resume": "Por qué no se ven los resultados enseguida, y cómo aguantar igualmente.",
+   "texte": [
+    {
+     "h": "La trampa: querer resultados ya"
+    },
+    "Cuando empezamos a entrenar, a comer mejor o a trabajar la concentración, **no vemos casi nada durante varias semanas**. Mucha gente abandona en ese momento. Es una pena, porque es justo entonces cuando todo se está preparando.",
+    {
+     "note": "Imagina un cubito de hielo en una habitación fría. Calientas la habitación un grado: nada. Otro grado: nada. Otro más: nada… Y a 0 °C, de golpe, el cubito se derrite. **Los grados anteriores no se perdieron: preparaban el resultado.** Lo mismo pasa con tu cerebro, tu cuerpo y tu peso.",
+     "titre": "La historia del cubito de hielo"
+    },
+    {
+     "h": "Lo que funciona de verdad"
+    },
+    {
+     "steps": [
+      {
+       "t": "**Pasos pequeños, todos los días.**",
+       "x": "5 minutos cada día valen más que una hora una vez por semana. El cerebro aprende por repetición."
+      },
+      {
+       "t": "**No fallar nunca dos veces seguidas.**",
+       "x": "Un día fallido le pasa a cualquiera. Dos días se convierten en un hábito nuevo. Así que, el día después de un fallo, haz al menos la versión mini (2 minutos)."
+      },
+      {
+       "t": "**Mira lo que HACES, no solo los resultados.**",
+       "x": "Marca tus casillas en «Hoy». Los resultados no dependen solo de ti (el agua del cuerpo, el cansancio…). Tus esfuerzos sí dependen de ti."
+      },
+      {
+       "t": "**Felicítate por el esfuerzo.**",
+       "x": "Dite «he aguantado» en lugar de «lo he conseguido». Al cerebro le gusta que lo premien: volverá a pedirlo."
+      },
+      {
+       "t": "**Di «todavía no» en lugar de «no puedo».**",
+       "x": "«Todavía no sé hacer 10 flexiones». Esa palabrita recuerda que estás aprendiendo."
+      },
+      {
+       "t": "**Escríbete una carta para dentro de 3 meses.**",
+       "x": "Cuenta por qué empiezas y lo que esperas. Reléela los días en que tengas ganas de dejarlo."
+      }
+     ]
+    },
+    {
+     "h": "Para los niños (y los padres)"
+    },
+    {
+     "ul": [
+      "Di «**has trabajado bien**» en lugar de «eres listo». El niño entiende que el esfuerzo cuenta, y ya no le da miedo equivocarse.",
+      "Da ejemplo: un adulto que lo intenta, falla y vuelve a empezar es la mejor lección.",
+      "Una tabla con casillas para marcar y un pequeño premio (un juego, una salida, no necesariamente un caramelo) motiva mucho.",
+      "Recuérdale sus progresos: «¿Te acuerdas? Al principio no te salía»."
+     ]
+    },
+    {
+     "rappel": true
+    }
+   ]
+  },
+  {
+   "id": "resilience",
+   "em": "🌱",
+   "nom": "La resiliencia: levantarse",
+   "resume": "Aprender a encajar los golpes duros y a recuperarse, poco a poco.",
+   "texte": [
+    "La **resiliencia** es la capacidad de atravesar una prueba (un fracaso, una ruptura, una enfermedad, la pérdida del trabajo…) y levantarse, a veces incluso más fuerte. **No es un don: se aprende**, como un músculo.",
+    {
+     "h": "7 herramientas para ser más resiliente"
+    },
+    {
+     "steps": [
+      {
+       "t": "**Separa lo que controlas de lo que no controlas.**",
+       "x": "Toma una hoja y haz dos columnas. A la izquierda: lo que depende de ti (mis esfuerzos, mis reacciones, pedir ayuda). A la derecha: lo demás (el pasado, los otros, el tiempo). **Pon tu energía solo en la columna de la izquierda.**"
+      },
+      {
+       "t": "**Habla con alguien.**",
+       "x": "Un amigo, un familiar, un médico, una línea de escucha. Guardárselo todo hace el dolor más pesado. Hablarlo lo hace más ligero."
+      },
+      {
+       "t": "**Cuida tu cuerpo, aunque sea un poco.**",
+       "x": "Dormir, caminar 10 minutos, beber agua, hacer una comida de verdad. Cuando todo va mal, son las primeras cosas que se dejan… y las primeras que ayudan a remontar."
+      },
+      {
+       "t": "**Ponte un objetivo muy pequeño cada día.**",
+       "x": "Hacer la cama. Salir 5 minutos. Llamar a alguien. Cada pequeña victoria devuelve un poco de fuerza."
+      },
+      {
+       "t": "**Hazte la pregunta: «¿Qué me enseña esto?»**",
+       "x": "No enseguida, cuando aún está muy reciente. Pero más adelante, a menudo encontramos una lección, una fuerza, un encuentro que de otro modo no habríamos tenido."
+      },
+      {
+       "t": "**Apunta 3 cosas positivas cada noche.**",
+       "x": "Aunque sean minúsculas: un café caliente, una sonrisa, un rayo de sol. El cerebro aprende a ver también lo que va bien. Los estudios muestran que mejora el ánimo en unas semanas."
+      },
+      {
+       "t": "**Recuerda las tormentas que ya has atravesado.**",
+       "x": "Escribe 3 momentos difíciles de tu vida que hayas superado. Eres la prueba viviente de que sabes levantarte."
+      }
+     ]
+    },
+    {
+     "respi": "soupir",
+     "label": "¿Un golpe duro ahora? 3 suspiros para calmar el cuerpo"
+    },
+    {
+     "warn": "Ser resiliente **no es aguantarlo todo solo y en silencio**. Si la tristeza dura más de 2 semanas, si ya no duermes o si tienes pensamientos negros: háblalo con un médico o llama a una línea de ayuda (en España el **024**, en México la **Línea de la Vida 800 911 2000**, en Francia el **3114**; gratuitas, 24 h).",
+     "titre": "Pedir ayuda es ser fuerte"
+    },
+    {
+     "rappel": true
+    }
+   ]
+  },
+  {
+   "id": "alcool-drogues",
+   "em": "🚫",
+   "nom": "Alcohol y drogas: el daño real",
+   "resume": "Lo que hacen al cerebro, a una vida y a todo el entorno (mentiras, robos, violencia), y dónde encontrar ayuda.",
+   "texte": [
+    {
+     "h": "El cerebro se construye hasta los 25 años"
+    },
+    "Hasta los **25 años** más o menos, el cerebro sigue en obras, sobre todo la parte delantera, la que sirve para **controlarse, pensar antes de actuar y concentrarse**. El alcohol y las drogas golpean directamente ahí, mientras se está construyendo.",
+    {
+     "note": "**Cuanto antes se empieza, mayor es el riesgo de volverse dependiente.** Empezar a beber o a fumar cannabis en el instituto no es «como los adultos»: es mucho más peligroso para un cerebro en construcción.",
+     "titre": "Lo más importante que hay que recordar"
+    },
+    {
+     "h": "Lo que daña"
+    },
+    {
+     "ul": [
+      "🧠 **La memoria y la concentración**: se retiene menos, uno se desconecta en clase o en el trabajo.",
+      "😶 **La motivación**: el cannabis, en particular, puede apagar las ganas de hacer cosas.",
+      "😴 **El sueño**: el alcohol da sueño, pero rompe el sueño profundo. Te despiertas cansado.",
+      "😟 **El ánimo**: ansiedad, bajones, crisis de angustia, a veces trastornos más graves.",
+      "⚖️ **El peso**: una copa de alcohol aporta tantas calorías como un trozo pequeño de pastel, y da hambre.",
+      "🚗 **Los accidentes, las peleas, las malas decisiones** de las que te arrepientes toda la vida.",
+      "💸 **El dinero, los amigos, la familia, el trabajo**: poco a poco, el consumo lo ocupa todo."
+     ]
+    },
+    {
+     "h": "También destruye el entorno"
+    },
+    "La dependencia no hace sufrir a una sola persona. **La familia, la pareja, los hijos y los amigos** suelen pagarlo caro, a veces durante años.",
+    {
+     "ul": [
+      "🤥 **Las mentiras**: esconder, minimizar, prometer que se va a dejar… La confianza se rompe.",
+      "💰 **Los robos**: dinero sacado del monedero de los padres, objetos de casa revendidos, deudas. Para pagar la droga o el alcohol, algunos roban a sus seres queridos.",
+      "👊 **La violencia y las agresiones**: gritos, insultos, golpes, violencia en la pareja, peleas. El alcohol está presente en gran parte de la violencia en la pareja.",
+      "🚗 **Los accidentes**: conducir después de beber o consumir es poner en peligro a otras personas, a veces desconocidas.",
+      "🧒 **Los niños** crecen con miedo e imprevistos. Muchos se sienten responsables o guardan el secreto por vergüenza.",
+      "😔 **El agotamiento de los seres queridos**: vigilar, excusar, reparar, pagar… Uno se olvida de sí mismo, hasta caer enfermo.",
+      "💔 **Las separaciones**, la pérdida de la vivienda o del trabajo, el aislamiento."
+     ]
+    },
+    {
+     "note": "**Si eres un ser querido**: no eres responsable del consumo del otro, y no puedes salvarlo tú solo. Tienes derecho a protegerte, a poner límites y a pedir ayuda para ti. Las líneas de ayuda también atienden **a los familiares**, y existen grupos de apoyo para las familias (por ejemplo Al-Anon, y Alateen para los jóvenes).",
+     "titre": "Para el entorno"
+    },
+    {
+     "warn": "**En caso de violencia o de peligro**: llama al **112** (España y Europa) o al **911** (México y gran parte de América). Violencia de género en España: **016** (gratuito, no deja rastro en la factura). Niños y adolescentes en España: **Fundación ANAR 900 20 20 10**. En Francia: policía **17**, violencia en la pareja **3919**, menores en peligro **119**."
+    },
+    {
+     "h": "Si eres adulto: las referencias"
+    },
+    "Para los adultos, las autoridades sanitarias francesas aconsejan: **no más de 10 copas por semana, no más de 2 al día, y días sin alcohol** cada semana. Para los **menores** y las **embarazadas**: **cero**.",
+    {
+     "h": "Saber decir que no"
+    },
+    {
+     "ul": [
+      "«No, gracias, mañana hago deporte».",
+      "«No, que conduzco».",
+      "«No, no me interesa». (No tienes que justificarte.)",
+      "Un amigo de verdad respeta tu no. El que insiste no es un amigo."
+     ]
+    },
+    {
+     "h": "Las señales de que hay que hablarlo"
+    },
+    {
+     "ul": [
+      "Necesitas beber o fumar para relajarte, dormir o divertirte.",
+      "Consumes más que antes para el mismo efecto.",
+      "Escondes lo que consumes, o te hacen comentarios.",
+      "Has intentado dejarlo y no lo consigues."
+     ]
+    },
+    "**No es una cuestión de falta de voluntad**: es una dependencia, y se trata. Tu médico de cabecera o los servicios de atención a las adicciones de tu zona te atienden de forma **gratuita y confidencial**. En Francia, las **Consultations jeunes consommateurs (CJC)**; las líneas de abajo te indican la más cercana.",
+    {
+     "h": "📞 Ayuda gratuita y anónima (Francia)"
+    },
+    {
+     "tel": [
+      {
+       "em": "💊",
+       "nom": "Drogues Info Service",
+       "num": "0 800 23 13 13",
+       "texte": "Drogas, medicamentos mal usados, alcohol. Gratis, anónimo, 7 días a la semana, de 8 h a 2 h.",
+       "url": "https://www.drogues-info-service.fr"
+      },
+      {
+       "em": "🍺",
+       "nom": "Alcool Info Service",
+       "num": "0 980 980 930",
+       "texte": "Para ti o un ser querido. Anónimo, 7 días a la semana, de 8 h a 2 h.",
+       "url": "https://www.alcool-info-service.fr"
+      },
+      {
+       "em": "🌿",
+       "nom": "Écoute Cannabis",
+       "num": "0 980 980 940",
+       "texte": "Anónimo, 7 días a la semana, de 8 h a 2 h."
+      },
+      {
+       "em": "🚬",
+       "nom": "Tabac Info Service",
+       "num": "39 89",
+       "texte": "Un especialista en tabaquismo gratis (el precio de una llamada normal), de lunes a sábado, de 8 h a 20 h.",
+       "url": "https://www.tabac-info-service.fr"
+      },
+      {
+       "em": "🎰",
+       "nom": "Joueurs Info Service",
+       "num": "09 74 75 13 13",
+       "texte": "Juegos de azar, apuestas deportivas. Anónimo, 7 días a la semana, de 8 h a 2 h."
+      },
+      {
+       "em": "🧑",
+       "nom": "Fil Santé Jeunes (12-25 años)",
+       "num": "0 800 235 236",
+       "texte": "Gratis, anónimo, 7 días a la semana, de 9 h a 23 h. También por chat.",
+       "url": "https://www.filsantejeunes.com"
+      }
+     ]
+    },
+    {
+     "rappel": true
+    }
+   ],
+   "liens": [
+    "drogues-info",
+    "alcool-info",
+    "filsantejeunes",
+    "tabac-info"
+   ]
+  },
+  {
+   "id": "moqueries",
+   "em": "🛡️",
+   "nom": "Burlas sobre el peso o el físico",
+   "resume": "«Gordo», «flaco», «feo»… Nunca es culpa tuya. Qué hacer y a quién llamar.",
+   "texte": [
+    "Que te llamen **gordo, flaco o feo**, o que se burlen de tu estatura, tu piel o tu ropa, duele. Mucho. Y cuando se repite, en el colegio, en el trabajo o en las redes, se llama **acoso**. **Está prohibido por la ley.**",
+    {
+     "note": "**Nunca es culpa de la persona de la que se burlan.** Tu cuerpo no tiene que gustarle a todo el mundo. Tu valor no se mide en kilos.",
+     "titre": "Para recordar"
+    },
+    {
+     "h": "Si te pasa a ti"
+    },
+    {
+     "steps": [
+      {
+       "t": "**No te quedes solo con ello.**",
+       "x": "Habla con un adulto de confianza, un amigo, tu padre o tu madre, un profesor, la enfermera del centro, un compañero de trabajo, o llama a una línea de ayuda (en España, la **Fundación ANAR 900 20 20 10**; en Francia, el 3018)."
+      },
+      {
+       "t": "**Guarda las pruebas.**",
+       "x": "Haz capturas de pantalla de los mensajes, los comentarios, las fotos, con la fecha. Te servirán si quieres denunciar o hacer que borren los contenidos."
+      },
+      {
+       "t": "**Bloquea y denuncia.**",
+       "x": "En las redes, bloquea a la persona y denuncia el contenido. Las líneas de ayuda pueden ayudarte a que se borren los contenidos."
+      },
+      {
+       "t": "**No respondas con violencia.**",
+       "x": "Es lo que suele buscar el acosador. Una respiración STOP enfado te ayuda a mantener el control.",
+       "respi": "stop-colere"
+      },
+      {
+       "t": "**Cuídate.**",
+       "x": "Haz cosas que te sienten bien, con gente que te quiere como eres."
+      }
+     ]
+    },
+    {
+     "h": "Si eres testigo"
+    },
+    "No te rías, no lo compartas. Acércate a la persona de la que se burlan, demuéstrale que no está sola. Avisa a un adulto. **El silencio de los testigos es lo que hace que el acoso dure.**",
+    {
+     "h": "Cuando comer se vuelve una angustia"
+    },
+    "Después de las burlas, algunas personas dejan de comer, se provocan el vómito o, al contrario, comen sin poder parar. Si es tu caso, **no es falta de voluntad**: son trastornos que se tratan muy bien cuando se habla de ellos pronto.",
+    {
+     "h": "📞 Los teléfonos (Francia)"
+    },
+    {
+     "tel": [
+      {
+       "em": "🛡️",
+       "nom": "3018: acoso (colegio e internet)",
+       "num": "3018",
+       "texte": "Burlas sobre el peso o el físico, insultos, rumores, fotos compartidas. Gratis, anónimo, 7 días a la semana, de 9 h a 23 h, también en app.",
+       "url": "https://e-enfance.org/numero-3018/"
+      },
+      {
+       "em": "🧒",
+       "nom": "119: menores en peligro",
+       "num": "119",
+       "texte": "Un menor en peligro, en casa o en otro sitio. Gratis, 24 h."
+      },
+      {
+       "em": "⚖️",
+       "nom": "Défenseur des droits (discriminación)",
+       "num": "39 28",
+       "texte": "¿Te han rechazado para un trabajo, una vivienda o un servicio por tu aspecto físico o tu peso? Está castigado por la ley."
+      },
+      {
+       "em": "🍽️",
+       "nom": "Anorexie Boulimie Info Écoute",
+       "num": "09 69 325 900",
+       "texte": "Cuando comer se vuelve una angustia (anorexia, bulimia, atracones). Lunes, martes, jueves y viernes, de 16 h a 18 h.",
+       "url": "https://www.ffab.fr"
+      },
+      {
+       "em": "🧑",
+       "nom": "Fil Santé Jeunes (12-25 años)",
+       "num": "0 800 235 236",
+       "texte": "Para hablar de todo, sin que te juzguen. 7 días a la semana, de 9 h a 23 h."
+      }
+     ]
+    }
+   ],
+   "liens": [
+    "3018",
+    "ffab",
+    "filsantejeunes"
+   ]
+  },
+  {
+   "id": "arnaques",
+   "em": "🕵️",
+   "nom": "Las estafas que hay que evitar",
+   "resume": "Pastillas adelgazantes, «détox», suplementos milagro, falsos entrenadores: cómo detectarlos.",
+   "texte": [
+    "El bienestar, adelgazar y «potenciar el cerebro» mueven muchísimo dinero. Por eso los estafadores están por todas partes: anuncios en las redes, falsos artículos, falsos médicos e incluso **vídeos falsos de famosos** fabricados con inteligencia artificial.",
+    {
+     "h": "Las estafas más frecuentes"
+    },
+    {
+     "ul": [
+      "💊 **Pastillas «quemagrasas» y para quitar el hambre**: en el mejor de los casos inútiles, en el peor peligrosas para el corazón. Algunas están prohibidas.",
+      "🍵 **Curas «détox»**: tu hígado y tus riñones ya hacen la détox, gratis, todos los días.",
+      "🧠 **Suplementos «potenciadores del cerebro»**: ninguno sustituye al sueño, al deporte y al entrenamiento. Cuestan caros para nada.",
+      "⚡ **Cinturones eléctricos «vientre plano»**: no derriten la grasa.",
+      "🥤 **Batidos y productos que venden amigos** que te explican que además podrás «ser tu propio jefe»: a menudo es venta piramidal. Los que ganan dinero son sobre todo ellos.",
+      "📱 **Entrenadores en línea** que venden programas de varios cientos de euros con fotos de «antes/después» retocadas.",
+      "💳 **«Prueba gratis, solo paga los gastos de envío»**: a menudo es una suscripción oculta, cobrada cada mes.",
+      "🧪 **Falsos test de CI o de memoria** en línea que piden tu número de teléfono o tu tarjeta bancaria para ver el resultado."
+     ]
+    },
+    {
+     "h": "Las señales de alarma"
+    },
+    {
+     "steps": [
+      {
+       "t": "**Resultado rápido y sin esfuerzo** («-10 kg en 1 mes sin deporte»).",
+       "x": "Perder más de 2 kg al mes de forma duradera, sin esfuerzo, es imposible. Si fuera verdad, todo el mundo lo haría."
+      },
+      {
+       "t": "**Un «secreto» que los médicos ocultarían.**",
+       "x": "Los médicos no tienen ningún motivo para ocultar una solución que funcione. Es un argumento de vendedor."
+      },
+      {
+       "t": "**La urgencia** («solo quedan 3», «oferta válida 10 minutos»).",
+       "x": "Sirve para impedirte pensar. Una buena oferta de verdad seguirá ahí mañana."
+      },
+      {
+       "t": "**Un famoso o un médico conocido en el anuncio.**",
+       "x": "Los vídeos pueden ser falsos, fabricados con inteligencia artificial. Los famosos de verdad no venden pastillas milagro."
+      },
+      {
+       "t": "**Te piden la tarjeta bancaria para un «regalo».**",
+       "x": "Un regalo nunca pide tarjeta bancaria."
+      }
+     ]
+    },
+    {
+     "h": "¿Qué hacer?"
+    },
+    {
+     "ul": [
+      "¿Un SMS raro? No pulses el enlace y bórralo. En España puedes consultar al **017** (INCIBE, ayuda en ciberseguridad, gratuito); en Francia, reenvíalo gratis al **33700**.",
+      "Te han estafado o tienes dudas: denúncialo a la policía. En Francia: **Info Escroqueries**, 0 805 805 817 (gratuito).",
+      "Un producto o una web dudosa: denúncialo ante las autoridades de consumo de tu país (en Francia, **signal.conso.gouv.fr**).",
+      "Antes de comprar un suplemento o una dieta: pide consejo a tu **médico** o a tu **farmacéutico**, es gratis."
+     ]
+    },
+    {
+     "note": "Para saber más sobre la manipulación y las técnicas de los estafadores, la app gratuita **[Analyse comportementale](https://jpdev34.github.io/analyse-comportementale/)** lo explica todo de forma sencilla (en francés).",
+     "titre": "🧩 Para aprender a detectarlas"
+    }
+   ],
+   "liens": [
+    "analyse-comportementale"
+   ]
+  },
+  {
+   "id": "aide",
+   "em": "💛",
+   "nom": "Cuando las cosas van mal",
+   "resume": "Pensamientos negros, mucho cansancio emocional: los teléfonos que hay que tener a mano.",
+   "texte": [
+    "Todo el mundo pasa por momentos en los que las cosas van mal. **Hablarlo no es una debilidad**: es el primer paso para estar mejor.",
+    {
+     "tel": [
+      {
+       "em": "💛",
+       "nom": "3114: prevención del suicidio (Francia)",
+       "num": "3114",
+       "texte": "Si tienes pensamientos negros, o si te preocupa alguien. Gratis, 24 h, 7 días a la semana.",
+       "url": "https://3114.fr"
+      },
+      {
+       "em": "☎️",
+       "nom": "SOS Amitié (Francia)",
+       "num": "09 72 39 40 50",
+       "texte": "Alguien que te escucha, de día y de noche."
+      },
+      {
+       "em": "🚑",
+       "nom": "SAMU (Francia: 15)",
+       "num": "15",
+       "texte": "Urgencia médica. Desde el extranjero o un móvil: **112**."
+      }
+     ]
+    },
+    {
+     "tel": [
+      {
+       "em": "🧑",
+       "nom": "Fil Santé Jeunes (12-25 años, Francia)",
+       "num": "0 800 235 236",
+       "texte": "Gratis, anónimo, 7 días a la semana, de 9 h a 23 h. También por chat.",
+       "url": "https://www.filsantejeunes.com"
+      },
+      {
+       "em": "🛡️",
+       "nom": "3018: acoso (colegio e internet, Francia)",
+       "num": "3018",
+       "texte": "Burlas sobre el peso o el físico, insultos, rumores, fotos compartidas. Gratis, anónimo, 7 días a la semana, de 9 h a 23 h, también en app.",
+       "url": "https://e-enfance.org/numero-3018/"
+      }
+     ]
+    },
+    "Estos teléfonos son de Francia. En España: **024** (conducta suicida, gratuito, 24 h), **Teléfono de la Esperanza 717 003 717**, **Fundación ANAR 900 20 20 10** (menores), urgencias **112**. En México: **Línea de la Vida 800 911 2000**, urgencias **911**. En otros países, la web **findahelpline.com** da los teléfonos de cada país."
+   ]
+  }
+ ],
+ "fin": [
+  {
+   "rappel": true
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "intro": [
+  "Les fiches marchent comme **Anki** : une question, tu réfléchis, tu retournes la carte, et tu dis honnêtement si tu savais. L'appli te remontre chaque fiche **juste avant que tu l'oublies** : le lendemain, puis 3 jours, 1 semaine, 2 semaines, 1 mois, 2 mois.",
+  {
+   "note": "5 à 10 minutes par jour suffisent. Fais-le à heure fixe (après le café, dans le bus…). Une fiche ratée revient dans la même séance : c'est normal, c'est comme ça qu'on apprend.",
+   "titre": "Le bon rythme"
+  }
+ ],
+ "anki": [
+  "**Anki** est un logiciel gratuit de fiches de révision très utilisé par les étudiants. Tes fiches dans l'appli suffisent, mais si tu veux Anki :",
+  {
+   "h3": "1. Installer Anki"
+  },
+  {
+   "ul": [
+    "**Ordinateur (Windows, Mac, Linux)** : gratuit sur le site officiel apps.ankiweb.net (bouton « Download »).",
+    "**Android** : AnkiDroid, gratuit sur le Play Store.",
+    "**iPhone** : AnkiMobile est payant ; sinon utilise AnkiWeb (gratuit) dans Safari.",
+    "Pour synchroniser entre tes appareils : crée un compte gratuit sur ankiweb.net."
+   ]
+  },
+  {
+   "h3": "2. Importer les fiches de l'appli"
+  },
+  {
+   "steps": [
+    "Touche le bouton **« Télécharger toutes les fiches pour Anki »** ci-dessous : un fichier .txt est créé.",
+    "Ouvre Anki sur l'ordinateur, puis **Fichier → Importer**.",
+    "Choisis le fichier. Vérifie que le séparateur est « Tabulation » et le type de note « Basique ».",
+    "Choisis le paquet (ou crée-en un : « Flow Vitalité »), puis **Importer**."
+   ]
+  },
+  {
+   "h3": "3. Créer une fiche dans Anki"
+  },
+  {
+   "steps": [
+    "Clique sur **Ajouter**.",
+    "Type : **Basique** (ou « Basique et carte inversée » pour réviser dans les deux sens).",
+    "**Recto** : la question. **Verso** : la réponse.",
+    "Clique **Ajouter** (ou Ctrl + Entrée)."
+   ]
+  },
+  {
+   "h3": "4. Bien écrire ses fiches"
+  },
+  {
+   "ul": [
+    "**Une seule idée par fiche** : « Combien de temps après 14 h la caféine reste-t-elle ? » plutôt que « Tout sur la caféine ».",
+    "Des **questions**, pas des titres : ça oblige à chercher dans sa mémoire.",
+    "Avec tes **propres mots** et un exemple.",
+    "Ajoute une image ou un dessin quand c'est possible.",
+    "Pas de liste de 10 éléments sur une fiche : coupe en plusieurs."
+   ]
+  }
+ ],
+ "liens": [
+  "anki",
+  "ankidroid",
+  "ankiweb"
+ ],
+ "paquets": [
+  {
+   "id": "flow",
+   "em": "🌊",
+   "nom": "Le Flow",
+   "cartes": [
+    [
+     "Que veut dire DÉFI (les 4 conditions du Flow) ?",
+     "**D**ifficulté juste, **É**loigner les distractions, **F**ixer un but précis, **I**nformation immédiate."
+    ],
+    [
+     "Qui a étudié et nommé le Flow ?",
+     "Le psychologue Mihaly Csikszentmihalyi."
+    ],
+    [
+     "Que se passe-t-il si la tâche est trop facile ? Trop dure ?",
+     "Trop facile : ennui. Trop dure : angoisse. Le Flow est entre les deux."
+    ],
+    [
+     "Comment s'appellent les 10 premières minutes pénibles d'une tâche ?",
+     "La phase de lutte. C'est normal, c'est la porte d'entrée du Flow."
+    ],
+    [
+     "Quelles sont les 4 étapes du rituel de démarrage ?",
+     "Téléphone dans une autre pièce, verre d'eau, minuteur, phrase clé (« Ports ouverts, je me connecte »)."
+    ],
+    [
+     "À quoi sert la liste parking ?",
+     "À noter les idées parasites pour ne pas les suivre : l'idée est sauvée, la concentration aussi."
+    ],
+    [
+     "Pourquoi le multitâche fatigue-t-il ?",
+     "Le cerveau saute d'une tâche à l'autre, et chaque saut coûte du temps et laisse un « reste d'attention »."
+    ],
+    [
+     "Qu'est-ce qu'une ancre du Flow ?",
+     "Un déclencheur toujours identique (son, boisson, lieu) associé uniquement à la concentration."
+    ],
+    [
+     "Que faire pendant la pause d'un bloc de 25 min ?",
+     "Une pause active : marcher, s'étirer, boire. Pas de téléphone."
+    ],
+    [
+     "Comment trouver son heure de pic ?",
+     "Noter son énergie de 1 à 5 toutes les 2 h pendant 3 jours, et repérer les 2 meilleurs créneaux."
+    ],
+    [
+     "Donne un exemple de plan « si… alors… ».",
+     "Si mon téléphone vibre, alors je finis ma phrase et je continue."
+    ],
+    [
+     "Qu'est-ce que l'empilement d'habitudes ?",
+     "Accrocher une nouvelle habitude juste après une habitude solide : « Après mon café, je fais mon booster. »"
+    ]
+   ]
+  },
+  {
+   "id": "memoire",
+   "em": "🏛️",
+   "nom": "Mémoire et apprentissage",
+   "cartes": [
+    [
+     "Qu'est-ce que le palais de mémoire ?",
+     "Poser chaque chose à retenir dans un endroit d'un trajet connu (ta maison), avec une scène exagérée."
+    ],
+    [
+     "Comment rendre une image mémorable ?",
+     "Exagérée, drôle, en couleur, en mouvement, avec des émotions."
+    ],
+    [
+     "Combien d'éléments la mémoire de travail garde-t-elle environ ?",
+     "Environ 4 « paquets » d'informations."
+    ],
+    [
+     "Qu'est-ce que le « chunking » ?",
+     "Regrouper les informations en paquets qui ont un sens (06 12 45 88 31)."
+    ],
+    [
+     "Les chiffres en images : 0, 1, 2 ?",
+     "0 = ballon, 1 = bougie, 2 = cygne."
+    ],
+    [
+     "Les chiffres en images : 3, 4, 5, 6 ?",
+     "3 = cœur couché, 4 = voilier, 5 = crochet, 6 = cerise."
+    ],
+    [
+     "Les chiffres en images : 7, 8, 9 ?",
+     "7 = boomerang, 8 = bonhomme de neige, 9 = ballon de baudruche avec sa ficelle."
+    ],
+    [
+     "Qui a découvert la courbe de l'oubli ?",
+     "Hermann Ebbinghaus, au XIXe siècle."
+    ],
+    [
+     "Quels intervalles pour la répétition espacée ?",
+     "1 jour, 3 jours, 1 semaine, 2 semaines, 1 mois, 2 mois."
+    ],
+    [
+     "Pourquoi se tester vaut mieux que relire ?",
+     "Aller chercher l'information dans sa mémoire la renforce (effet de test). Relire donne une fausse impression de savoir."
+    ],
+    [
+     "En quoi consiste la technique de Feynman ?",
+     "Expliquer un sujet simplement, comme à un enfant de 10 ans, pour repérer ses trous."
+    ],
+    [
+     "Quelles sont les 5 étapes de la lecture active ?",
+     "Survoler, poser 3 questions, lire, réciter, revoir."
+    ],
+    [
+     "Pourquoi alterner les types d'exercices ?",
+     "Ça oblige le cerveau à choisir la bonne méthode à chaque fois : on retient mieux à long terme."
+    ],
+    [
+     "Qu'est-ce que le rappel à l'aveugle ?",
+     "Réécrire de mémoire, sur une page blanche, ce qu'on vient d'apprendre, puis comparer."
+    ]
+   ]
+  },
+  {
+   "id": "cerveau",
+   "em": "🧠",
+   "nom": "Le cerveau",
+   "cartes": [
+    [
+     "Qu'est-ce que la neuroplasticité ?",
+     "La capacité du cerveau à changer et créer de nouvelles connexions toute la vie."
+    ],
+    [
+     "Qu'a montré l'étude de la jonglerie (2004) ?",
+     "Apprendre à jongler 3 mois fait grossir certaines zones du cerveau, qui rétrécissent quand on arrête."
+    ],
+    [
+     "Qu'est-ce que le BDNF ?",
+     "Une molécule produite notamment pendant le sport, comme un « engrais » pour les neurones."
+    ],
+    [
+     "À quoi sert l'hippocampe ?",
+     "C'est le « bibliothécaire » du cerveau : il enregistre les nouveaux souvenirs."
+    ],
+    [
+     "Qu'entraîne l'effet Stroop ?",
+     "Le contrôle inhibiteur : la capacité à ignorer ce qui n'est pas important."
+    ],
+    [
+     "Que mesure la table de Schulte ?",
+     "L'attention visuelle et la vision périphérique (c'est surtout un échauffement et une mesure)."
+    ],
+    [
+     "Le N-back entraîne quoi ?",
+     "La mémoire de travail : garder, comparer et mettre à jour des informations."
+    ],
+    [
+     "Qu'est-ce que la réserve cognitive ?",
+     "La « réserve » que le cerveau construit en apprenant des choses nouvelles et complexes toute sa vie, qui le protège avec l'âge."
+    ],
+    [
+     "Pourquoi une pause nature recharge-t-elle l'attention ?",
+     "La nature attire l'attention sans effort, ce qui laisse se reposer l'attention volontaire."
+    ],
+    [
+     "Que se passe-t-il dans le cerveau pendant la colère ?",
+     "L'alarme (amygdale) s'emballe et la partie qui réfléchit (cortex préfrontal) se met en veille quelques minutes."
+    ]
+   ]
+  },
+  {
+   "id": "sommeil",
+   "em": "🌙",
+   "nom": "Le sommeil",
+   "cartes": [
+    [
+     "L'astuce sommeil la plus puissante ?",
+     "Se lever à la même heure 7 jours sur 7 (1 h d'écart maximum le week-end)."
+    ],
+    [
+     "Jusqu'à quelle heure peut-on boire de la caféine ?",
+     "14 h. La moitié de la caféine est encore dans le corps 5 à 6 h après."
+    ],
+    [
+     "Quelle température pour la chambre ?",
+     "18 à 19 °C."
+    ],
+    [
+     "Que faire si on n'est pas endormi après 20 min ?",
+     "Se lever, lumière faible, activité calme sur papier, et revenir quand les paupières sont lourdes."
+    ],
+    [
+     "Pourquoi ne pas regarder l'heure la nuit ?",
+     "Ça déclenche le stress « il me reste X heures »."
+    ],
+    [
+     "Qu'est-ce que la fermeture des ports ?",
+     "Écrire les 3 choses à faire demain et 1 chose apprise, poser le papier loin du lit, et dire « Ports fermés »."
+    ],
+    [
+     "Quelle durée et quelle heure pour une sieste ?",
+     "10 à 20 minutes, avant 15 h."
+    ],
+    [
+     "Combien d'heures de sommeil pour un adulte ?",
+     "7 à 9 heures."
+    ],
+    [
+     "Pourquoi une douche tiède 1 h avant de dormir ?",
+     "La température du corps monte puis redescend, et cette descente aide à s'endormir."
+    ],
+    [
+     "L'écran gêne le sommeil à cause de quoi ?",
+     "De la lumière et du contenu quand on le regarde. Le son seul (bruit blanc, podcast calme) ne gêne pas."
+    ],
+    [
+     "Qu'est-ce que le mélange mental ?",
+     "Imaginer des objets sans lien commençant par chaque lettre d'un mot neutre, 5 à 10 s chacun."
+    ],
+    [
+     "Comment l'alcool agit-il sur le sommeil ?",
+     "Il endort, mais casse la 2e partie de la nuit (réveils, sommeil léger)."
+    ]
+   ]
+  },
+  {
+   "id": "respiration",
+   "em": "🌬️",
+   "nom": "Les respirations",
+   "cartes": [
+    [
+     "La règle d'or : comment accélérer ou freiner avec la respiration ?",
+     "Inspirer plus fort ou plus longtemps = accélérer. Expirer plus longtemps = freiner (calme)."
+    ],
+    [
+     "Comment faire la respiration Allumage ?",
+     "Assis : inspiration de 2 s par le nez, puis 2 expirations puissantes par la bouche. 6 fois maximum. Puis 2 fois : inspire par le nez (ventre), bloque 30 s, expire lentement par la bouche."
+    ],
+    [
+     "Où ne jamais faire l'Allumage ?",
+     "Debout, dans l'eau (bain, piscine), en conduisant. Toujours assis."
+    ],
+    [
+     "Comment faire le Retour au calme ?",
+     "Grande inspiration ventrale par le nez, blocage (10 à 30 s), puis expiration en petit filet par la bouche jusqu'à vider avec les abdos."
+    ],
+    [
+     "Qu'est-ce que le soupir physiologique ?",
+     "2 inspirations par le nez (une grande + une petite), puis une très longue expiration par la bouche."
+    ],
+    [
+     "Quel rythme pour la respiration carrée ?",
+     "4 s inspire, 4 s bloque, 4 s expire, 4 s bloque."
+    ],
+    [
+     "Que veut dire « 365 » en cohérence cardiaque ?",
+     "3 fois par jour, 6 respirations par minute, 5 minutes."
+    ],
+    [
+     "Quel rythme pour la 4-7-8 ?",
+     "Inspire 4 s, bloque 7 s, expire 8 s."
+    ],
+    [
+     "Que veut dire STOP pour la colère ?",
+     "Stop (ne rien faire), Temps de souffle (2 soupirs), Observer (relâcher et nommer l'émotion), Poursuivre (répondre calmement)."
+    ],
+    [
+     "Quelle respiration après un effort, quand on est essoufflé ?",
+     "Les lèvres pincées : inspirer par le nez, expirer 2 fois plus longtemps à travers les lèvres pincées."
+    ],
+    [
+     "Quel nerf est activé par une longue expiration ?",
+     "Le nerf vague, le « frein » du cœur."
+    ]
+   ]
+  },
+  {
+   "id": "nutrition",
+   "em": "🥗",
+   "nom": "Manger en douceur",
+   "cartes": [
+    [
+     "Comment se compose l'assiette en 3 parts ?",
+     "La moitié de légumes, un quart de protéines, un quart de féculents."
+    ],
+    [
+     "Quelle portion de viande cuite ?",
+     "100 à 150 g, la taille de la paume de la main."
+    ],
+    [
+     "Quelle portion de féculents cuits ?",
+     "1 à 2 poings fermés."
+    ],
+    [
+     "Quel rythme de perte de poids viser ?",
+     "0,5 à 2 kg par mois."
+    ],
+    [
+     "Quelles sont les 3 règles du repas plaisir ?",
+     "Rien à compenser, le savourer (assis, lentement, sans écran), un repas et pas un week-end."
+    ],
+    [
+     "Comment calculer l'IMC ?",
+     "Poids (kg) divisé par taille (m) × taille (m)."
+    ],
+    [
+     "À partir de quel IMC parle-t-on de surpoids ? D'obésité ?",
+     "Surpoids : 25. Obésité : 30."
+    ],
+    [
+     "Quel tour de taille est un signal d'alerte ?",
+     "Plus de 80 cm pour une femme, 94 cm pour un homme (risque élevé : 88 et 102 cm)."
+    ],
+    [
+     "Goutte : quelle boisson gêne le plus ?",
+     "La bière (même sans alcool), puis les sodas sucrés."
+    ],
+    [
+     "Goutte : quels sont les alliés ?",
+     "L'eau, les laitages, les œufs, les légumes, les fruits entiers."
+    ],
+    [
+     "Diabète : pourquoi marcher après le repas ?",
+     "Les muscles consomment le sucre : la glycémie monte moins."
+    ],
+    [
+     "Vegan : quel complément est obligatoire ?",
+     "La vitamine B12."
+    ],
+    [
+     "Sans gluten : quelles céréales contiennent du gluten ?",
+     "Le blé (et épeautre, kamut), l'orge et le seigle. L'avoine seulement si elle n'est pas certifiée."
+    ],
+    [
+     "L'oméga-3 le moins cher ?",
+     "L'huile de colza (ou de noix), 1 à 2 c. à soupe par jour en vinaigrette."
+    ],
+    [
+     "Faim ou envie : comment faire la différence ?",
+     "La faim monte doucement et n'importe quel aliment convient. L'envie arrive d'un coup et vise un aliment précis."
+    ],
+    [
+     "Combien de temps le cerveau met-il à sentir qu'on est rassasié ?",
+     "Environ 20 minutes."
+    ]
+   ]
+  },
+  {
+   "id": "sport",
+   "em": "🏃",
+   "nom": "Bouger",
+   "cartes": [
+    [
+     "Repères OMS pour l'activité d'un adulte ?",
+     "150 à 300 min modérées ou 75 à 150 min intenses par semaine, plus 2 séances de renforcement."
+    ],
+    [
+     "Comment savoir si l'effort est « modéré » ?",
+     "On peut parler mais pas chanter."
+    ],
+    [
+     "Comment savoir si l'effort est « intense » ?",
+     "On ne peut dire que quelques mots."
+    ],
+    [
+     "La séance vite / lent débutant ?",
+     "30 s rapides, 1 min 30 lentes, 5 tours, avec échauffement et retour au calme : 15 min."
+    ],
+    [
+     "Signes pour arrêter tout de suite et appeler le 15 ?",
+     "Douleur dans la poitrine, malaise, essoufflement anormal, palpitations."
+    ],
+    [
+     "Combien de temps tenir un étirement ?",
+     "20 à 30 secondes, doucement, sans à-coups."
+    ],
+    [
+     "Que faire toutes les 30 à 45 min assis ?",
+     "Se lever et faire quelques pas ou s'étirer."
+    ],
+    [
+     "Le Tabata, c'est quoi ?",
+     "8 × (20 s à fond, 10 s de repos). Très intense, pour les confirmés."
+    ]
+   ]
+  }
+ ]
+}

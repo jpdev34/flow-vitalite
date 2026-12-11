@@ -1,0 +1,482 @@
+{
+  "intro": [
+    "Links are sorted **from 100% free to paid**. You don't need to buy anything: everything you need is already in the app. Links open external websites (internet needed). Many are French websites.",
+    {
+      "note": "I include **no gyms, no celebrities, no products for sale**. If a specific video really helped you, send it to the creator: it may be added.",
+      "titre": "Carefully chosen links"
+    }
+  ],
+  "categories": [
+    {
+      "em": "🧩",
+      "nom": "Other apps by JPdev34",
+      "liens": [
+        {
+          "id": "analyse-comportementale",
+          "type": "site",
+          "nom": "Analyse comportementale (Behaviour Analysis)",
+          "url": "https://jpdev34.github.io/analyse-comportementale/",
+          "texte": "Understand behaviour, emotions, manipulation and scams. Free, no ads, no account (in French).",
+          "cout": 0
+        }
+      ]
+    },
+    {
+      "em": "🎤",
+      "nom": "TED talks",
+      "liens": [
+        {
+          "id": "ted-flow",
+          "type": "video",
+          "nom": "Mihaly Csikszentmihalyi: Flow, the secret to happiness",
+          "url": "https://www.ted.com/talks/mihaly_csikszentmihalyi_flow_the_secret_to_happiness",
+          "texte": "The researcher who discovered Flow explains it himself.",
+          "cout": 0
+        },
+        {
+          "id": "ted-sport",
+          "type": "video",
+          "nom": "Wendy Suzuki: the brain-changing benefits of exercise",
+          "url": "https://www.ted.com/talks/wendy_suzuki_the_brain_changing_benefits_of_exercise",
+          "texte": "A neuroscientist shows how exercise changes the brain.",
+          "cout": 0
+        },
+        {
+          "id": "ted-sommeil",
+          "type": "video",
+          "nom": "Matt Walker: Sleep is your superpower",
+          "url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower",
+          "texte": "A sleep specialist explains why sleep is vital for memory.",
+          "cout": 0
+        }
+      ]
+    },
+    {
+      "em": "🎬",
+      "nom": "Selected videos",
+      "liens": [
+        {
+          "id": "yt-flow",
+          "type": "video",
+          "nom": "Flow explained simply",
+          "url": "https://www.youtube.com/results?search_query=%C3%A9tat+de+flow+concentration+explication",
+          "texte": "Understanding the Flow state on video.",
+          "cout": 0
+        },
+        {
+          "id": "yt-schulte-fr",
+          "type": "video",
+          "nom": "Schulte in 1 minute",
+          "url": "https://youtu.be/lTzsz7lGAQo",
+          "texte": "How to use it for peripheral vision.",
+          "cout": 0
+        },
+        {
+          "id": "yt-schulte",
+          "type": "video",
+          "nom": "Schulte: demonstration",
+          "url": "https://youtu.be/4R1kycHqsqM",
+          "texte": "A demonstration of the exercise.",
+          "cout": 0
+        },
+        {
+          "id": "mymooc-coherence",
+          "type": "video",
+          "nom": "Guided cardiac coherence (5 min)",
+          "url": "https://www.my-mooc.com/fr/video/coherence-cardiaque-exercice-5-min-849437a1-5180-4842-aa0e-838ef4581a84",
+          "texte": "Follow the video for 5 minutes, without doing anything else.",
+          "cout": 0
+        },
+        {
+          "id": "yt-478",
+          "type": "video",
+          "nom": "Guided 4-7-8",
+          "url": "https://youtu.be/wfSQl8-TFzc",
+          "texte": "To follow the rhythm step by step.",
+          "cout": 0
+        },
+        {
+          "id": "yt-palais",
+          "type": "video",
+          "nom": "The memory palace",
+          "url": "https://youtu.be/EOFquQnQxfw",
+          "texte": "A clear video with an example.",
+          "cout": 0
+        },
+        {
+          "id": "yt-feynman",
+          "type": "video",
+          "nom": "Feynman in 1 minute",
+          "url": "https://youtu.be/PHQ-yNROoQE",
+          "texte": "The principle in under a minute.",
+          "cout": 0
+        },
+        {
+          "id": "carte-mentale-guide",
+          "type": "site",
+          "nom": "Making a mind map",
+          "url": "https://www.mescartesmentales.fr/unecartementale/comment-realiser-une-carte-mentale/",
+          "texte": "A clear, step-by-step guide with examples. The article is free (the site also sells books, no need to buy them).",
+          "cout": 0
+        },
+        {
+          "id": "yt-bruit-brun",
+          "type": "video",
+          "nom": "Brown noise to listen to",
+          "url": "https://youtu.be/WJkI6Gw04eY",
+          "texte": "To try while working or reading. The app also makes one, without internet.",
+          "cout": 0
+        }
+      ]
+    },
+    {
+      "em": "🧠",
+      "nom": "Brain and focus",
+      "liens": [
+        {
+          "id": "humanbenchmark",
+          "type": "site",
+          "nom": "Human Benchmark",
+          "url": "https://humanbenchmark.com",
+          "texte": "Free tests: number memory, Chimp Test, reflexes.",
+          "cout": 0
+        },
+        {
+          "id": "brainworkshop",
+          "type": "appli",
+          "nom": "Brain Workshop",
+          "url": "https://brainworkshop.sourceforge.net",
+          "texte": "Free, open-source N-back software for computers.",
+          "cout": 0
+        },
+        {
+          "id": "pomofocus",
+          "type": "site",
+          "nom": "Pomofocus",
+          "url": "https://pomofocus.io",
+          "texte": "A free online Pomodoro timer. Paid options aren't needed to start.",
+          "cout": 2
+        },
+        {
+          "id": "mynoise",
+          "type": "site",
+          "nom": "myNoise",
+          "url": "https://mynoise.net",
+          "texte": "Adjustable background sounds (rain, brown noise, café…). Free, funded by donations.",
+          "cout": 1
+        }
+      ]
+    },
+    {
+      "em": "🧘",
+      "nom": "Breathing and meditation",
+      "liens": [
+        {
+          "id": "respirelax",
+          "type": "appli",
+          "nom": "RespiRelax+",
+          "url": "https://play.google.com/store/search?q=RespiRelax%2B&c=apps",
+          "texte": "Free cardiac coherence app (in French, also on iPhone).",
+          "cout": 0
+        },
+        {
+          "id": "petitbambou",
+          "type": "appli",
+          "nom": "Petit Bambou",
+          "url": "https://www.petitbambou.com",
+          "texte": "Guided meditations in French. **The free version is limited** (a discovery programme and a few sessions); the rest needs a subscription.",
+          "cout": 2
+        },
+        {
+          "id": "insighttimer",
+          "type": "appli",
+          "nom": "Insight Timer",
+          "url": "https://insighttimer.com/fr",
+          "texte": "Thousands of free meditations, in English and many other languages. Optional subscription, not needed.",
+          "cout": 2
+        }
+      ]
+    },
+    {
+      "em": "🌙",
+      "nom": "Sleep",
+      "liens": [
+        {
+          "id": "inserm-sommeil",
+          "type": "site",
+          "nom": "Inserm: sleep",
+          "url": "https://www.inserm.fr/dossier/sommeil/",
+          "texte": "The file from the French national institute of medical research (in French).",
+          "cout": 0
+        },
+        {
+          "id": "insv",
+          "type": "site",
+          "nom": "Institut National du Sommeil et de la Vigilance",
+          "url": "https://institut-sommeil-vigilance.org",
+          "texte": "Advice, tests and practical sheets (in French).",
+          "cout": 0
+        },
+        {
+          "id": "morphee",
+          "type": "site",
+          "nom": "Réseau Morphée",
+          "url": "https://reseau-morphee.fr",
+          "texte": "A health network for sleep disorders, with questionnaires (in French).",
+          "cout": 0
+        }
+      ]
+    },
+    {
+      "em": "🥗",
+      "nom": "Nutrition and dietitians",
+      "liens": [
+        {
+          "id": "mangerbouger",
+          "type": "site",
+          "nom": "Manger Bouger",
+          "url": "https://www.mangerbouger.fr",
+          "texte": "The official French public health website: guidelines, recipes, ideas (in French).",
+          "cout": 0
+        },
+        {
+          "id": "afdn",
+          "type": "site",
+          "nom": "AFDN: find a dietitian (France)",
+          "url": "https://www.afdn.org",
+          "texte": "French association of dietitians (directory of qualified dietitians).",
+          "cout": 0
+        },
+        {
+          "id": "annuaire-sante",
+          "type": "site",
+          "nom": "Health directory of the French national health insurance",
+          "url": "https://annuairesante.ameli.fr",
+          "texte": "Find a doctor (including nutrition doctors) near you (France).",
+          "cout": 0
+        },
+        {
+          "id": "ciqual",
+          "type": "site",
+          "nom": "Ciqual table",
+          "url": "https://ciqual.anses.fr",
+          "texte": "The nutritional composition of more than 3,000 foods (Anses, France).",
+          "cout": 0
+        },
+        {
+          "id": "anses",
+          "type": "site",
+          "nom": "Anses",
+          "url": "https://www.anses.fr",
+          "texte": "The French food safety agency: opinions and guidelines.",
+          "cout": 0
+        }
+      ]
+    },
+    {
+      "em": "🩺",
+      "nom": "Diets and illnesses",
+      "liens": [
+        {
+          "id": "ameli-goutte",
+          "type": "site",
+          "nom": "Ameli: gout",
+          "url": "https://www.ameli.fr/assure/sante/themes/goutte",
+          "texte": "Understanding gout and its treatment (in French).",
+          "cout": 0
+        },
+        {
+          "id": "ameli-diabete",
+          "type": "site",
+          "nom": "Ameli: diabetes",
+          "url": "https://www.ameli.fr/assure/sante/themes/diabete",
+          "texte": "Understanding diabetes, food and follow-up (in French).",
+          "cout": 0
+        },
+        {
+          "id": "federation-diabetiques",
+          "type": "site",
+          "nom": "Fédération Française des Diabétiques",
+          "url": "https://www.federationdesdiabetiques.org",
+          "texte": "French patients' association: information, recipes, support.",
+          "cout": 1
+        },
+        {
+          "id": "afdiag",
+          "type": "site",
+          "nom": "AFDIAG (gluten-free)",
+          "url": "https://www.afdiag.fr",
+          "texte": "French association of gluten-intolerant people: coeliac disease, products, recipes.",
+          "cout": 1
+        },
+        {
+          "id": "vegetarisme",
+          "type": "site",
+          "nom": "Association Végétarienne de France",
+          "url": "https://www.vegetarisme.fr",
+          "texte": "Guidelines for a balanced vegetarian and vegan diet (in French).",
+          "cout": 1
+        }
+      ]
+    },
+    {
+      "em": "🏃",
+      "nom": "Exercise",
+      "liens": [
+        {
+          "id": "oms-activite",
+          "type": "site",
+          "nom": "WHO: physical activity",
+          "url": "https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity",
+          "texte": "The official recommendations by age.",
+          "cout": 0
+        },
+        {
+          "id": "nike-ntc",
+          "type": "appli",
+          "nom": "Nike Training Club",
+          "url": "https://www.nike.com/fr/ntc-app",
+          "texte": "Guided video workouts. Free, but designed for people already comfortable with sport: start with the app's drawn exercises instead.",
+          "cout": 0,
+          "rang": 9
+        },
+        {
+          "id": "geocaching",
+          "type": "appli",
+          "nom": "Geocaching",
+          "url": "https://www.geocaching.com",
+          "texte": "A treasure hunt while walking. Free to start, optional subscription.",
+          "cout": 2
+        }
+      ]
+    },
+    {
+      "em": "🃏",
+      "nom": "Revision cards",
+      "liens": [
+        {
+          "id": "anki",
+          "type": "site",
+          "nom": "Anki (computer)",
+          "url": "https://apps.ankiweb.net",
+          "texte": "The official site to download Anki for free.",
+          "cout": 1
+        },
+        {
+          "id": "ankidroid",
+          "type": "appli",
+          "nom": "AnkiDroid (Android)",
+          "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki",
+          "texte": "Free Anki on Android.",
+          "cout": 1
+        },
+        {
+          "id": "ankiweb",
+          "type": "site",
+          "nom": "AnkiWeb",
+          "url": "https://ankiweb.net",
+          "texte": "Sync your cards and review in the browser.",
+          "cout": 0
+        }
+      ]
+    },
+    {
+      "em": "🆘",
+      "nom": "Need help",
+      "liens": [
+        {
+          "id": "3114",
+          "type": "site",
+          "nom": "3114: suicide prevention (France)",
+          "url": "https://3114.fr",
+          "texte": "Free national number, 24/7, if you have dark thoughts or for a loved one. UK: Samaritans 116 123. US: 988.",
+          "cout": 0
+        },
+        {
+          "id": "jpdev",
+          "type": "site",
+          "nom": "Other free apps by JPdev34",
+          "url": "https://jpdev34.github.io/",
+          "texte": "Practical English, Technician's Atlas, Behaviour Analysis…",
+          "cout": 1
+        }
+      ]
+    },
+    {
+      "em": "🛒",
+      "nom": "Choosing your shopping well",
+      "liens": [
+        {
+          "id": "openfoodfacts",
+          "type": "appli",
+          "nom": "Open Food Facts",
+          "url": "https://fr.openfoodfacts.org",
+          "texte": "Scan a product's barcode: Nutri-Score, additives, level of processing. Non-profit, **100% free**.",
+          "cout": 0
+        },
+        {
+          "id": "yuka",
+          "type": "appli",
+          "nom": "Yuka",
+          "url": "https://yuka.io",
+          "texte": "Scan a product and see its rating (food and cosmetics). Free, with an optional paid version. The rating is a guide: a poorly rated product now and then is no big deal.",
+          "cout": 2
+        }
+      ]
+    },
+    {
+      "em": "📞",
+      "nom": "Free, anonymous help (France)",
+      "liens": [
+        {
+          "id": "drogues-info",
+          "type": "site",
+          "nom": "Drogues Info Service: 0 800 23 13 13",
+          "url": "https://www.drogues-info-service.fr",
+          "texte": "Drugs, alcohol, cannabis: listening, advice and addresses near you. Free, anonymous, 7 days a week, 8 am to 2 am.",
+          "cout": 0
+        },
+        {
+          "id": "alcool-info",
+          "type": "site",
+          "nom": "Alcool Info Service: 0 980 980 930",
+          "url": "https://www.alcool-info-service.fr",
+          "texte": "For you or a loved one. Anonymous, 7 days a week, 8 am to 2 am (standard call rate).",
+          "cout": 0
+        },
+        {
+          "id": "filsantejeunes",
+          "type": "site",
+          "nom": "Fil Santé Jeunes: 0 800 235 236",
+          "url": "https://www.filsantejeunes.com",
+          "texte": "For ages 12-25: health, mood, sexuality, drugs, bullying. Free, anonymous, 7 days a week, 9 am to 11 pm.",
+          "cout": 0
+        },
+        {
+          "id": "3018",
+          "type": "site",
+          "nom": "3018: bullying at school and online",
+          "url": "https://e-enfance.org/numero-3018/",
+          "texte": "Teasing about looks, insults, rumours, shared photos… Free, anonymous, 7 days a week, 9 am to 11 pm, also as an app.",
+          "cout": 0
+        },
+        {
+          "id": "ffab",
+          "type": "site",
+          "nom": "Anorexie Boulimie Info Écoute: 09 69 325 900",
+          "url": "https://www.ffab.fr",
+          "texte": "Eating disorders, for you or a loved one.",
+          "cout": 0
+        },
+        {
+          "id": "tabac-info",
+          "type": "site",
+          "nom": "Tabac Info Service: 39 89",
+          "url": "https://www.tabac-info-service.fr",
+          "texte": "A free stop-smoking specialist to help you quit, with a coaching app.",
+          "cout": 0
+        }
+      ]
+    }
+  ]
+}

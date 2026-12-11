@@ -1,0 +1,3018 @@
+{
+ "intro": [
+  "Bouger, c'est le meilleur « médicament » pour le cerveau : le cardio fait produire du **BDNF**, une sorte d'engrais pour les neurones, surtout ceux de la mémoire. Ça améliore aussi le sommeil, l'humeur et aide à perdre du poids en douceur.",
+  {
+   "note": "Les repères de l'Organisation mondiale de la santé pour les adultes : **150 à 300 minutes par semaine d'activité modérée** (marche rapide : tu peux parler mais pas chanter) **ou 75 à 150 minutes d'activité intense** (tu ne peux dire que quelques mots), **plus 2 séances de renforcement musculaire**. Et le moins de temps assis possible. Mais **chaque minute compte** : 10 minutes, c'est déjà mieux que rien.",
+   "titre": "Combien ?"
+  },
+  "Choisis ton niveau ci-dessous. Chaque niveau a sa semaine type et ses séances avec **minuteur sonore** : tu n'as qu'à écouter les bips."
+ ],
+ "securite": [
+  "Avant de commencer un sport intense, **demande l'avis de ton médecin** si tu as plus de 40-45 ans et que tu ne bougeais pas, si tu as un problème de cœur, de tension, de diabète, de dos ou d'articulations, ou un poids élevé.",
+  "**Arrête immédiatement** et appelle le **15** en cas de douleur dans la poitrine, d'essoufflement anormal, de palpitations, de malaise ou de vertige.",
+  "Douleur qui descend dans la jambe, ou plus forte le lendemain : réduis, fais une pause et parles-en à un professionnel.",
+  "Pas d'effort intense dans les 2 h avant le coucher. Bois de l'eau avant, pendant et après."
+ ],
+ "niveaux": [
+  {
+   "id": "reprise",
+   "em": "🐢",
+   "nom": "Reprise douce",
+   "pour": "Tu ne bouges presque pas, tu as un poids élevé, mal au dos ou aux genoux, ou tu reprends après une blessure.",
+   "resume": "marche tranquille 10 à 30 min",
+   "texte": [
+    "Ici, **aucune course, aucun saut**. On marche à allure tranquille : tu dois pouvoir **parler sans être essoufflé**. On choisit chaque jour le plan qui correspond à sa forme.",
+    {
+     "table": {
+      "head": [
+       "Plan",
+       "Pour quel jour",
+       "Ce que tu fais"
+      ],
+      "rows": [
+       [
+        "**Plan doux**",
+        "Jour où le corps tire",
+        "2 petites marches de 10 min (matin et après-midi), sur terrain plat"
+       ],
+       [
+        "**Plan normal**",
+        "Jour ordinaire",
+        "25 à 30 minutes d'un coup"
+       ],
+       [
+        "**Plan bonne forme**",
+        "Jour où tu te sens bien",
+        "35 à 40 minutes, avec une pause assise si besoin"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Passe au niveau Débutant quand tu marches 30 minutes sans douleur, 5 jours par semaine, depuis 3 semaines (et avec l'accord de ton médecin ou kiné si tu as un souci de santé).",
+     "titre": "Quand passer au niveau suivant ?"
+    }
+   ],
+   "semaine": {
+    "head": [
+     "Semaines",
+     "Objectif"
+    ],
+    "rows": [
+     [
+      "Semaine 1",
+      "4 sorties, peu importe le plan"
+     ],
+     [
+      "Semaine 2",
+      "5 sorties"
+     ],
+     [
+      "Semaines 3 et 4",
+      "5 sorties, dont au moins 1 « bonne forme »"
+     ],
+     [
+      "Ensuite",
+      "Allonge doucement, ou passe au niveau Débutant"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Marche douce guidée",
+     "duree": "20 min",
+     "texte": [
+      "Le minuteur te rappelle de garder une allure tranquille et de te redresser.",
+      {
+       "exo": "marche"
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       120,
+       "Marche lente pour démarrer",
+       "marche"
+      ],
+      [
+       "slow",
+       240,
+       "Marche tranquille, tu peux parler",
+       "marche"
+      ],
+      [
+       "fast",
+       60,
+       "Un peu plus vite si tu te sens bien (toujours sans essoufflement)"
+      ],
+      [
+       "slow",
+       240,
+       "Marche tranquille, tu peux parler",
+       "marche"
+      ],
+      [
+       "fast",
+       60,
+       "Un peu plus vite si tu te sens bien (toujours sans essoufflement)"
+      ],
+      [
+       "slow",
+       240,
+       "Marche tranquille, tu peux parler",
+       "marche"
+      ],
+      [
+       "fast",
+       60,
+       "Un peu plus vite si tu te sens bien (toujours sans essoufflement)"
+      ],
+      [
+       "cool",
+       120,
+       "Ralentis doucement"
+      ]
+     ]
+    },
+    {
+     "nom": "Renforcement sur chaise",
+     "duree": "10 min",
+     "texte": [
+      "Touche chaque exercice pour voir **le dessin du mouvement** et les erreurs à éviter :",
+      {
+       "steps": [
+        {
+         "t": "**Lever de chaise** : se lever et se rasseoir lentement, sans les mains si possible.",
+         "exo": "lever-chaise"
+        },
+        {
+         "t": "**Pompes contre le mur** : mains au mur, bras tendus, plie les coudes.",
+         "exo": "pompes-mur"
+        },
+        {
+         "t": "**Montées sur la pointe des pieds**, en se tenant à une chaise.",
+         "exo": "pointes-pieds"
+        },
+        {
+         "t": "**Lever de genoux assis** : assis, lève un genou puis l'autre.",
+         "exo": "lever-genoux-assis"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       120,
+       "Échauffement : marche sur place, rotations des bras et des chevilles"
+      ],
+      [
+       "fast",
+       30,
+       "Lever de chaise · tour 1/2",
+       "lever-chaise"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pompes contre le mur · tour 1/2",
+       "pompes-mur"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pointes des pieds · tour 1/2",
+       "pointes-pieds"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Genoux assis · tour 1/2",
+       "lever-genoux-assis"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Lever de chaise · tour 2/2",
+       "lever-chaise"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pompes contre le mur · tour 2/2",
+       "pompes-mur"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pointes des pieds · tour 2/2",
+       "pointes-pieds"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Genoux assis · tour 2/2",
+       "lever-genoux-assis"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "cool",
+       60,
+       "Retour au calme et étirements"
+      ]
+     ]
+    },
+    {
+     "nom": "Bouger assis (bureau ou canapé)",
+     "duree": "5 min",
+     "texte": [
+      "Rotations des épaules, des poignets et des chevilles, tendre une jambe puis l'autre, grandir le dos. À faire toutes les heures."
+     ],
+     "phases": [
+      [
+       "warm",
+       60,
+       "Rotations des épaules en arrière",
+       "rotations-bras"
+      ],
+      [
+       "slow",
+       60,
+       "Tends une jambe, puis l'autre"
+      ],
+      [
+       "slow",
+       60,
+       "Rotations des chevilles et des poignets"
+      ],
+      [
+       "slow",
+       60,
+       "Grandis-toi, étire les bras vers le plafond"
+      ],
+      [
+       "cool",
+       60,
+       "Respire lentement, relâche"
+      ]
+     ]
+    }
+   ],
+   "liens": [
+    "mangerbouger",
+    "geocaching"
+   ]
+  },
+  {
+   "id": "debutant",
+   "em": "🌱",
+   "nom": "Débutant",
+   "pour": "Tu marches sans problème et tu veux commencer à vraiment bouger.",
+   "resume": "15 min en alternant vite et lent",
+   "texte": [
+    "La séance de 15 minutes n'est pas un sport précis : c'est une **façon de bouger**. Tu alternes **rapide** (tu ne peux dire que quelques mots) et **lent** (tu récupères). Choisis une option et garde-la :",
+    {
+     "table": {
+      "head": [
+       "Option",
+       "Rapide",
+       "Lent"
+      ],
+      "rows": [
+       [
+        "**Dehors**",
+        "Marche très rapide ou petite course",
+        "Marche"
+       ],
+       [
+        "**Maison, sans matériel**",
+        "Montées de genoux, squats, jumping jacks (en changeant)",
+        "Marche sur place"
+       ],
+       [
+        "**Escaliers**",
+        "Monter vite (tiens la rampe)",
+        "Redescendre tranquillement"
+       ],
+       [
+        "**Vélo**",
+        "Pédaler fort",
+        "Pédaler doucement"
+       ]
+      ]
+     }
+    },
+    "Pourquoi 15 minutes suffisent : 15 min intenses, 5 jours par semaine = 75 min, le minimum recommandé pour l'effort intense."
+   ],
+   "semaine": {
+    "head": [
+     "Jour",
+     "Séance"
+    ],
+    "rows": [
+     [
+      "Lundi",
+      "Vite / lent 15 min"
+     ],
+     [
+      "Mardi",
+      "Marche 30 min"
+     ],
+     [
+      "Mercredi",
+      "Vite / lent 15 min + renforcement débutant"
+     ],
+     [
+      "Jeudi",
+      "Repos ou balade"
+     ],
+     [
+      "Vendredi",
+      "Vite / lent 15 min"
+     ],
+     [
+      "Samedi",
+      "Activité plaisir (vélo, danse, piscine…)"
+     ],
+     [
+      "Dimanche",
+      "Repos"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Vite / lent débutant",
+     "duree": "15 min",
+     "texte": [
+      "30 secondes rapides, 1 minute 30 lente, 5 tours."
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Échauffement : marche rapide, bouge les bras"
+      ],
+      [
+       "fast",
+       30,
+       "RAPIDE : tu ne peux dire que quelques mots · tour 1/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lent : marche, respire, récupère · tour 1/5"
+      ],
+      [
+       "fast",
+       30,
+       "RAPIDE : tu ne peux dire que quelques mots · tour 2/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lent : marche, respire, récupère · tour 2/5"
+      ],
+      [
+       "fast",
+       30,
+       "RAPIDE : tu ne peux dire que quelques mots · tour 3/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lent : marche, respire, récupère · tour 3/5"
+      ],
+      [
+       "fast",
+       30,
+       "RAPIDE : tu ne peux dire que quelques mots · tour 4/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lent : marche, respire, récupère · tour 4/5"
+      ],
+      [
+       "fast",
+       30,
+       "RAPIDE : tu ne peux dire que quelques mots · tour 5/5"
+      ],
+      [
+       "slow",
+       90,
+       "Lent : marche, respire, récupère · tour 5/5"
+      ],
+      [
+       "cool",
+       120,
+       "Retour au calme : marche lente, puis étire-toi"
+      ]
+     ]
+    },
+    {
+     "nom": "Renforcement débutant",
+     "duree": "10 min",
+     "texte": [
+      "Touche chaque exercice pour voir **le dessin du mouvement** et les erreurs à éviter :",
+      {
+       "steps": [
+        {
+         "t": "**Squats** (ou lever de chaise) : 10.",
+         "exo": "squat"
+        },
+        {
+         "t": "**Pompes** sur les genoux ou contre une table : 5 à 10.",
+         "exo": "pompes-genoux"
+        },
+        {
+         "t": "**Gainage** sur les avant-bras et les genoux : 20 s.",
+         "exo": "gainage"
+        },
+        {
+         "t": "**Pont fessier** : allongé, monte le bassin : 10.",
+         "exo": "pont-fessier"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Échauffement : marche sur place, rotations des bras et des chevilles"
+      ],
+      [
+       "fast",
+       30,
+       "Squats · tour 1/2",
+       "squat"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pompes sur les genoux · tour 1/2",
+       "pompes-genoux"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Gainage · tour 1/2",
+       "gainage"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pont fessier · tour 1/2",
+       "pont-fessier"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Squats · tour 2/2",
+       "squat"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pompes sur les genoux · tour 2/2",
+       "pompes-genoux"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Gainage · tour 2/2",
+       "gainage"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       30,
+       "Pont fessier · tour 2/2",
+       "pont-fessier"
+      ],
+      [
+       "rest",
+       30,
+       "Repos, respire"
+      ],
+      [
+       "cool",
+       120,
+       "Retour au calme et étirements"
+      ]
+     ]
+    }
+   ],
+   "liens": [
+    "mangerbouger"
+   ]
+  },
+  {
+   "id": "intermediaire",
+   "em": "🔥",
+   "nom": "Intermédiaire",
+   "pour": "Tu fais déjà 15 min vite / lent sans difficulté depuis 3 semaines.",
+   "resume": "1 min vite / 1 min lent + renforcement 2 fois",
+   "texte": [
+    "On passe à **1 minute rapide / 1 minute lente**, et 2 séances de renforcement par semaine. Tu peux allonger à 20-25 minutes et ajouter une sortie longue tranquille le week-end."
+   ],
+   "semaine": {
+    "head": [
+     "Jour",
+     "Séance"
+    ],
+    "rows": [
+     [
+      "Lundi",
+      "Vite / lent 1/1 (15-20 min)"
+     ],
+     [
+      "Mardi",
+      "Renforcement intermédiaire"
+     ],
+     [
+      "Mercredi",
+      "Sortie tranquille 30-40 min"
+     ],
+     [
+      "Jeudi",
+      "Vite / lent 1/1"
+     ],
+     [
+      "Vendredi",
+      "Renforcement intermédiaire"
+     ],
+     [
+      "Samedi",
+      "Sortie longue tranquille (45-60 min) ou activité plaisir"
+     ],
+     [
+      "Dimanche",
+      "Repos"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Vite / lent normal",
+     "duree": "15 min",
+     "texte": [
+      "1 minute rapide, 1 minute lente, 5 tours."
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Échauffement : marche rapide, bouge les bras"
+      ],
+      [
+       "fast",
+       60,
+       "RAPIDE · tour 1/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lent, récupère · tour 1/5"
+      ],
+      [
+       "fast",
+       60,
+       "RAPIDE · tour 2/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lent, récupère · tour 2/5"
+      ],
+      [
+       "fast",
+       60,
+       "RAPIDE · tour 3/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lent, récupère · tour 3/5"
+      ],
+      [
+       "fast",
+       60,
+       "RAPIDE · tour 4/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lent, récupère · tour 4/5"
+      ],
+      [
+       "fast",
+       60,
+       "RAPIDE · tour 5/5"
+      ],
+      [
+       "slow",
+       60,
+       "Lent, récupère · tour 5/5"
+      ],
+      [
+       "cool",
+       120,
+       "Retour au calme : marche lente, puis étire-toi"
+      ]
+     ]
+    },
+    {
+     "nom": "Renforcement intermédiaire",
+     "duree": "15 min",
+     "texte": [
+      "Touche chaque exercice pour voir **le dessin du mouvement** et les erreurs à éviter :",
+      {
+       "steps": [
+        {
+         "t": "**Squats** : 15.",
+         "exo": "squat"
+        },
+        {
+         "t": "**Pompes** (sur les pieds ou les genoux) : 10.",
+         "exo": "pompes"
+        },
+        {
+         "t": "**Fentes alternées** : 10 par jambe.",
+         "exo": "fentes"
+        },
+        {
+         "t": "**Gainage** : 30 s.",
+         "exo": "gainage"
+        },
+        {
+         "t": "**Superman** : allongé sur le ventre, lève bras et jambes : 10.",
+         "exo": "superman"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       180,
+       "Échauffement : marche sur place, rotations des bras et des chevilles"
+      ],
+      [
+       "fast",
+       40,
+       "Squats · tour 1/3",
+       "squat"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Pompes · tour 1/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Fentes alternées · tour 1/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Gainage · tour 1/3",
+       "gainage"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Superman · tour 1/3",
+       "superman"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Squats · tour 2/3",
+       "squat"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Pompes · tour 2/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Fentes alternées · tour 2/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Gainage · tour 2/3",
+       "gainage"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Superman · tour 2/3",
+       "superman"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Squats · tour 3/3",
+       "squat"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Pompes · tour 3/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Fentes alternées · tour 3/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Gainage · tour 3/3",
+       "gainage"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Superman · tour 3/3",
+       "superman"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "cool",
+       120,
+       "Retour au calme et étirements"
+      ]
+     ]
+    }
+   ],
+   "liens": [
+    "mangerbouger"
+   ]
+  },
+  {
+   "id": "confirme",
+   "em": "🏆",
+   "nom": "Confirmé",
+   "pour": "Tu fais du sport régulièrement depuis plusieurs mois, sans souci de santé.",
+   "resume": "fractionné 30/30 ou Tabata + renforcement",
+   "texte": [
+    "Au niveau confirmé, on joue avec l'**intensité** : fractionné court (30 s / 30 s), Tabata (20 s à fond / 10 s de repos), et un renforcement plus complet. Garde au moins 1 jour de repos complet par semaine : c'est pendant la récupération que le corps progresse.",
+    {
+     "warn": "Le Tabata est très intense : seulement si tu n'as aucun problème de cœur et après un vrai échauffement.",
+     "titre": "Attention"
+    }
+   ],
+   "semaine": {
+    "head": [
+     "Jour",
+     "Séance"
+    ],
+    "rows": [
+     [
+      "Lundi",
+      "Fractionné 30/30 (20 min)"
+     ],
+     [
+      "Mardi",
+      "Renforcement confirmé"
+     ],
+     [
+      "Mercredi",
+      "Endurance tranquille 45 min"
+     ],
+     [
+      "Jeudi",
+      "Tabata + gainage"
+     ],
+     [
+      "Vendredi",
+      "Renforcement confirmé"
+     ],
+     [
+      "Samedi",
+      "Sortie longue ou sport collectif"
+     ],
+     [
+      "Dimanche",
+      "Repos, étirements, yoga doux"
+     ]
+    ]
+   },
+   "seances": [
+    {
+     "nom": "Fractionné 30/30",
+     "duree": "20 min",
+     "texte": [
+      "30 s très rapides, 30 s lentes, 12 tours."
+     ],
+     "phases": [
+      [
+       "warm",
+       300,
+       "Échauffement : marche rapide, bouge les bras"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 1/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 1/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 2/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 2/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 3/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 3/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 4/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 4/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 5/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 5/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 6/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 6/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 7/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 7/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 8/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 8/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 9/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 9/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 10/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 10/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 11/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 11/12"
+      ],
+      [
+       "fast",
+       30,
+       "À FOND (mais en contrôle) · tour 12/12"
+      ],
+      [
+       "slow",
+       30,
+       "Récupère en marchant · tour 12/12"
+      ],
+      [
+       "cool",
+       180,
+       "Retour au calme : marche lente, puis étire-toi"
+      ]
+     ]
+    },
+    {
+     "nom": "Tabata",
+     "duree": "14 min",
+     "texte": [
+      "8 × (20 s à fond / 10 s de repos), après un vrai échauffement. Burpees, squats sautés, montées de genoux…"
+     ],
+     "phases": [
+      [
+       "warm",
+       300,
+       "Échauffement complet : trottine, montées de genoux, rotations",
+       "montees-genoux"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 1/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 1/8"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 2/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 2/8"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 3/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 3/8"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 4/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 4/8"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 5/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 5/8"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 6/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 6/8"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 7/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 7/8"
+      ],
+      [
+       "fast",
+       20,
+       "À FOND ! · tour 8/8"
+      ],
+      [
+       "slow",
+       10,
+       "Repos · tour 8/8"
+      ],
+      [
+       "cool",
+       300,
+       "Retour au calme 5 min : marche, étirements"
+      ]
+     ]
+    },
+    {
+     "nom": "Renforcement confirmé",
+     "duree": "20 min",
+     "texte": [
+      "Touche chaque exercice pour voir **le dessin du mouvement** et les erreurs à éviter :",
+      {
+       "steps": [
+        {
+         "t": "**Squats sautés** ou squats lestés : 15.",
+         "exo": "squat-saute"
+        },
+        {
+         "t": "**Pompes** : 15.",
+         "exo": "pompes"
+        },
+        {
+         "t": "**Fentes sautées** ou fentes arrière : 10 par jambe.",
+         "exo": "fentes"
+        },
+        {
+         "t": "**Gainage latéral** : 30 s par côté.",
+         "exo": "gainage-lateral"
+        },
+        {
+         "t": "**Burpees** : 8.",
+         "exo": "burpees"
+        },
+        {
+         "t": "**Mountain climbers** : 30 s.",
+         "exo": "mountain-climbers"
+        }
+       ]
+      }
+     ],
+     "phases": [
+      [
+       "warm",
+       300,
+       "Échauffement : marche sur place, rotations des bras et des chevilles"
+      ],
+      [
+       "fast",
+       40,
+       "Squats sautés · tour 1/3",
+       "squat-saute"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Pompes · tour 1/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Fentes · tour 1/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Gainage latéral · tour 1/3",
+       "gainage-lateral"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Burpees · tour 1/3",
+       "burpees"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Mountain climbers · tour 1/3",
+       "mountain-climbers"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Squats sautés · tour 2/3",
+       "squat-saute"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Pompes · tour 2/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Fentes · tour 2/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Gainage latéral · tour 2/3",
+       "gainage-lateral"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Burpees · tour 2/3",
+       "burpees"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Mountain climbers · tour 2/3",
+       "mountain-climbers"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Squats sautés · tour 3/3",
+       "squat-saute"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Pompes · tour 3/3",
+       "pompes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Fentes · tour 3/3",
+       "fentes"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Gainage latéral · tour 3/3",
+       "gainage-lateral"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Burpees · tour 3/3",
+       "burpees"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "fast",
+       40,
+       "Mountain climbers · tour 3/3",
+       "mountain-climbers"
+      ],
+      [
+       "rest",
+       20,
+       "Repos, respire"
+      ],
+      [
+       "cool",
+       180,
+       "Retour au calme et étirements"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "em": "🚶",
+   "titre": "Bouger dans la journée, sans effort",
+   "texte": [
+    {
+     "ul": [
+      "Lève-toi et fais quelques pas toutes les 30 à 45 minutes assis (mets un minuteur).",
+      "Prends les escaliers au lieu de l'ascenseur, au moins pour 1 ou 2 étages.",
+      "Descends du bus un arrêt plus tôt.",
+      "Marche 10 minutes après le repas : c'est excellent pour le sucre dans le sang.",
+      "Téléphone en marchant.",
+      "Objectif podomètre : bats ta moyenne de la semaine précédente, en douceur (7 000 à 10 000 pas par jour, c'est très bien)."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🎈",
+   "titre": "Idées pour ne pas s'ennuyer",
+   "texte": [
+    {
+     "ul": [
+      "**Géocaching** : une appli gratuite de chasse au trésor. Des milliers de petites boîtes sont cachées près de chez toi.",
+      "**Un nouveau chemin par semaine** : un quartier, un bord de rivière, un village voisin.",
+      "**La balade filmée** : 10 secondes par sortie, un petit film au bout d'un mois.",
+      "**Podcast ou livre audio** en marchant : le temps passe deux fois plus vite.",
+      "**Danse** dans ton salon sur 3 chansons.",
+      "Marche nordique, vélo d'appartement, natation, aquagym, qi gong, tai-chi, yoga doux, randonnée en groupe."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🔥",
+   "titre": "L'échauffement (toujours !)",
+   "texte": [
+    {
+     "steps": [
+      {
+       "t": "2 min de **marche rapide** ou de marche sur place.",
+       "exo": "marche"
+      },
+      {
+       "t": "**Rotations** : chevilles, genoux, hanches, épaules, cou (doucement).",
+       "exo": "rotations-bras"
+      },
+      {
+       "t": "Quelques **montées de genoux** et **talons-fesses** lents.",
+       "exo": "montees-genoux"
+      },
+      "Augmente progressivement l'allure."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🧘",
+   "titre": "Les étirements après l'effort",
+   "texte": [
+    "Doucement, sans à-coups, 20 à 30 secondes chacun, en respirant :",
+    {
+     "steps": [
+      {
+       "t": "**Mollets**, contre un mur.",
+       "exo": "etirement-mollet"
+      },
+      {
+       "t": "**Avant des cuisses** : attrape ton pied derrière toi, en te tenant.",
+       "exo": "etirement-cuisse"
+      },
+      {
+       "t": "**Arrière des cuisses** : talon sur une marche, penche-toi légèrement, dos droit.",
+       "exo": "etirement-ischio"
+      },
+      {
+       "t": "**Dos** : à quatre pattes, dos rond puis dos creux, 5 fois.",
+       "exo": "chat-vache"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🧠",
+   "titre": "Pourquoi le sport rend plus intelligent",
+   "texte": [
+    "Le cardio augmente le flux de sang vers le cerveau et la production de **BDNF**, qui aide à créer de nouveaux neurones dans l'hippocampe (la zone de la mémoire). Une seule séance améliore déjà l'humeur et l'attention pendant 1 à 2 heures. Sur des mois, l'hippocampe peut même grossir.",
+    "Le renforcement musculaire, lui, améliore le sommeil, la glycémie et protège les articulations."
+   ]
+  },
+  {
+   "em": "🛑",
+   "titre": "Quand s'arrêter",
+   "texte": [
+    {
+     "ul": [
+      "Douleur dans la poitrine, malaise, essoufflement anormal, palpitations : **stop et 15**.",
+      "Douleur articulaire vive ou qui descend dans la jambe : stop, repos, avis médical si ça dure.",
+      "Courbatures légères le lendemain : normal, une marche tranquille les soulage.",
+      "Fatigue énorme, mauvais sommeil plusieurs jours : tu en fais peut-être trop, prends 2 jours de repos."
+     ]
+    }
+   ]
+  }
+ ],
+ "liens": [
+  "oms-activite",
+  "mangerbouger",
+  "ted-sport",
+  "geocaching"
+ ],
+ "exos": [
+  {
+   "id": "jumping-jacks",
+   "nom": "Jumping jacks",
+   "resume": "Sauter en écartant bras et jambes, comme une étoile.",
+   "legendes": [
+    "Pieds joints, bras le long du corps",
+    "Saute : jambes écartées, bras en l'air"
+   ],
+   "etapes": [
+    "Debout, pieds joints, bras le long du corps.",
+    "Petit saut : tu écartes les jambes et tu montes les bras au-dessus de la tête, sur les côtés.",
+    "Petit saut : tu reviens pieds joints, bras le long du corps.",
+    "Recommence, à ton rythme."
+   ],
+   "erreurs": [
+    "Atterrir sur les talons, jambes raides : atterris en douceur sur l'avant du pied, genoux un peu pliés.",
+    "Faire des sauts trop hauts : quelques centimètres suffisent."
+   ],
+   "respire": "Souffle normalement, ne bloque pas ta respiration.",
+   "facile": "**Sans sauter** : écarte une jambe sur le côté en montant les bras, reviens, puis l'autre jambe.",
+   "dur": "Plus vite, ou 1 minute sans t'arrêter.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        58,
+        92
+       ],
+       "vers": [
+        46,
+        92
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        62,
+        92
+       ],
+       "vers": [
+        74,
+        92
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        44,
+        92
+       ],
+       "vers": [
+        54,
+        92
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        76,
+        92
+       ],
+       "vers": [
+        66,
+        92
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  },
+  {
+   "id": "squat",
+   "nom": "Squat",
+   "resume": "Comme s'asseoir sur une chaise invisible, puis se relever.",
+   "legendes": [
+    "Debout, bras devant",
+    "Fesses en arrière, comme pour s'asseoir"
+   ],
+   "etapes": [
+    "Debout, pieds écartés de la largeur des épaules, pointes de pieds un peu vers l'extérieur.",
+    "Tends les bras devant toi pour l'équilibre.",
+    "Descends en poussant les **fesses en arrière**, comme pour t'asseoir sur une chaise.",
+    "Descends jusqu'où c'est confortable (cuisses parallèles au sol au maximum).",
+    "Remonte en poussant dans les talons."
+   ],
+   "erreurs": [
+    "**Les genoux qui rentrent vers l'intérieur** : ils restent dans l'axe des pieds.",
+    "**Le dos rond** : garde la poitrine fière, le regard devant.",
+    "**Les talons qui décollent** : tout le pied reste à plat."
+   ],
+   "respire": "Inspire en descendant, souffle en remontant.",
+   "facile": "Fais le **lever de chaise** : une vraie chaise derrière toi, tu t'assois et tu te relèves.",
+   "dur": "Descends plus lentement (3 secondes), ou fais des squats sautés.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        50,
+        95
+       ],
+       "vers": [
+        70,
+        95
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        70,
+        30
+       ],
+       "vers": [
+        88,
+        30
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        52,
+        62
+       ],
+       "vers": [
+        38,
+        64
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        40,
+        64
+       ],
+       "vers": [
+        70,
+        66
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        40,
+        70
+       ],
+       "vers": [
+        40,
+        50
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lever-chaise",
+   "nom": "Lever de chaise",
+   "resume": "Se lever et se rasseoir, sans les mains si possible. Le squat le plus facile.",
+   "legendes": [
+    "Assis, bras croisés",
+    "Debout, sans t'aider des mains"
+   ],
+   "etapes": [
+    "Assis au bord d'une chaise stable (contre un mur), pieds à plat.",
+    "Croise les bras sur la poitrine.",
+    "Penche-toi un peu en avant et lève-toi en poussant sur les jambes.",
+    "Rassieds-toi **lentement**, sans te laisser tomber."
+   ],
+   "erreurs": [
+    "Se laisser tomber sur la chaise : contrôle la descente.",
+    "Une chaise à roulettes : jamais !"
+   ],
+   "respire": "Souffle en te levant.",
+   "facile": "Aide-toi des mains sur les cuisses ou les accoudoirs.",
+   "dur": "Effleure la chaise sans t'asseoir, et remonte.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        78,
+        60
+       ],
+       "vers": [
+        78,
+        40
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        40,
+        40
+       ],
+       "vers": [
+        40,
+        58
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompes-mur",
+   "nom": "Pompes contre le mur",
+   "resume": "La pompe la plus douce, pour commencer.",
+   "legendes": [
+    "Mains au mur, bras tendus",
+    "Plie les coudes, approche-toi du mur"
+   ],
+   "etapes": [
+    "Face à un mur, à un grand pas de distance.",
+    "Mains à plat sur le mur, à hauteur des épaules.",
+    "Plie les coudes pour approcher ton visage du mur. Le corps reste droit, comme une planche.",
+    "Pousse pour revenir bras tendus."
+   ],
+   "erreurs": [
+    "Les fesses en arrière : tout le corps reste aligné.",
+    "Les coudes trop écartés : ils partent un peu vers l'arrière, pas sur les côtés."
+   ],
+   "respire": "Inspire en descendant, souffle en poussant.",
+   "facile": "Rapproche-toi du mur.",
+   "dur": "Éloigne un peu les pieds, puis passe aux pompes sur une table ou sur les genoux.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        40,
+        95
+       ],
+       "vers": [
+        100,
+        95
+       ]
+      },
+      {
+       "a": "txt",
+       "at": [
+        62,
+        90
+       ],
+       "s": "1 pas",
+       "size": 10
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        80,
+        50
+       ],
+       "vers": [
+        70,
+        58
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompes-genoux",
+   "nom": "Pompes sur les genoux",
+   "resume": "Entre la pompe au mur et la vraie pompe.",
+   "legendes": [
+    "Genoux au sol, bras tendus",
+    "Descends la poitrine vers le sol"
+   ],
+   "etapes": [
+    "À quatre pattes, puis avance les mains : genoux au sol, pieds en l'air.",
+    "Mains sous les épaules, un peu plus écartées.",
+    "Le corps forme une ligne droite **des genoux à la tête**.",
+    "Plie les coudes pour descendre la poitrine vers le sol, puis pousse."
+   ],
+   "erreurs": [
+    "Les fesses en l'air ou le ventre qui tombe : serre le ventre.",
+    "La tête qui pique vers le sol : regarde un peu devant tes mains."
+   ],
+   "respire": "Inspire en descendant, souffle en poussant.",
+   "facile": "Pompes contre une table ou contre le mur.",
+   "dur": "Les vraies pompes, sur les pieds.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "g1",
+       "vers": "hd",
+       "dy": -3
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  },
+  {
+   "id": "pompes",
+   "nom": "Pompes",
+   "resume": "La pompe classique, sur les pieds.",
+   "legendes": [
+    "Corps droit, bras tendus",
+    "Descends en gardant le corps droit"
+   ],
+   "etapes": [
+    "Mains au sol sous les épaules, pieds derrière toi.",
+    "Le corps est droit comme une planche, des talons à la tête.",
+    "Descends la poitrine près du sol en pliant les coudes.",
+    "Pousse pour remonter."
+   ],
+   "erreurs": [
+    "Le dos qui se creuse ou les fesses en l'air.",
+    "Les coudes à 90° sur les côtés : garde-les un peu le long du corps."
+   ],
+   "respire": "Inspire en descendant, souffle en poussant.",
+   "facile": "Pompes sur les genoux.",
+   "dur": "Descends en 3 secondes, ou pieds posés sur une marche.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "f1",
+       "vers": "hd",
+       "dy": -4
+      }
+     ]
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        90,
+        90
+       ],
+       "vers": [
+        90,
+        70
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gainage",
+   "nom": "Gainage (la planche)",
+   "resume": "Tenir immobile, droit comme une planche, sur les avant-bras.",
+   "legendes": [
+    "Version facile : sur les genoux",
+    "Version normale : sur les pieds, dos plat"
+   ],
+   "etapes": [
+    "Avant-bras au sol, coudes sous les épaules.",
+    "Sur les genoux (facile) ou sur la pointe des pieds.",
+    "Serre le ventre et les fesses : ton corps forme une ligne droite.",
+    "Tiens 20 à 30 secondes en respirant."
+   ],
+   "erreurs": [
+    "**Les fesses trop hautes** ou **le dos creusé** (mal au dos) : le corps reste plat comme une table.",
+    "**Bloquer sa respiration** : respire tranquillement."
+   ],
+   "respire": "Respire normalement, par le nez.",
+   "facile": "Sur les genoux, ou 10 secondes seulement.",
+   "dur": "Tiens plus longtemps, ou lève un pied.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "c1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "f1",
+       "vers": "n",
+       "dy": -6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        40,
+        60
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pont-fessier",
+   "nom": "Pont fessier",
+   "resume": "Allongé sur le dos, monter le bassin. Excellent pour le dos.",
+   "legendes": [
+    "Allongé, genoux pliés",
+    "Monte le bassin"
+   ],
+   "etapes": [
+    "Allongé sur le dos, genoux pliés, pieds à plat près des fesses.",
+    "Bras le long du corps.",
+    "Serre les fesses et monte le bassin jusqu'à former une ligne des épaules aux genoux.",
+    "Tiens 2 secondes, puis redescends doucement."
+   ],
+   "erreurs": [
+    "Monter trop haut en creusant le dos : arrête-toi à la ligne droite.",
+    "Pousser sur la nuque : le poids est sur les épaules et les pieds."
+   ],
+   "respire": "Souffle en montant.",
+   "facile": "Monte moins haut.",
+   "dur": "Une jambe tendue en l'air.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "n",
+       "vers": "g1",
+       "dy": -4
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        54,
+        74
+       ],
+       "vers": [
+        54,
+        86
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fentes",
+   "nom": "Fentes",
+   "resume": "Un grand pas en avant et on descend le genou arrière.",
+   "legendes": [
+    "Debout, mains sur les hanches",
+    "Grand pas, genou arrière vers le sol"
+   ],
+   "etapes": [
+    "Debout, mains sur les hanches.",
+    "Fais un grand pas en avant.",
+    "Descends le genou arrière vers le sol, sans le poser. Le buste reste droit.",
+    "Pousse sur la jambe avant pour revenir. Change de jambe."
+   ],
+   "erreurs": [
+    "Le genou avant qui dépasse loin devant les orteils.",
+    "Le buste qui penche en avant."
+   ],
+   "respire": "Souffle en remontant.",
+   "facile": "Fais des pas plus petits, en te tenant à une chaise.",
+   "dur": "Fentes arrière, ou fentes sautées.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        66,
+        92
+       ],
+       "vers": [
+        84,
+        92
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "g1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        76,
+        80
+       ],
+       "vers": [
+        62,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "montees-genoux",
+   "nom": "Montées de genoux",
+   "resume": "Courir sur place en montant les genoux.",
+   "legendes": [
+    "Genou droit en haut",
+    "Genou gauche en haut"
+   ],
+   "etapes": [
+    "Debout, monte un genou à hauteur de hanche.",
+    "Repose-le et monte l'autre, en balançant les bras comme pour courir.",
+    "Va à ton rythme : vite pour le cardio, lentement pour s'échauffer."
+   ],
+   "erreurs": [
+    "Se pencher en arrière : reste droit.",
+    "Atterrir lourdement : reste léger sur l'avant du pied."
+   ],
+   "respire": "Respire régulièrement.",
+   "facile": "**Marche sur place** en levant un peu les genoux, sans sauter.",
+   "dur": "Plus vite, plus haut.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "ligne",
+       "de": [
+        60,
+        50
+       ],
+       "vers": [
+        86,
+        50
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0
+    }
+   ]
+  },
+  {
+   "id": "marche",
+   "nom": "Marche active (marcher d’un bon pas)",
+   "resume": "Marcher un peu plus vite que d'habitude, le dos droit, en laissant les bras bouger.",
+   "legendes": [
+    "Jambe droite et bras gauche devant",
+    "Puis l'inverse"
+   ],
+   "etapes": [
+    {
+     "t": "**Tiens-toi droit.**",
+     "x": "Imagine un fil accroché en haut de ta tête qui te tire doucement vers le ciel. Les épaules descendent, détendues."
+    },
+    {
+     "t": "**Regarde devant toi**, pas tes pieds ni ton téléphone.",
+     "x": "Fixe un point à une dizaine de mètres. Le dos se redresse tout seul."
+    },
+    {
+     "t": "**Laisse les bras bouger**, comme quand tu marches vite.",
+     "x": "Quand la jambe droite avance, le bras gauche avance, et inversement. C'est naturel : ne force rien."
+    },
+    "**Pose d'abord le talon**, puis le reste du pied.",
+    "**La bonne vitesse** : tu peux parler, mais pas chanter."
+   ],
+   "erreurs": [
+    "Marcher le dos rond en regardant ses pieds.",
+    "Partir trop vite : tu dois pouvoir parler."
+   ],
+   "respire": "Respire normalement, par le nez et par la bouche.",
+   "facile": "Des petites marches de 10 minutes.",
+   "dur": "Accélère 1 minute sur 3.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fil"
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "tete",
+     "n": [
+      {
+       "a": "regard",
+       "dx": 34
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        70,
+        48
+       ],
+       "vers": [
+        78,
+        44
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        52,
+        49
+       ],
+       "vers": [
+        46,
+        52
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f2",
+       "r": 5
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        70,
+        12
+       ],
+       "s": "bla bla 💬",
+       "size": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talons-fesses",
+   "nom": "Talons-fesses",
+   "resume": "Courir sur place en ramenant les talons vers les fesses.",
+   "legendes": [
+    "Talon gauche aux fesses",
+    "Talon droit aux fesses"
+   ],
+   "etapes": [
+    "Debout, ramène un talon vers les fesses.",
+    "Repose-le et fais l'autre, à ton rythme.",
+    "Bras pliés, ils balancent comme pour courir."
+   ],
+   "erreurs": [
+    "Se cambrer : garde le ventre serré."
+   ],
+   "respire": "Respire régulièrement.",
+   "facile": "Sans sauter, un talon après l'autre, en te tenant à une chaise.",
+   "dur": "Plus vite.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    }
+   ]
+  },
+  {
+   "id": "pointes-pieds",
+   "nom": "Montées sur la pointe des pieds",
+   "resume": "Muscler les mollets et l'équilibre, en se tenant à une chaise.",
+   "legendes": [
+    "Pieds à plat, main sur la chaise",
+    "Monte sur la pointe des pieds"
+   ],
+   "etapes": [
+    "Debout, une main sur le dossier d'une chaise.",
+    "Monte sur la pointe des pieds le plus haut possible.",
+    "Redescends lentement."
+   ],
+   "erreurs": [
+    "Redescendre d'un coup : contrôle."
+   ],
+   "respire": "Souffle en montant.",
+   "facile": "Des petites montées.",
+   "dur": "Sur un seul pied.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        68,
+        96
+       ],
+       "vers": [
+        68,
+        84
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        44,
+        74
+       ],
+       "vers": [
+        44,
+        86
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "superman",
+   "nom": "Superman",
+   "resume": "Allongé sur le ventre, lever bras et jambes. Renforce le dos.",
+   "legendes": [
+    "Allongé sur le ventre",
+    "Lève bras et jambes en même temps"
+   ],
+   "etapes": [
+    "Allongé sur le ventre, bras tendus devant.",
+    "Lève en même temps les bras, la poitrine et les jambes de quelques centimètres.",
+    "Tiens 2 secondes, redescends."
+   ],
+   "erreurs": [
+    "Lever trop haut ou relever la tête : regarde le sol.",
+    "Faire mal au dos : en cas de douleur, arrête."
+   ],
+   "respire": "Souffle en montant.",
+   "facile": "Lève seulement les bras, puis seulement les jambes.",
+   "dur": "Tiens 5 secondes.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        104,
+        86
+       ],
+       "vers": [
+        106,
+        74
+       ]
+      },
+      {
+       "a": "fleche",
+       "de": [
+        22,
+        90
+       ],
+       "vers": [
+        20,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        40,
+        66
+       ],
+       "s": "2 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gainage-lateral",
+   "nom": "Gainage latéral",
+   "resume": "La planche sur le côté.",
+   "legendes": [
+    "Facile : sur le genou",
+    "Normal : sur les pieds"
+   ],
+   "etapes": [
+    "Allongé sur le côté, coude sous l'épaule.",
+    "Monte le bassin : le corps forme une ligne droite.",
+    "L'autre main sur la hanche. Tiens, puis change de côté."
+   ],
+   "erreurs": [
+    "Le bassin qui tombe."
+   ],
+   "respire": "Respire normalement.",
+   "facile": "Sur les genoux.",
+   "dur": "Lève la jambe du dessus.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "c1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "f1",
+       "vers": "n",
+       "dy": -6
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        30,
+        58
+       ],
+       "s": "de l'autre côté ↺",
+       "size": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "burpees",
+   "nom": "Burpees",
+   "resume": "Accroupi, planche, saut : l'exercice complet (niveau confirmé).",
+   "legendes": [
+    "Accroupi, mains au sol",
+    "Pieds en arrière : la planche",
+    "Saute, bras en l'air"
+   ],
+   "etapes": [
+    "Accroupis-toi, mains au sol.",
+    "Envoie les pieds en arrière : tu es en planche.",
+    "Ramène les pieds vers les mains.",
+    "Saute en levant les bras."
+   ],
+   "erreurs": [
+    "Le dos qui s'effondre en planche.",
+    "Aller trop vite et perdre la forme."
+   ],
+   "respire": "Souffle en sautant.",
+   "facile": "Sans saut et sans planche : accroupi, debout.",
+   "dur": "Ajoute une pompe en planche.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1
+    },
+    {
+     "i": 0
+    },
+    {
+     "i": 2
+    }
+   ]
+  },
+  {
+   "id": "mountain-climbers",
+   "nom": "Mountain climbers",
+   "resume": "En planche, ramener les genoux vers la poitrine, comme si on grimpait.",
+   "legendes": [
+    "Un genou vers la poitrine",
+    "Change de jambe"
+   ],
+   "etapes": [
+    "Position de planche, bras tendus.",
+    "Ramène un genou vers la poitrine, puis repose-le.",
+    "Alterne les jambes, de plus en plus vite."
+   ],
+   "erreurs": [
+    "Les fesses en l'air."
+   ],
+   "respire": "Respire régulièrement.",
+   "facile": "Lentement, ou mains sur une marche.",
+   "dur": "Plus vite.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        52,
+        88
+       ],
+       "vers": [
+        64,
+        88
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  },
+  {
+   "id": "squat-saute",
+   "nom": "Squats sautés",
+   "resume": "Un squat suivi d'un saut (niveau confirmé).",
+   "legendes": [
+    "Descends en squat",
+    "Saute, puis atterris en douceur"
+   ],
+   "etapes": [
+    "Descends en squat.",
+    "Saute le plus haut possible en montant les bras.",
+    "Atterris en douceur, genoux pliés, et enchaîne."
+   ],
+   "erreurs": [
+    "Atterrir jambes tendues : genoux pliés, toujours."
+   ],
+   "respire": "Souffle en sautant.",
+   "facile": "Squats normaux.",
+   "dur": "Plus vite.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        40,
+        80
+       ],
+       "vers": [
+        40,
+        50
+       ]
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "pieds"
+    }
+   ]
+  },
+  {
+   "id": "rotations-bras",
+   "nom": "Rotations des bras",
+   "resume": "Des cercles avec les bras tendus, pour réveiller les épaules.",
+   "legendes": [
+    "Bras tendus sur les côtés",
+    "Les mains montent…",
+    "…puis descendent : un cercle"
+   ],
+   "etapes": [
+    "Debout, bras tendus sur les côtés.",
+    "Fais 10 petits cercles vers l'avant, puis 10 vers l'arrière.",
+    "Puis des grands cercles."
+   ],
+   "erreurs": [
+    "Hausser les épaules vers les oreilles."
+   ],
+   "respire": "Respire tranquillement.",
+   "facile": "Un bras à la fois.",
+   "dur": "Plus grands, plus lents.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "zoom": "bras"
+    },
+    {
+     "i": 0
+    }
+   ]
+  },
+  {
+   "id": "lever-genoux-assis",
+   "nom": "Lever de genoux assis",
+   "resume": "Pour bouger même assis.",
+   "legendes": [
+    "Assis, dos droit",
+    "Lève un genou"
+   ],
+   "etapes": [
+    "Assis au bord d'une chaise, dos droit.",
+    "Lève un genou vers la poitrine, repose, puis l'autre."
+   ],
+   "erreurs": [
+    "S'affaisser dans la chaise."
+   ],
+   "respire": "Souffle en montant.",
+   "facile": "Lève un peu moins haut.",
+   "dur": "Tiens 2 secondes en haut.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "buste"
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        60,
+        64
+       ],
+       "vers": [
+        64,
+        50
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etirement-mollet",
+   "nom": "Étirement du mollet",
+   "resume": "Contre un mur, la jambe arrière tendue.",
+   "legendes": [
+    "Talon arrière au sol, pousse le mur"
+   ],
+   "etapes": [
+    "Face à un mur, mains dessus.",
+    "Une jambe en arrière, tendue, talon au sol.",
+    "Plie la jambe avant jusqu'à sentir l'étirement dans le mollet arrière.",
+    "20 à 30 secondes, puis change."
+   ],
+   "erreurs": [
+    "Décoller le talon arrière.",
+    "Faire des à-coups."
+   ],
+   "respire": "Respire lentement.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "bras",
+     "n": [
+      {
+       "a": "rond",
+       "at": "m1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f1",
+       "r": 5
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "g2",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        12,
+        40
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etirement-cuisse",
+   "nom": "Étirement de l'avant de la cuisse",
+   "resume": "Attraper son pied derrière soi.",
+   "legendes": [
+    "Attrape ton pied, tiens-toi à la chaise"
+   ],
+   "etapes": [
+    "Debout, tiens-toi à une chaise.",
+    "Attrape ton pied derrière toi et ramène le talon vers la fesse.",
+    "Genoux côte à côte. 20 à 30 secondes, puis change."
+   ],
+   "erreurs": [
+    "Se cambrer : serre un peu le ventre."
+   ],
+   "respire": "Respire lentement.",
+   "facile": "Utilise une serviette autour du pied si tu ne l'attrapes pas.",
+   "figs": [
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "rond",
+       "at": "m2",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "zoom": "jambes",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f1",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        12,
+        40
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etirement-ischio",
+   "nom": "Étirement de l'arrière de la cuisse",
+   "resume": "Le talon sur une marche, on se penche légèrement.",
+   "legendes": [
+    "Talon sur la marche, dos droit"
+   ],
+   "etapes": [
+    "Pose un talon sur une marche, jambe tendue.",
+    "Penche-toi un peu en avant, **dos droit**.",
+    "20 à 30 secondes, puis change."
+   ],
+   "erreurs": [
+    "Arrondir le dos pour aller plus loin."
+   ],
+   "respire": "Respire lentement.",
+   "figs": [
+    {
+     "i": 0,
+     "zoom": "pieds",
+     "n": [
+      {
+       "a": "rond",
+       "at": "f2",
+       "r": 6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "ligne",
+       "de": "p",
+       "vers": "n",
+       "dy": -6
+      }
+     ]
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "txt",
+       "at": [
+        12,
+        40
+       ],
+       "s": "20-30 s",
+       "size": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat-vache",
+   "nom": "Le chat et la vache",
+   "resume": "À quatre pattes, dos rond puis dos creux. Soulage le dos.",
+   "legendes": [
+    "Dos rond (le chat)",
+    "Dos creux (la vache)"
+   ],
+   "etapes": [
+    "À quatre pattes, mains sous les épaules, genoux sous les hanches.",
+    "Arrondis le dos vers le plafond en rentrant la tête (le chat).",
+    "Puis creuse doucement le dos en levant la tête (la vache).",
+    "5 à 10 fois, lentement."
+   ],
+   "erreurs": [
+    "Forcer : c'est un mouvement doux."
+   ],
+   "respire": "Souffle en faisant le dos rond, inspire en creusant.",
+   "figs": [
+    {
+     "i": 0
+    },
+    {
+     "i": 0,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        64,
+        40
+       ],
+       "vers": [
+        64,
+        30
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1,
+     "n": [
+      {
+       "a": "fleche",
+       "de": [
+        64,
+        72
+       ],
+       "vers": [
+        64,
+        82
+       ]
+      }
+     ]
+    },
+    {
+     "i": 1
+    }
+   ]
+  }
+ ]
+}

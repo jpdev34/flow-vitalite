@@ -1,0 +1,1343 @@
+{
+  "intro": [
+    "Here, **no harsh diet, no forbidden food, no guilt**. You eat a variety of foods, keep your pleasures, and change **one small habit every 2 weeks**. It's slower at first, but it's what works over time: strict diets almost always make you regain the weight lost (the \"yo-yo\" effect).",
+    {
+      "note": "Losing **0.5 to 2 kg a month** is the right pace. Faster, and the body defends itself: tiredness, hunger, muscle loss, weight regain.",
+      "titre": "The right pace"
+    },
+    {
+      "warn": "If you have an **illness** (diabetes, gout, kidney or heart disease, coeliac disease…), are on **treatment**, **pregnant**, have a history of **eating disorders**, or are **under 18**: ask your doctor or a dietitian before changing your diet. This app gives general advice.",
+      "titre": "Before you start"
+    }
+  ],
+  "rubriques": [
+    {
+      "id": "goutte",
+      "em": "🦶",
+      "nom": "Gout",
+      "court": "Gout",
+      "resume": "Eating normally, while keeping uric acid in check.",
+      "texte": [
+        "Gout is an excess of **uric acid** in the blood, which forms crystals in a joint (often the big toe) and causes very painful attacks. Food **helps**, but doesn't replace treatment if your doctor has prescribed one.",
+        {
+          "h3": "✅ Your allies"
+        },
+        {
+          "ul": [
+            "**Water**: 1.5 to 2 L a day, it's the most important thing (it helps the kidneys flush out uric acid).",
+            "**Dairy** (milk, yoghurt, cottage cheese): it helps lower uric acid.",
+            "**Eggs**, vegetables, whole fruit, wholegrains.",
+            "**Pulses** (lentils, chickpeas, beans): despite their purines, they don't encourage gout.",
+            "**Coffee** (in moderation) and **cherries** are sometimes linked to fewer attacks."
+          ]
+        },
+        {
+          "h3": "🟡 In normal portions"
+        },
+        {
+          "ul": [
+            "Meat and poultry: **one portion a day** (100 to 150 g cooked). The other meal is made with eggs, dairy or pulses.",
+            "Fish and seafood: in normal portions, not every day."
+          ]
+        },
+        {
+          "h3": "🔴 Only now and then"
+        },
+        {
+          "ul": [
+            "**Offal** (liver, kidneys, sweetbreads) and game.",
+            "**Small oily fish** (sardines, anchovies, herring) and shellfish in large amounts.",
+            "**Beer** (even alcohol-free) and spirits: these are the drinks that cause the most trouble.",
+            "**Sugary fizzy drinks and juices** (fructose increases uric acid)."
+          ]
+        },
+        {
+          "note": "During an attack: **don't fast** (fasting raises uric acid), keep eating normally, drink lots of water, and see your doctor. Losing weight gently also helps reduce attacks.",
+          "titre": "During an attack"
+        }
+      ],
+      "attention": "During an attack or on treatment (allopurinol, colchicine…), follow your doctor's advice: this general advice doesn't replace it.",
+      "menu": [
+        [
+          "Monday",
+          "[Roast chicken](#recette/poulet-citron) (120 g) + steamed potatoes + peppers and courgettes",
+          "[Shakshuka](#recette/chakchouka) + 1 slice of bread"
+        ],
+        [
+          "Tuesday",
+          "Complete salad: leftover chicken + potatoes + tomatoes + lettuce",
+          "[Lentil dahl](#recette/dahl) + rice + 1 yoghurt"
+        ],
+        [
+          "Wednesday",
+          "Leftover dahl + grated carrots with lemon + cottage cheese",
+          "[White fish parcel](#recette/papillote) + potatoes + salad"
+        ],
+        [
+          "Thursday",
+          "[Spanish omelette](#recette/tortilla) + tomato salad",
+          "[Red kuri squash soup](#recette/potimarron) + 2 slices of toast with goat's cheese"
+        ],
+        [
+          "Friday",
+          "[Tandoori chicken](#recette/tandoori) + rice + carrots",
+          "Leftover Spanish omelette + raw veg + cottage cheese"
+        ],
+        [
+          "Saturday",
+          "[Spinach and goat's cheese omelette](#recette/omelette-epinards) + potatoes + salad",
+          "Treat meal (see \"Treat meal\")"
+        ],
+        [
+          "Sunday",
+          "[Cauliflower gratin](#recette/gratin-choufleur) + 2 slices of ham",
+          "Mezze plate: [hummus](#recette/houmous) + raw veg + 1 hard-boiled egg + pitta bread"
+        ]
+      ],
+      "petitdej": [
+        "200 g of cottage cheese + 4 tbsp of oat flakes + 1 fruit + cinnamon.",
+        "Wholemeal bread + 2 eggs or 30 g of cheese + 1 fruit.",
+        "[Overnight porridge](#recette/porridge)."
+      ],
+      "liens": [
+        "ameli-goutte",
+        "afdn"
+      ]
+    },
+    {
+      "id": "diabete",
+      "em": "🩸",
+      "nom": "Type 2 diabetes",
+      "court": "Diabetes",
+      "resume": "Keeping blood sugar stable with regular meals, fibre and smart portions.",
+      "texte": [
+        "In type 2 diabetes, sugar (glucose) stays in the blood for too long. Food and physical activity are the **basis of treatment**, and losing even 5 to 10% of your weight often greatly improves blood sugar.",
+        {
+          "h3": "✅ Good habits"
+        },
+        {
+          "ul": [
+            "**3 regular meals**, at roughly fixed times. Don't skip meals.",
+            "**Half the plate vegetables** at every meal: fibre slows down the arrival of sugar.",
+            "**Starchy foods at every meal, in measured portions** (1 to 2 fists cooked), preferably wholegrain: wholemeal bread, brown rice, wholewheat pasta, pulses, quinoa.",
+            "**Protein** at every meal (eggs, fish, poultry, pulses, dairy).",
+            "**Whole fruit** rather than juice, for dessert rather than on an empty stomach.",
+            "**The order of the meal**: vegetables first, then protein, then starch. It helps smooth the sugar spike.",
+            "**Walk for 10 to 15 minutes after a meal**: muscles use up the sugar."
+          ]
+        },
+        {
+          "h3": "🔴 Limit"
+        },
+        {
+          "ul": [
+            "Fizzy drinks, fruit juices, squash, energy drinks (even \"no added sugar\" juices).",
+            "Pastries, cakes, sweets every day.",
+            "White bread and white rice in large amounts.",
+            "Alcohol (and never on an empty stomach if you take blood-sugar-lowering treatment)."
+          ]
+        },
+        {
+          "note": "A starchy food cooked then cooled (rice, pasta, potatoes in a salad) raises blood sugar less: that's resistant starch. \"Al dente\" pasta too.",
+          "titre": "Pro tip"
+        }
+      ],
+      "attention": [
+        "**On treatment** (insulin, sulfonylureas, glinides…)? Changing your diet can make your blood sugar drop **too low** (hypoglycaemia: sweating, shaking, sudden hunger). Talk to your doctor **first**.",
+        "This advice is for **type 2** diabetes. Type 1 diabetes needs specialist follow-up (counting carbs and insulin)."
+      ],
+      "menu": [
+        [
+          "Monday",
+          "[Lemon chicken](#recette/poulet-citron) + roast vegetables + 1 fist of brown rice",
+          "[Minestrone](#recette/minestrone) + 1 hard-boiled egg + cottage cheese"
+        ],
+        [
+          "Tuesday",
+          "[Lentil salad](#recette/salade-lentilles) + raw veg + 1 yoghurt",
+          "[Fish parcel](#recette/papillote) + green beans + 1 potato"
+        ],
+        [
+          "Wednesday",
+          "[Chili sin carne](#recette/chili) + green salad",
+          "[Spinach and goat's cheese omelette](#recette/omelette-epinards) + ratatouille + 1 slice of wholemeal bread"
+        ],
+        [
+          "Thursday",
+          "[Buddha bowl](#recette/buddha-bowl)",
+          "[Red kuri squash soup](#recette/potimarron) + 30 g of cheese + wholemeal bread"
+        ],
+        [
+          "Friday",
+          "[Tandoori chicken](#recette/tandoori) + roast cauliflower + 1 fist of rice",
+          "[Quinoa tabbouleh](#recette/taboule-quinoa) + 1 egg"
+        ],
+        [
+          "Saturday",
+          "[Vegetable fried rice](#recette/riz-saute) (yesterday's rice)",
+          "Treat meal, in a normal portion, with a salad to start"
+        ],
+        [
+          "Sunday",
+          "[Cauliflower gratin](#recette/gratin-choufleur) + salad",
+          "[Dahl](#recette/dahl) + vegetables + 1 plain yoghurt"
+        ]
+      ],
+      "petitdej": [
+        "Wholemeal bread + 2 eggs + tomato.",
+        "Cottage cheese + seeds (chia, flax) + berries.",
+        "[Porridge](#recette/porridge) with a small fruit, no added sugar.",
+        "[Chia pudding](#recette/chia-pudding)."
+      ],
+      "liens": [
+        "ameli-diabete",
+        "federation-diabetiques",
+        "afdn"
+      ]
+    },
+    {
+      "id": "vegan",
+      "em": "🌱",
+      "nom": "Vegan",
+      "court": "Vegan",
+      "resume": "No animal products: combining well so you don't miss out on anything.",
+      "texte": [
+        "A vegan diet excludes meat, fish, eggs, dairy and honey. It can be very healthy, **as long as it's well planned**.",
+        {
+          "h3": "✅ Protein at every meal"
+        },
+        {
+          "ul": [
+            "**Pulses**: lentils, chickpeas, beans, split peas.",
+            "**Soya**: tofu, tempeh, calcium-enriched soya milk and yoghurt.",
+            "**Grains + pulses** during the day (rice + lentils, couscous + chickpeas): the proteins complement each other.",
+            "Nuts and seeds: walnuts, almonds, pumpkin, chia and flax seeds."
+          ]
+        },
+        {
+          "h3": "⚠️ Nutrients to watch"
+        },
+        {
+          "ul": [
+            "**Vitamin B12: a supplement is ESSENTIAL.** It doesn't exist in plants. A deficiency damages nerves and blood. Ask your pharmacist or doctor.",
+            "**Iron**: pulses, tofu, spinach, seeds. With a food rich in vitamin C (citrus, pepper, kiwi) to absorb it better, and no tea or coffee with the meal.",
+            "**Calcium**: fortified plant drinks, calcium-set tofu, calcium-rich mineral waters, almonds, cabbage.",
+            "**Omega-3**: 1 tbsp of rapeseed or flaxseed oil a day, walnuts, chia seeds.",
+            "**Iodine**: iodised salt, seaweed (in moderation).",
+            "**Vitamin D**: like everyone in winter, talk to your doctor."
+          ]
+        }
+      ],
+      "attention": "Children, teenagers, pregnant or breastfeeding women, older people: a vegan diet should be followed by a health professional.",
+      "menu": [
+        [
+          "Monday",
+          "[Lentil dahl](#recette/dahl) + rice + grated carrots",
+          "[Ratatouille](#recette/ratatouille) + chickpeas + couscous"
+        ],
+        [
+          "Tuesday",
+          "[Quinoa Buddha bowl](#recette/buddha-bowl)",
+          "[Red kuri squash soup](#recette/potimarron) + bread + [hummus](#recette/houmous)"
+        ],
+        [
+          "Wednesday",
+          "[Chili sin carne](#recette/chili) + rice",
+          "[Stir-fried tofu with vegetables](#recette/tofu-saute) + rice noodles"
+        ],
+        [
+          "Thursday",
+          "Leftover chili in a corn tortilla + salad",
+          "[Minestrone](#recette/minestrone)"
+        ],
+        [
+          "Friday",
+          "[Chickpea and spinach curry](#recette/curry-pois-chiches) + rice",
+          "[Quinoa tabbouleh](#recette/taboule-quinoa) + hummus"
+        ],
+        [
+          "Saturday",
+          "[Lentil bolognese](#recette/bolo-lentilles) + pasta",
+          "Treat meal (vegan pizza, veggie burger…)"
+        ],
+        [
+          "Sunday",
+          "[Lentil salad](#recette/salade-lentilles) + raw veg",
+          "[Gazpacho](#recette/gaspacho) or soup + bread + hummus"
+        ]
+      ],
+      "petitdej": [
+        "[Porridge](#recette/porridge) with soya milk.",
+        "[Chia pudding](#recette/chia-pudding).",
+        "Wholemeal bread + almond or peanut butter + 1 fruit + soya yoghurt."
+      ],
+      "liens": [
+        "vegetarisme",
+        "anses",
+        "afdn"
+      ]
+    },
+    {
+      "id": "sansgluten",
+      "em": "🌾",
+      "nom": "Gluten-free",
+      "court": "Gluten-free",
+      "resume": "For coeliac disease or an intolerance: no wheat, barley or rye.",
+      "texte": [
+        "Gluten is a protein found in **wheat** (and spelt, kamut), **barley** and **rye**. For people with **coeliac disease**, even a crumb damages the gut: the diet must be strict and for life.",
+        {
+          "h3": "✅ Naturally gluten-free"
+        },
+        {
+          "ul": [
+            "Rice, corn, potatoes, sweet potatoes, quinoa, buckwheat, millet, polenta.",
+            "All vegetables, fruit, pulses, eggs, plain meat and fish, plain dairy.",
+            "Oats: only if **certified gluten-free** (otherwise they're often contaminated)."
+          ]
+        },
+        {
+          "h3": "🔍 The traps"
+        },
+        {
+          "ul": [
+            "Sauces, stock cubes, ready meals, cured meats, soy sauce (choose **tamari**), beer.",
+            "Always read the ingredients list: the **crossed grain** logo is a reliable guide.",
+            "At home: separate toaster, chopping board and colander if someone eats gluten."
+          ]
+        },
+        {
+          "note": "Don't start a gluten-free diet **before** having the tests (blood test, sometimes a biopsy): otherwise diagnosing coeliac disease becomes impossible. Without a disease or intolerance, eating gluten-free has no proven benefit for losing weight.",
+          "titre": "Important"
+        }
+      ],
+      "attention": "Stomach pain, diarrhoea, tiredness, anaemia: talk to your doctor before cutting out gluten.",
+      "menu": [
+        [
+          "Monday",
+          "[Shakshuka](#recette/chakchouka) + rice",
+          "[Red kuri squash soup](#recette/potimarron) + [buckwheat galette](#recette/galettes-sarrasin) with cheese"
+        ],
+        [
+          "Tuesday",
+          "[Lemon chicken](#recette/poulet-citron) + potatoes",
+          "[Dahl](#recette/dahl) + rice + yoghurt"
+        ],
+        [
+          "Wednesday",
+          "[Quinoa Buddha bowl](#recette/buddha-bowl)",
+          "[Fish parcel](#recette/papillote) + polenta + vegetables"
+        ],
+        [
+          "Thursday",
+          "[Spanish omelette](#recette/tortilla) + salad",
+          "[Chickpea and spinach curry](#recette/curry-pois-chiches) + rice"
+        ],
+        [
+          "Friday",
+          "[Tandoori chicken](#recette/tandoori) + rice + carrots",
+          "[Quinoa tabbouleh](#recette/taboule-quinoa) + 1 egg"
+        ],
+        [
+          "Saturday",
+          "[Chili sin carne](#recette/chili) + rice",
+          "Treat meal (gluten-free pizza or burger)"
+        ],
+        [
+          "Sunday",
+          "[Spinach and goat's cheese omelette](#recette/omelette-epinards) + potatoes",
+          "[Lentil salad](#recette/salade-lentilles) + [hummus](#recette/houmous) + raw veg"
+        ]
+      ],
+      "petitdej": [
+        "Rice cakes or gluten-free bread + 2 eggs + 1 fruit.",
+        "Cottage cheese + certified gluten-free oat flakes (or quinoa flakes) + fruit.",
+        "[Chia pudding](#recette/chia-pudding)."
+      ],
+      "liens": [
+        "afdiag",
+        "afdn"
+      ]
+    },
+    {
+      "id": "vege",
+      "em": "🥚",
+      "nom": "Vegetarian",
+      "court": "Vegetarian",
+      "resume": "No meat or fish, with eggs and dairy.",
+      "texte": [
+        "Vegetarians eat no meat or fish, but keep **eggs** and **dairy**. It's one of the simplest and cheapest ways to eat well.",
+        {
+          "h3": "✅ Protein at every meal"
+        },
+        {
+          "ul": [
+            "Eggs (up to 1 a day, or more depending on your doctor).",
+            "Dairy: yoghurt, cottage cheese, cheese.",
+            "Pulses, tofu.",
+            "Grains + pulses during the day."
+          ]
+        },
+        {
+          "h3": "⚠️ To watch"
+        },
+        {
+          "ul": [
+            "**Iron**: pulses, eggs, spinach, with vitamin C (citrus, kiwi, pepper).",
+            "**Omega-3**: rapeseed or walnut oil, walnuts, flax and chia seeds.",
+            "**B12**: eggs and dairy provide it; if you eat few of them, have a blood test."
+          ]
+        }
+      ],
+      "menu": [
+        [
+          "Monday",
+          "[Shakshuka](#recette/chakchouka) + bread",
+          "[Dahl](#recette/dahl) + rice + yoghurt"
+        ],
+        [
+          "Tuesday",
+          "[Potato and mozzarella salad](#recette/salade-mozza) + green salad",
+          "[Ratatouille](#recette/ratatouille) + 1 fried egg + couscous"
+        ],
+        [
+          "Wednesday",
+          "[Spanish omelette](#recette/tortilla) + raw veg",
+          "[Red kuri squash soup](#recette/potimarron) + 2 slices of toast with goat's cheese"
+        ],
+        [
+          "Thursday",
+          "[Chickpea and spinach curry](#recette/curry-pois-chiches) + rice",
+          "[Buckwheat galettes](#recette/galettes-sarrasin) with egg and cheese + salad"
+        ],
+        [
+          "Friday",
+          "[Vegetable and egg fried rice](#recette/riz-saute)",
+          "[Okonomiyaki](#recette/okonomiyaki) without prawns + cottage cheese"
+        ],
+        [
+          "Saturday",
+          "[Lentil bolognese](#recette/bolo-lentilles) + pasta + parmesan",
+          "Treat meal"
+        ],
+        [
+          "Sunday",
+          "[Cauliflower gratin](#recette/gratin-choufleur) + salad",
+          "Mezze plate: [hummus](#recette/houmous) + raw veg + hard-boiled egg + pitta bread"
+        ]
+      ],
+      "petitdej": [
+        "Cottage cheese + oats + fruit.",
+        "Wholemeal bread + 2 eggs + 1 fruit.",
+        "[Banana oat pancakes](#recette/pancakes-avoine)."
+      ],
+      "liens": [
+        "vegetarisme",
+        "afdn"
+      ]
+    }
+  ],
+  "menu_base": [
+    [
+      "Monday",
+      "Roast chicken + potatoes + pan-fried vegetables",
+      "Shakshuka + 1 slice of bread"
+    ],
+    [
+      "Tuesday",
+      "Complete salad (leftover chicken, potatoes, tomatoes)",
+      "Lentil dahl + rice + yoghurt"
+    ],
+    [
+      "Wednesday",
+      "Leftover dahl + grated carrots + cottage cheese",
+      "Fish parcel + potatoes + salad"
+    ],
+    [
+      "Thursday",
+      "Spanish omelette + tomato salad",
+      "Red kuri squash soup + 2 slices of toast with goat's cheese"
+    ],
+    [
+      "Friday",
+      "Tandoori chicken + rice + carrots",
+      "Leftover Spanish omelette + raw veg + cottage cheese"
+    ],
+    [
+      "Saturday",
+      "Okonomiyaki + raw veg",
+      "Treat meal"
+    ],
+    [
+      "Sunday",
+      "Cauliflower gratin + 2 slices of ham",
+      "Hummus + raw veg + hard-boiled egg + pitta bread"
+    ]
+  ],
+  "sections": [
+    {
+      "em": "🍽️",
+      "titre": "The 3-part plate (the basis of everything)",
+      "texte": [
+        {
+          "table": {
+            "head": [
+              "Part of the plate",
+              "What",
+              "Portion guide"
+            ],
+            "rows": [
+              [
+                "**Half**",
+                "Vegetables (fresh, frozen, in soup, in salad)",
+                "As much as you like"
+              ],
+              [
+                "**A quarter**",
+                "Protein: meat, fish, eggs, cottage cheese, tofu, pulses",
+                "100 to 150 g of cooked meat (the size of your palm), or 2 to 3 eggs"
+              ],
+              [
+                "**A quarter**",
+                "Starch: potatoes, rice, pasta, bread, couscous, quinoa",
+                "1 to 2 closed fists of cooked starch"
+              ],
+              [
+                "Extra",
+                "Fat",
+                "1 tbsp of oil per meal (rapeseed, olive)"
+              ],
+              [
+                "Extra",
+                "Cheese",
+                "About 30 g (2 thick fingers)"
+              ]
+            ]
+          }
+        },
+        "No need to weigh or count calories: your hand is your scale."
+      ]
+    },
+    {
+      "em": "🪄",
+      "titre": "25 little tricks to lose weight gently",
+      "texte": [
+        "None of these tricks is a sacrifice. Choose **2 or 3**, and add a new one every 2 weeks.",
+        {
+          "h3": "At the table"
+        },
+        {
+          "ul": [
+            "**Start with vegetables** (raw veg, soup): they calm hunger.",
+            "**Eat slowly**: the brain takes about 20 minutes to feel you're no longer hungry. Put your fork down between bites.",
+            "**A smaller plate**: the same full plate, but less food.",
+            "**No screens at the table**: in front of a screen, we eat more without realising.",
+            "**A big glass of water** before the meal.",
+            "**Don't take seconds straight away**: wait 10 minutes. Often, the urge passes.",
+            "**Protein at every meal** (eggs, dairy, pulses, meat, fish): it keeps you full.",
+            "**Wholegrain bread, rice and pasta**: they keep you full for longer."
+          ]
+        },
+        {
+          "h3": "During the day"
+        },
+        {
+          "ul": [
+            "**Don't skip lunch**: it's the best way to end up snacking in the afternoon.",
+            "**A planned snack** around 4 pm (fruit, yoghurt) rather than a surprise packet of biscuits.",
+            "**Hunger or craving?** Wait 10 minutes with a glass of water. Real hunger stays, a craving passes.",
+            "**Brush your teeth** after dinner: the \"kitchen closed\" signal.",
+            "**Walk for 10 minutes after a meal**: excellent for blood sugar.",
+            "**Sleep enough**: tiredness makes you crave sugar."
+          ]
+        },
+        {
+          "h3": "Shopping and at home"
+        },
+        {
+          "ul": [
+            "**Never go shopping on an empty stomach.**",
+            "**A list**, and stick to it.",
+            "**What isn't in the cupboard can't be snacked on.** Buy biscuits in small amounts.",
+            "**Fruit in plain sight** on the table, biscuits stored at the top of the cupboard.",
+            "**Cook ahead** on Sunday: no more need to order takeaway in the evening.",
+            "**Scan products** with a free app like Open Food Facts (or Yuka) to compare."
+          ]
+        },
+        {
+          "h3": "In your head"
+        },
+        {
+          "ul": [
+            "**No forbidden foods**: forbidding makes you want it. Keep your pleasures, in smaller amounts.",
+            "**A slip isn't a failure**: the next meal is normal, that's all.",
+            "**Weigh yourself once a week**, not every day: weight moves with water.",
+            "**Look at your efforts**, not just the scales: your waist, your energy, your breath.",
+            "**Beware of miracle diets**: what goes quickly comes back quickly. [Scams to avoid](#theme/arnaques)."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "📏",
+      "titre": "The 6 rules of the gentle diet",
+      "texte": [
+        {
+          "steps": [
+            "**The 3-part plate**, lunch and dinner.",
+            "**One portion of meat or fish a day.** The other meal: eggs, cheese, dairy or pulses. Gentler on your health and your budget.",
+            "**Don't skip lunch.** It's when you skip a meal that you snack. Always keep a \"backup lunch\" ready in 5 minutes.",
+            "**Watch what you drink**: water as much as you like, fruit juice 1 small glass every other day (a whole fruit on the other days), fizzy drinks rarely, alcohol now and then.",
+            "**One treat meal a week**, with no guilt.",
+            "**Go gently**: no fasting, no harsh diet. 0.5 to 2 kg a month."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🥤",
+      "titre": "What you drink",
+      "texte": [
+        {
+          "ul": [
+            "**Water**: the only essential drink. Tap water is tested and free. Very salty sparkling waters: alternate them.",
+            "**Coffee and tea**: without sugar or with a sweetener, and nothing after 2 pm (for sleep).",
+            "**Fruit juice**: even \"100% pure juice\" is sugar without the fibre. A small glass now and then, otherwise a whole fruit.",
+            "**Fizzy drinks**: one glass = about 7 sugar cubes. Zero versions for the transition, then sparkling water with lemon.",
+            "**Alcohol**: maximum 2 drinks a day and not every day (French public health guideline; UK: max 14 units a week). It brings a lot of calories and breaks up sleep."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🎉",
+      "titre": "Treat meals and sweet things, with no guilt",
+      "texte": [
+        "One treat meal a week **is part of the programme**: it's not \"cheating\". Pizza, burger, restaurant, festive dish: you choose.",
+        {
+          "steps": [
+            "**Nothing to make up for**: you don't skip meals before or after, you don't do extra exercise to \"catch up\".",
+            "**Enjoy it**: sitting, slowly, no screen. You enjoy it more and feel full sooner.",
+            "**One meal, not a weekend**: then you get back to the normal rhythm without thinking about it."
+          ]
+        },
+        {
+          "h3": "Your daily sweet treat: the gentle transition"
+        },
+        "An ice cream, a chocolate, a cake every day? You don't need to stop. Example for one ice cream a day:",
+        {
+          "table": {
+            "head": [
+              "Period",
+              "Your favourite treat",
+              "The other days"
+            ],
+            "rows": [
+              [
+                "Weeks 1-2",
+                "4 a week",
+                "Sorbet or fruit"
+              ],
+              [
+                "Weeks 3-4",
+                "3 a week",
+                "Sorbet, [homemade banana ice cream](#recette/glace-banane), cottage cheese and fruit"
+              ],
+              [
+                "After that",
+                "3 at most, when you really want one",
+                "Whatever you like among the options"
+              ]
+            ]
+          }
+        },
+        "Tips: \"mini\" versions give the same taste for a smaller portion. Don't keep more than 2 or 3 in stock: it's easier to choose when the box isn't full.",
+        {
+          "note": "If one day you eat more than planned, **it's not a failure**. The next day, you simply go back to the plan.",
+          "titre": "Remember"
+        }
+      ]
+    },
+    {
+      "em": "⚡",
+      "titre": "5 \"backup lunches\" in 5 minutes",
+      "texte": [
+        {
+          "ul": [
+            "Cottage cheese + oats + fruit.",
+            "2 scrambled eggs + leftover vegetables + 1 slice of bread.",
+            "A portion of soup and a portion of dahl out of the fridge.",
+            "[Potato, tomato and mozzarella salad](#recette/salade-mozza).",
+            "Crackers or bread + [hummus](#recette/houmous) + raw veg + 1 yoghurt."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🍎",
+      "titre": "Snacks that don't make your attention crash",
+      "texte": [
+        "If you're hungry around 4-5 pm, a snack stops you arriving starving at dinner:",
+        {
+          "ul": [
+            "1 fruit + a handful of almonds or walnuts (about 15).",
+            "1 yoghurt or cottage cheese.",
+            "1 glass of milk (or soya milk).",
+            "1 slice of wholemeal bread + a little cheese.",
+            "Carrot sticks + hummus."
+          ]
+        },
+        "To avoid when you need to focus: biscuits, chocolate bars, fizzy drinks. Fast sugar gives a boost… then a drop in energy and attention 1 hour later."
+      ]
+    },
+    {
+      "em": "🧠",
+      "titre": "Eating for the brain (cheap omega-3s)",
+      "texte": [
+        "The brain is made largely of fats, including **omega-3s**. You find them in:",
+        {
+          "ul": [
+            "**Rapeseed or walnut oil**: 1 to 2 tbsp a day, in dressing (not for high-heat cooking). The cheapest!",
+            "**Walnuts**: a small handful.",
+            "**Ground flaxseed or chia seeds**: 1 tbsp in a yoghurt.",
+            "**Oily fish** (salmon, mackerel, sardines, herring): once a week, tinned is perfect. (Gout: only now and then.)",
+            "Omega-3-enriched **eggs** (hens fed on flax)."
+          ]
+        },
+        "The brain's other friends: leafy greens, berries, pulses, wholegrains. No single food works miracles: it's the whole plate that counts (as in the Mediterranean diet, the best studied)."
+      ]
+    },
+    {
+      "em": "☕",
+      "titre": "Caffeine used well",
+      "texte": [
+        {
+          "ul": [
+            "Only **in the morning**, and **nothing after 2 pm**.",
+            "If possible, the 1st coffee 60 to 90 minutes after waking up.",
+            "Maximum 3 to 4 coffees a day (400 mg of caffeine for a healthy adult), fewer if you're anxious or sensitive.",
+            "Green tea contains less caffeine and some L-theanine, which softens the effect."
+          ]
+        },
+        {
+          "go": "#technique/cafeine",
+          "label": "Learn more"
+        }
+      ]
+    },
+    {
+      "em": "🌙",
+      "titre": "Dinner and sleep",
+      "texte": [
+        {
+          "ul": [
+            "Dinner **2 to 3 h before bed**, rather light.",
+            "Starchy foods in the evening often help you fall asleep.",
+            "Kiwis, warm milk, herbal tea: small helping hands.",
+            "No alcohol to \"sleep better\": it breaks up the 2nd half of the night."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "😋",
+      "titre": "Hunger or craving? Mindful eating",
+      "texte": [
+        "Before eating between meals, ask yourself: **\"Am I hungry in my stomach, or craving in my head?\"**",
+        {
+          "ul": [
+            "**Real hunger**: it rises gently, your stomach rumbles, any food would do.",
+            "**Craving** (boredom, stress, tiredness, sadness): it comes suddenly, and you want a specific food (often sweet or fatty)."
+          ]
+        },
+        "For a craving: wait 10 minutes, drink a glass of water, do the [Physiological sigh](#respiration/soupir) breathing or walk for 5 minutes. If the craving is still there, eat a **small portion**, sitting, slowly, enjoying it, with no guilt.",
+        {
+          "steps": [
+            "Eat sitting down, without a screen.",
+            "Put your fork down between bites.",
+            "Chew well: the brain takes about 20 minutes to feel full.",
+            "Stop when you're no longer hungry, not when the plate is empty."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🛒",
+      "titre": "Shopping list for the week (1 person)",
+      "texte": [
+        "Choose own-brand or budget products: for these basics, the difference in taste is small.",
+        {
+          "h3": "Fresh"
+        },
+        {
+          "ul": [
+            "Eggs: 1 box of 18",
+            "Cottage cheese / fromage frais: 2 × 1 kg tubs",
+            "Plain yoghurts: 1 pack of 8",
+            "Feta, goat's cheese, mozzarella: 1 of each",
+            "Cooked ham: 2 slices",
+            "Chicken: about 900 g (or tofu for vegetarians)"
+          ]
+        },
+        {
+          "h3": "Frozen"
+        },
+        {
+          "ul": [
+            "White fish: 1 bag",
+            "Mixed vegetables or peppers: 1 kg",
+            "Spinach: 1 bag",
+            "Berries: 1 bag"
+          ]
+        },
+        {
+          "h3": "Fruit and vegetables"
+        },
+        {
+          "ul": [
+            "Potatoes: 2.5 kg",
+            "Onions, garlic, carrots",
+            "Courgettes, tomatoes, lettuce, cauliflower, red kuri squash, cabbage",
+            "Lemons, kiwis, oranges, apples, bananas"
+          ]
+        },
+        {
+          "h3": "Groceries"
+        },
+        {
+          "ul": [
+            "Red and green lentils, tinned chickpeas and kidney beans",
+            "Chopped tomatoes: 3 tins",
+            "Rice, quinoa, wholewheat pasta, oat flakes",
+            "Wholemeal bread",
+            "Rapeseed and olive oil, vegetable stock",
+            "Spices: cumin, paprika, curry, turmeric, cinnamon"
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🔄",
+      "titre": "Substitutions (if you don't have…)",
+      "texte": [
+        {
+          "table": {
+            "head": [
+              "If you don't have…",
+              "Use…"
+            ],
+            "rows": [
+              [
+                "Fresh vegetables (expensive in winter)",
+                "Frozen mixed vegetables"
+              ],
+              [
+                "Chicken",
+                "2 eggs, 2 slices of ham, tofu or dahl"
+              ],
+              [
+                "Prawns or squid",
+                "Chicken, eggs or tofu"
+              ],
+              [
+                "Feta",
+                "Goat's cheese or mozzarella"
+              ],
+              [
+                "Red lentils",
+                "Tinned chickpeas"
+              ],
+              [
+                "Red kuri squash",
+                "Carrots or butternut squash"
+              ],
+              [
+                "Rice",
+                "Potatoes, couscous, quinoa or pasta"
+              ],
+              [
+                "Pitta bread",
+                "Wholemeal bread, rice cakes"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "em": "💶",
+      "titre": "Small-budget tips",
+      "texte": [
+        {
+          "ul": [
+            "Plain frozen vegetables often cost less than fresh ones in winter, and keep for a long time.",
+            "Eggs, lentils and chickpeas are the cheapest proteins.",
+            "Cooking 3 or 4 portions at once avoids waste when you live alone (and it freezes).",
+            "On Sunday, 1 hour of cooking (a soup, a dahl, a chicken, potatoes) = the week half ready.",
+            "Tap water is free."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "📊",
+      "titre": "Tracking your progress and adjusting",
+      "texte": [
+        "⚖️ **You need scales** (simple ones are enough). **Weigh yourself once a week, or every 2 weeks**: same day, in the morning, after going to the toilet, before eating, with the same scales. Not every day: weight varies by 1 to 2 kg from one day to the next. **Waist size** (at belly-button level) once a month.",
+        {
+          "table": {
+            "head": [
+              "What you see over 4 weeks",
+              "What to change (one thing at a time)"
+            ],
+            "rows": [
+              [
+                "Less than 1 kg lost",
+                "ONE thing: one less treat a week, OR a slightly smaller portion of starch in the evening, OR 10 more minutes of walking."
+              ],
+              [
+                "Between 1 and 3 kg lost",
+                "Perfect, change nothing."
+              ],
+              [
+                "More than 1 kg lost every week, 3 weeks in a row",
+                "Too fast: add a little starch or a snack."
+              ],
+              [
+                "Strong hunger, tiredness, urges to snack",
+                "More vegetables and protein at meals, don't skip lunch, add the 4 pm snack."
+              ],
+              [
+                "Weight hasn't moved for 3 weeks",
+                "It's normal now and then (a \"plateau\"). Look at your waist, it often moves anyway."
+              ]
+            ]
+          }
+        },
+        {
+          "go": "#suivi/imc",
+          "label": "⚖️ Record my weight and see my BMI"
+        }
+      ]
+    },
+    {
+      "em": "🏷️",
+      "titre": "Reading a label in 30 seconds",
+      "texte": [
+        {
+          "steps": [
+            "Look at the **Nutri-Score** (green A = best choice, red E = limit) or the traffic-light labels.",
+            "Read the **first 3 ingredients**: they're the main ones. If sugar is one of them, it's a sugary product.",
+            "The shorter the list, the less processed the product, generally.",
+            "Compare **per 100 g**, not \"per portion\"."
+          ]
+        }
+      ]
+    }
+  ],
+  "fin": [
+    {
+      "note": "**Registered dietitians** and **nutrition doctors** are the food specialists. The title \"nutritionist\" alone isn't always protected: check the qualification. Your GP can refer you, and some insurance schemes cover dietitian sessions.",
+      "titre": "Getting support"
+    }
+  ],
+  "liens": [
+    "mangerbouger",
+    "afdn",
+    "annuaire-sante",
+    "ciqual",
+    "anses",
+    "openfoodfacts",
+    "yuka"
+  ],
+  "ajout_aide": [
+    {
+      "note": "Your recipe is filed **under its country** and in the right categories (vegan, gluten-free…). It stays **on your device**. Then a button lets you **send it to the creator**: after checking, it will be added for **everyone** in the next update.",
+      "titre": "How it works"
+    }
+  ],
+  "dictons": [
+    {
+      "t": "Little by little, the bird builds its nest.",
+      "o": "France"
+    },
+    {
+      "t": "Drop by drop, water wears away the stone.",
+      "o": "France"
+    },
+    {
+      "t": "Alone we go faster, together we go further.",
+      "o": "Africa"
+    },
+    {
+      "t": "Gently, gently, you catch the monkey.",
+      "o": "West Africa"
+    },
+    {
+      "t": "After a meal, walk a hundred steps.",
+      "o": "China"
+    },
+    {
+      "t": "Hunger is the best cook.",
+      "o": "France"
+    },
+    {
+      "t": "A hungry belly has no ears.",
+      "o": "La Fontaine"
+    },
+    {
+      "t": "You should eat to live, not live to eat.",
+      "o": "Molière"
+    },
+    {
+      "t": "Eat breakfast like a king, lunch like a prince and dinner like a pauper.",
+      "o": "Traditional"
+    },
+    {
+      "t": "A healthy mind in a healthy body.",
+      "o": "Juvenal"
+    },
+    {
+      "t": "Sleep on it: the night brings advice.",
+      "o": "France"
+    },
+    {
+      "t": "Politeness costs nothing.",
+      "o": "France"
+    }
+  ],
+  "astuces_cuisine": [
+    {
+      "em": "⏱️",
+      "titre": "Saving time",
+      "liste": [
+        "Cook double the rice, pasta or lentils: half is used the next day (fried rice, salad).",
+        "On Sunday, wash and cut your vegetables for 3 days: closed box, in the fridge.",
+        "Plain frozen vegetables (spinach, green beans, peas) = as good as fresh, and already prepared.",
+        "One tray in the oven for everything: vegetables + chicken or chickpeas, 30 min, just one thing to wash up.",
+        "Always keep: eggs, tins of chickpeas, chopped tomatoes, tuna, oat flakes. With those, a meal is always possible."
+      ]
+    },
+    {
+      "em": "🥗",
+      "titre": "Less fat, less sugar, less salt",
+      "liste": [
+        "Measure oil with a spoon instead of pouring from the bottle.",
+        "Replace half the cream with cottage cheese or yoghurt (off the heat, otherwise it splits).",
+        "Less salt? More lemon, herbs, garlic, spices: the flavour stays.",
+        "In a cake, you can remove a third of the sugar without anyone noticing.",
+        "Very ripe banana or apple sauce = natural sugar for cakes.",
+        "Oven or non-stick pan rather than a deep-fryer: chips, spring rolls and falafels work very well in the oven."
+      ]
+    },
+    {
+      "em": "🧊",
+      "titre": "Storing food well",
+      "liste": [
+        "Leftovers: in the fridge within 2 hours, and eaten within 2 to 3 days.",
+        "Fresh herbs: in a glass of water like a bouquet, or chopped and frozen in oil in an ice-cube tray.",
+        "Overripe bananas: peeled and frozen, for smoothies and instant ice cream.",
+        "Stale bread: breadcrumbs, croutons, French toast. Nothing is thrown away.",
+        "Ginger: in the freezer, it grates even better.",
+        "Write the date on what you freeze (a piece of tape is enough)."
+      ]
+    },
+    {
+      "em": "🛟",
+      "titre": "Fixing a mistake",
+      "liste": [
+        "Too salty? Add a raw potato in chunks for 10 min, or thin it with water, tomato or light cream.",
+        "Too spicy? Yoghurt, coconut milk or a little sugar calm the fire.",
+        "Sauce too runny? 1 tsp of cornflour mixed in a little cold water, then boil for 1 min.",
+        "Sauce too thick? A little hot water or stock.",
+        "Mayonnaise split? Start again with a fresh yolk and add the old one little by little.",
+        "Pasta stuck together? A quick rinse under hot water and a drizzle of oil."
+      ]
+    },
+    {
+      "em": "🧼",
+      "titre": "Hygiene and safety",
+      "liste": [
+        "One board for raw meat, another for vegetables.",
+        "Chicken must be cooked right through: no more pink, the juices run clear.",
+        "Wash your hands after touching raw meat, fish or eggs.",
+        "Don't defrost at room temperature: in the fridge the day before, or in the microwave.",
+        "Pan on fire: lid on top, turn off the heat. Never water on burning oil."
+      ]
+    },
+    {
+      "em": "💶",
+      "titre": "Small budget",
+      "liste": [
+        "Seasonal vegetables are cheaper and tastier.",
+        "Pulses (lentils, chickpeas, beans) = the cheapest proteins.",
+        "Buy in bulk or big packs what keeps (rice, pasta, oats, pulses).",
+        "\"Ugly\" fruit and vegetables on offer are perfect for soups and compotes.",
+        "A whole chicken: 1 roast, then leftovers for a salad, then a stock with the carcass."
+      ]
+    },
+    {
+      "em": "👩‍🍳",
+      "titre": "Basic techniques",
+      "liste": [
+        "A sharp knife = less risk of cutting yourself (it doesn't slip).",
+        "Fingers curled into a \"claw\" when you cut: the blade touches the knuckles, not the fingertips.",
+        "Onions make you cry less if they come straight from the fridge.",
+        "Pasta: 1 litre of water per 100 g, salt when the water boils, and taste 1 minute before the stated time.",
+        "Meat: take it out 20 min before cooking, and let it rest for 5 min afterwards.",
+        "Read the whole recipe before starting, and get all the ingredients out: that's the chefs' secret."
+      ]
+    }
+  ],
+  "grand_mere": {
+    "intro": "Our grandmothers' tricks, sorted honestly: what works, what may help, and what's a myth. **A grandma's remedy never replaces a doctor.** If it lasts more than a few days, gets worse, or with a high fever, intense pain or in a baby: see a doctor.",
+    "astuces": [
+      {
+        "em": "🏠",
+        "titre": "In the kitchen",
+        "liste": [
+          "Fresh egg or not? Put it in water: it sinks and lies flat = fresh; it stands up = eat soon; it floats = throw it away.",
+          "More digestible garlic: remove the green shoot in the centre.",
+          "Hard bread: run it under water and put it in the oven for 5 min, it becomes crispy again.",
+          "Wilted lettuce: 15 min in very cold water, it perks up.",
+          "Onion smell on your fingers: rub them on stainless steel (tap, spoon) under cold water.",
+          "Rice that doesn't stick: rinse it before cooking.",
+          "Juicier lemon: roll it on the table, pressing down, before squeezing.",
+          "Milk that doesn't boil over: a wooden spoon laid across the saucepan."
+        ]
+      },
+      {
+        "em": "🧽",
+        "titre": "Around the house",
+        "liste": [
+          "Bicarbonate of soda + white vinegar: gently unblock a sink (then hot water).",
+          "Diluted white vinegar: descale the kettle and coffee maker (rinse well).",
+          "Bicarbonate of soda in a small dish: removes fridge smells.",
+          "Cut lemon + water for 2 min in the microwave: the dirt comes off by itself.",
+          "Careful: NEVER mix vinegar or acid with bleach (toxic gas)."
+        ]
+      }
+    ],
+    "remedes": [
+      {
+        "nom": "Honey for coughs",
+        "pour": "Dry cough, scratchy throat",
+        "comment": "1 teaspoon of honey, on its own or in a warm drink, in the evening.",
+        "preuve": "Proven (coughs in children and adults, a bit better than nothing)",
+        "attention": "NEVER under 1 year old (risk of botulism). Diabetes: count it as sugar."
+      },
+      {
+        "nom": "Ginger for nausea",
+        "pour": "Travel sickness, nausea",
+        "comment": "Fresh ginger tea (3 slices for 10 min in hot water) or a piece to chew.",
+        "preuve": "Proven (moderate effect)",
+        "attention": "With anticoagulants or during pregnancy: ask your doctor or pharmacist first."
+      },
+      {
+        "nom": "Salt water gargle",
+        "pour": "Sore throat",
+        "comment": "1/2 tsp of salt in a glass of warm water, gargle for 30 s, spit out. 3 times a day.",
+        "preuve": "May help (relieves a little)",
+        "attention": "Not for young children (they swallow it)."
+      },
+      {
+        "nom": "Chicken soup",
+        "pour": "Cold, flu",
+        "comment": "A bowl of hot vegetable or chicken broth.",
+        "preuve": "May help (hydrates, warms, comforts)",
+        "attention": "Gout: light broth, not a very concentrated meat stock."
+      },
+      {
+        "nom": "Peppermint",
+        "pour": "Bloated stomach, digestion",
+        "comment": "A mint tea after the meal.",
+        "preuve": "May help (irritable bowel: evidence for capsules)",
+        "attention": "May worsen heartburn (reflux)."
+      },
+      {
+        "nom": "Camomile or verbena in the evening",
+        "pour": "Relaxing before sleep",
+        "comment": "A cup 1 h before bed.",
+        "preuve": "Little evidence, but harmless and the ritual helps",
+        "attention": "Allergy to the daisy family (ragweed, daisy): avoid camomile."
+      },
+      {
+        "nom": "Cold on a bump or sprain",
+        "pour": "Knock, sprain",
+        "comment": "Ice in a cloth (never directly on the skin), 15 to 20 min.",
+        "preuve": "Proven for pain",
+        "attention": "Sprain that swells a lot or can't bear weight: see a doctor."
+      },
+      {
+        "nom": "Cold water on a burn",
+        "pour": "Small burn",
+        "comment": "Cold (not icy) water for 15 to 20 min, straight away.",
+        "preuve": "Proven",
+        "attention": "NO butter, oil or toothpaste. Large burn, on the face or in a child: call emergency services (112, 999 UK, 911 US)."
+      },
+      {
+        "nom": "Steam inhalation",
+        "pour": "Blocked nose",
+        "comment": "A hot shower or a bowl of hot (not boiling) water with a towel.",
+        "preuve": "May help a little",
+        "attention": "Risk of burns, especially in children: never boiling water. No essential oils for children."
+      },
+      {
+        "nom": "Prunes and water",
+        "pour": "Constipation",
+        "comment": "4 to 6 prunes a day + lots of water + walking.",
+        "preuve": "Proven (more than fibre alone)",
+        "attention": "Constipation that lasts or with blood: see a doctor."
+      },
+      {
+        "nom": "Clove",
+        "pour": "Toothache (while waiting for the dentist)",
+        "comment": "A clove placed near the tooth for a few minutes.",
+        "preuve": "May help a little (mild anaesthetic)",
+        "attention": "It doesn't cure: make an appointment with the dentist."
+      },
+      {
+        "nom": "Cranberry",
+        "pour": "Preventing recurring urinary infections",
+        "comment": "Juice with no added sugar or capsules.",
+        "preuve": "Weak and debated evidence",
+        "attention": "Burning when urinating with fever or back pain: see a doctor straight away. With anticoagulants: ask the pharmacist."
+      }
+    ],
+    "mythes": [
+      "\"Hot lemon water in the morning detoxes you\": no, your liver and kidneys do that. But a glass of water when you wake up is good.",
+      "\"Feed a cold, starve a fever\": no, eat according to your hunger and drink plenty.",
+      "\"Butter on a burn\": NO, it keeps the heat in. Cold water.",
+      "\"Tip your head back for a nosebleed\": no! Lean your head forward and press on your nose for 10 min.",
+      "\"Alcohol warms you up\": no, it gives a feeling of warmth but makes you lose heat.",
+      "\"Cider vinegar makes you lose weight\": not proven, and it damages tooth enamel.",
+      "\"Spinach is full of iron\": a decimal point mistake! It has some, but less than lentils.",
+      "\"Sugar makes children hyper\": not proven. But too much sugar is still bad for teeth and weight."
+    ],
+    "alicaments": [
+      {
+        "id": "goutte",
+        "em": "🦶",
+        "nom": "Gout (uric acid)",
+        "bon": [
+          "Water: 2 litres a day, to help the kidneys.",
+          "Coffee, with or without caffeine.",
+          "Low-fat dairy: milk, plain yoghurt, cottage cheese (2 a day). They help eliminate uric acid.",
+          "Eggs: protein without purines.",
+          "All vegetables, even spinach, mushrooms and asparagus. Lentils and chickpeas too.",
+          "Cherries and berries: fewer attacks in several studies.",
+          "Vitamin C on your plate: pepper, kiwi, strawberries, citrus, broccoli.",
+          "Gentle anti-inflammatories: olive oil, rapeseed, walnuts, flax, turmeric with pepper, ginger, garlic.",
+          "Wholegrains: brown rice, oats, wholemeal bread."
+        ],
+        "mauvais": [
+          "Beer (even alcohol-free) and spirits.",
+          "Fizzy drinks, sugary juices, and products with \"glucose-fructose syrup\".",
+          "Offal (liver, kidneys, sweetbreads), game, cured meats.",
+          "Sardines, anchovies, herring, mackerel, fish roe.",
+          "Fasting and very strict diets: they trigger attacks. Lose weight gently."
+        ],
+        "note": "Eating well lowers uric acid by about 10 to 18%. It's a real help, but it doesn't replace your doctor's treatment.",
+        "quoi": "Too much uric acid in the blood forms crystals in a joint. The attack often comes at night, in the big toe: strong pain, redness, swelling, heat.",
+        "limiter": [
+          "Red meat and poultry: about 150 g a day.",
+          "Prawns, crab, mussels and white fish: in moderation.",
+          "Wine: a small glass now and then, never during an attack.",
+          "Dried fruit and very sweet fruit.",
+          "Very fatty and very salty cheeses.",
+          "Sparkling waters rich in bicarbonate: they may help, but they're salty. Ask your doctor if you have high blood pressure."
+        ],
+        "crise": [
+          "Rest, with your leg raised.",
+          "Ice in a cloth, 15 to 20 min.",
+          "Drink water.",
+          "Call your doctor: they can prescribe treatment to calm the attack.",
+          "If attacks come back, there's a long-term treatment (for example allopurinol). Only a doctor can prescribe it."
+        ]
+      },
+      {
+        "id": "diabete",
+        "em": "🩸",
+        "nom": "Type 2 diabetes",
+        "bon": [
+          "Vegetables at every meal (half the plate).",
+          "Pulses (lentils, chickpeas, beans): sugar rises slowly.",
+          "Wholegrains in small portions (1 fist).",
+          "Protein at every meal (eggs, fish, chicken, tofu, yoghurt).",
+          "Walnuts, almonds (1 small handful).",
+          "Whole fruit rather than juice.",
+          "Walk for 10 to 15 min after a meal."
+        ],
+        "mauvais": [
+          "Sugary drinks, fruit juices, fizzy drinks (even \"100% fruit\").",
+          "White bread, white rice, overcooked pasta in large amounts.",
+          "Biscuits, pastries, sweets.",
+          "Skipping meals then snacking.",
+          "Alcohol on an empty stomach (risk of hypoglycaemia with some treatments)."
+        ],
+        "note": "Cinnamon or vinegar don't replace treatment: the evidence is weak. With insulin or sulfonylureas, ask your doctor before changing your diet."
+      },
+      {
+        "id": "cholesterol",
+        "em": "🫀",
+        "nom": "Cholesterol",
+        "bon": [
+          "Oat flakes and barley (beta-glucans): 3 g a day = about 60 g of oats.",
+          "Pulses, 3 to 4 times a week.",
+          "Walnuts, almonds: a small handful a day.",
+          "Olive and rapeseed oil instead of butter.",
+          "Oily fish (salmon, mackerel, sardine) 1 to 2 times a week.",
+          "Fruit and vegetables, soya."
+        ],
+        "mauvais": [
+          "Cured meats, fatty meats, butter, too much cream.",
+          "Biscuits, pastries, processed meals (hidden fats).",
+          "Fried food.",
+          "Eggs are no longer forbidden: up to 1 a day for most people."
+        ],
+        "note": "If you've been prescribed treatment, don't stop it without your doctor."
+      },
+      {
+        "id": "tension",
+        "em": "💓",
+        "nom": "Blood pressure",
+        "bon": [
+          "Potassium-rich fruit and vegetables (banana, green vegetables, tomatoes, pulses).",
+          "Low-fat dairy products.",
+          "Herbs, spices, lemon to replace salt.",
+          "Walk every day.",
+          "Sleep well."
+        ],
+        "mauvais": [
+          "Salt: less than 5 g a day (1 teaspoon in total). Watch out for bread, cured meats, cheeses, ready meals.",
+          "Liquorice (sweets, drinks, some herbal teas): it raises blood pressure.",
+          "Alcohol.",
+          "Large amounts of coffee if you're sensitive to it."
+        ],
+        "note": "Potassium-based \"diet\" salts are dangerous with some medicines and with kidney disease: ask first."
+      },
+      {
+        "id": "medicaments",
+        "em": "💊",
+        "nom": "Careful: food and medicines",
+        "bon": [
+          "Always tell your pharmacist what you take (even herbal teas and supplements)."
+        ],
+        "mauvais": [
+          "Grapefruit: it changes the effect of many medicines (some cholesterol, heart and blood pressure drugs). Check the leaflet.",
+          "Vitamin K antagonist anticoagulants (e.g. warfarin): keep regular amounts of green vegetables (vitamin K), without cutting them out.",
+          "St John's wort (\"anti-depression\" herbal tea): it interferes with the pill, antidepressants and many other medicines.",
+          "Liquorice with blood pressure or heart medicines.",
+          "Alcohol with sleeping pills, anti-anxiety drugs, painkillers."
+        ],
+        "note": "If in doubt, the pharmacist answers for free, without an appointment."
+      }
+    ],
+    "liens": [
+      "[Ameli: illnesses and food (France)](https://www.ameli.fr)",
+      "[Manger Bouger (France)](https://www.mangerbouger.fr)",
+      "[Fédération des diabétiques (France)](https://www.federationdesdiabetiques.org)",
+      "[Fédération de cardiologie (France)](https://www.fedecardio.org)",
+      "[Gout: Swiss Nutrition Society factsheet (PDF, French)](https://www.sge-ssn.ch/media/Feille_d_info_Alimentation_en_cas_d_hyperuricemie_et_de_goutte-2021-nD.pdf)"
+    ]
+  }
+}

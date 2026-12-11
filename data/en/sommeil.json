@@ -1,0 +1,375 @@
+{
+ "intro": [
+  "During sleep, the brain **files away the day's memories**, **does the cleaning** and **recharges attention**. Sleeping well is a bit like charging a phone battery: you can manage without, but you run less well.",
+  {
+   "box": [
+    {
+     "h3": "😌 Don't panic: everyone sleeps differently"
+    },
+    "There's **no magic number**. Most adults need 7 to 9 hours, but **some people do very well on 6 hours**, others need 9. A bad night now and then is no big deal at all: the body catches up.",
+    {
+     "note": "**If you feel fit during the day**, without needing coffee to keep going and without falling asleep in front of the TV, **your sleep is enough**, even if it's short. The advice on this page is mostly for those who feel tired.",
+     "titre": "The only real guide"
+    }
+   ]
+  },
+  {
+   "h3": "What good sleep brings"
+  },
+  {
+   "ul": [
+    "🧠 Better **memory**: what you learned today gets filed away tonight.",
+    "🎯 More **focus** and fewer mistakes.",
+    "🍽️ Fewer **cravings**: lack of sleep makes you want sugary and fatty food.",
+    "😊 A better **mood** and more patience.",
+    "💪 Better **progress in sport**: muscles repair at night."
+   ]
+  },
+  {
+   "box": [
+    {
+     "h3": "⚡ The power nap: 10 to 20 minutes"
+    },
+    {
+     "steps": [
+      "**Before 3 pm**, ideally after lunch.",
+      {
+       "t": "Set a timer for **10 to 20 minutes**, no more.",
+       "x": "Beyond 20 minutes, you fall into deep sleep, and wake up in a fog, more tired than before.",
+       "outil": "minuteur"
+      },
+      "Lie down or settle into an armchair, eyes closed. **Even if you don't sleep**, resting with your eyes closed already recharges you.",
+      "**Pro tip**: drink a coffee just before. Caffeine kicks in after 20 minutes, just as you wake up. (Not after 2 pm!)"
+     ]
+    },
+    {
+     "p": "If you sleep badly at night, skip the nap for a few days: it can steal sleep from the night."
+    }
+   ]
+  },
+  {
+   "note": "This routine is done **every evening**, about 15 minutes, plus the hour without looking at a screen. Each week, you add **just one** improvement (table below).",
+   "titre": "The evening principle"
+  }
+ ],
+ "protocole": [
+  {
+   "titre": "1 h before: no looking at screens, sound allowed",
+   "duree": "1 h",
+   "texte": [
+    "What disturbs sleep is **looking** at the screen: the light and the content wake up the brain. Sound alone doesn't: your white or brown noise, a calm podcast or gentle music are allowed.",
+    {
+     "ul": [
+      "\"Do not disturb\" mode on (no notification lights up the screen).",
+      "Autoplay off on YouTube, sound started directly.",
+      "Brightness at minimum, phone face down, a little out of reach.",
+      "Room light dimmed (low lamp, warm light).",
+      "Herbal tea, 2 kiwis or warm milk. No caffeine, no alcohol."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "The quick evening review",
+   "duree": "3 min",
+   "texte": [
+    "In the **Today** tab: tick what you did, note your energy and one line \"what worked, what I'll change\". Then tap \"I've finished my day\"."
+   ]
+  },
+  {
+   "titre": "Closing the ports",
+   "duree": "2 min",
+   "texte": [
+    {
+     "steps": [
+      "Sitting on the edge of the bed, write on paper **the 3 things to do tomorrow**.",
+      "Write **1 thing you learned** today (and recite it in your head).",
+      "Put the paper **away from the bed**.",
+      "Say in your head: \"**Ports closed.**\""
+     ]
+    },
+    "Writing empties working memory: your head no longer needs to hold on, it can let go."
+   ]
+  },
+  {
+   "titre": "Stepping-down breathing",
+   "duree": "3 min",
+   "respi": "descendante",
+   "texte": [
+    "Lying down, one hand on your belly: 10 breaths 4-6, then 5 breaths 4-8. With the sound guide, you can keep your eyes closed."
+   ]
+  },
+  {
+   "titre": "Body scan",
+   "duree": "7 to 10 min",
+   "outil": "scan",
+   "texte": [
+    "From the toes to the top of the head: 3 breaths per area, and on each breath out, \"let go, heavy and warm\". Start the guide, then the black screen."
+   ]
+  },
+  {
+   "titre": "Mental shuffle, until you fall asleep",
+   "duree": "until you fall asleep",
+   "outil": "melange",
+   "texte": [
+    "Take a neutral word (BOAT). For each letter, imagine objects one by one, 5 to 10 seconds each: ball, banana, bucket… These random images mimic pre-sleep thoughts and cut off rumination."
+   ]
+  },
+  {
+   "titre": "Plan B: not asleep after about 20 min",
+   "duree": "",
+   "texte": [
+    "**Don't look at the time.** Get up, go to another room with dim light, do something calm on paper (reading, colouring, crosswords), and come back when your eyelids feel heavy.",
+    "Lying there for hours tossing and turning teaches the brain that \"bed = stress\". A bad night isn't a disaster: **keep your wake-up time** the next day."
+   ]
+  }
+ ],
+ "semaines": {
+  "head": [
+   "Week",
+   "This week's improvement",
+   "Why"
+  ],
+  "rows": [
+   [
+    "1",
+    "**A fixed wake-up time**, 7 days a week (1 h difference maximum at weekends). Every morning, note how long you think it took you to fall asleep.",
+    "A regular wake-up time sets your body clock better than anything else."
+   ],
+   [
+    "2",
+    "**The bedroom**: 18 to 19 °C, dark (sleep mask if needed), quiet. Try brown noise for 3 nights, then white noise for 3 nights.",
+    "The body must lower its temperature to fall asleep, and light blocks melatonin."
+   ],
+   [
+    "3",
+    "**Light**: 10 min outside in the morning, dim light from dinner onwards. Caffeine only in the morning, nothing after 2 pm.",
+    "Morning light brings forward the time you feel sleepy in the evening."
+   ],
+   [
+    "4",
+    "**The body's evening**: light dinner 2 to 3 h before, lukewarm shower 1 h before, no intense exercise in the last 2 h.",
+    "The drop in temperature after the shower helps you fall asleep."
+   ],
+   [
+    "5",
+    "**Waking up at night**: don't look at the time, 4-8 breathing, mental shuffle, plan B after 20 min. Plus a short version of the routine for very tired evenings.",
+    "Looking at the time triggers the \"only X hours left\" stress."
+   ],
+   [
+    "6",
+    "**Your final routine** and your ideal bedtime: wake-up time minus your sleep need.",
+    "Sleeping enough and at set times is what files memory away best."
+   ]
+  ]
+ },
+ "astuces": [
+  {
+   "titre": "⏰ How many hours of sleep?",
+   "texte": [
+    {
+     "table": {
+      "head": [
+       "Age",
+       "Usual need"
+      ],
+      "rows": [
+       [
+        "Teenagers (14-17)",
+        "8 to 10 h"
+       ],
+       [
+        "Adults (18-64)",
+        "7 to 9 h"
+       ],
+       [
+        "Over 65",
+        "7 to 8 h"
+       ]
+      ]
+     }
+    },
+    "Working out your bedtime: **wake-up time − sleep need − 15 min** to fall asleep. Up at 7 am, need 8 h → in bed around 10:45 pm.",
+    "The good sign: you wake up without an alarm (or almost) at the weekend, and you're not sleepy around 10 am.",
+    "**Short sleepers** exist (some people are in great shape on 6 hours). They're quite rare, so if you sleep little **and** feel tired, try adding 30 minutes for 2 weeks, to see."
+   ]
+  },
+  {
+   "titre": "☕ Caffeine and sleep",
+   "texte": [
+    "**No caffeine after 2 pm**: coffee, tea, cola, energy drinks, and even some dark chocolates. Half the caffeine is still in your body 5 to 6 h later. Even if you \"fall asleep anyway\", your deep sleep is lighter."
+   ]
+  },
+  {
+   "titre": "🍷 Alcohol, tobacco and sleep",
+   "texte": [
+    "Alcohol makes you drowsy, but it **breaks up the second half of the night**: waking up, light sleep, snoring. Nicotine is a stimulant: avoid smoking in the hour before bed."
+   ]
+  },
+  {
+   "titre": "🍽️ Eating to sleep well",
+   "texte": [
+    {
+     "ul": [
+      "Dinner **2 to 3 h before bed**, rather light.",
+      "Starchy foods in the evening (rice, pasta, potatoes) often help you fall asleep.",
+      "Kiwis (2 in the evening), warm milk, herbal tea (camomile, verbena, lime blossom): small helping hands.",
+      "Avoid very fatty, very spicy or very sugary dishes in the evening.",
+      "Don't drink too much just before sleeping (to avoid getting up at night)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🛏️ Bed is for sleeping",
+   "texte": [
+    "Keep your bed for **sleeping** (and intimacy). No work, series or phone in bed. The brain must link \"bed = sleep\"."
+   ]
+  },
+  {
+   "titre": "🌡️ The ideal bedroom",
+   "texte": [
+    {
+     "ul": [
+      "**Cool**: 18 to 19 °C. Cold feet stop you sleeping: socks help!",
+      "**Dark**: blackout curtains or a sleep mask.",
+      "**Quiet**: earplugs or white/brown noise.",
+      "**Aired** for 10 minutes every day."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🚿 The lukewarm evening shower",
+   "texte": [
+    "A **lukewarm** shower or bath **1 to 2 h before bed**: body temperature rises, then drops afterwards. That drop helps you fall asleep."
+   ]
+  },
+  {
+   "titre": "🌞 Light: yes in the morning, no in the evening",
+   "texte": [
+    "Daylight in the morning (10 minutes outside) sets the clock. In the evening, dim, warm light and night mode on screens. Bright light in the evening delays melatonin, the sleep hormone."
+   ]
+  },
+  {
+   "titre": "🙆 On waking: stretch",
+   "texte": [
+    "In the morning, **stretch as soon as you wake up, even if you don't feel like it**. Push yourself a little at first: the urge comes by itself once you start.",
+    "In bed or standing: arms up to the ceiling, make yourself tall, yawn, gently roll your head and shoulders. **30 seconds to 2 minutes** is enough.",
+    "It wakes up your muscles, gets the blood flowing and helps your brain switch to \"day\" mode."
+   ]
+  },
+  {
+   "titre": "😴 The power nap (10 to 20 min)",
+   "texte": [
+    "**10 to 20 minutes, before 3 pm.** Longer or later, it steals sleep from the night. It's all explained at the top of this page.",
+    {
+     "tool": "minuteur",
+     "label": "Nap timer"
+    }
+   ]
+  },
+  {
+   "titre": "🌙 Waking up at night",
+   "texte": [
+    "Waking up 1 to 3 times a night is **normal**. Don't look at the time, stay lying down, 4-8 breathing and mental shuffle. Not back to sleep after about 20 min: plan B (get up, dim light, calm activity)."
+   ]
+  },
+  {
+   "titre": "🧠 Sleep debt",
+   "texte": [
+    "Each night that's too short creates a \"debt\". You don't pay it back with a lie-in: that shifts your clock. Better to **add 20 to 30 minutes** of sleep several evenings in a row and keep the same wake-up time."
+   ]
+  },
+  {
+   "titre": "🌀 Racing thoughts",
+   "texte": [
+    "Do your \"closing the ports\" earlier in the evening (5 min of writing), then bee or 4-7-8 breathing, and the mental shuffle. If rumination lasts several weeks, talk to a doctor or psychologist."
+   ]
+  },
+  {
+   "titre": "😮‍💨 The short version (very tired evenings)",
+   "texte": [
+    {
+     "steps": [
+      "Screen face down.",
+      "3 things to do tomorrow on a piece of paper.",
+      "5 breaths 4-8.",
+      "Mental shuffle."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🩺 When to see a doctor?",
+   "texte": [
+    "If you sleep badly **more than 3 nights a week for more than 3 months**, if you snore loudly with pauses in breathing, if you fall asleep at the wheel or during the day without meaning to: talk to your doctor. Chronic insomnia can be treated very well, often **without medication** (cognitive behavioural therapy for insomnia, CBT-I)."
+   ]
+  },
+  {
+   "titre": "🧘 Sleep self-hypnosis (bonus)",
+   "texte": [
+    "Lying down, eyes closed: imagine a staircase of 10 steps going down to a calm place. With each breath out, go down a step, feeling \"10% heavier\". At the bottom, describe your place with all 5 senses. Try it for 3 evenings instead of the body scan."
+   ]
+  }
+ ],
+ "zones": [
+  "Toes",
+  "Soles of the feet",
+  "Ankles",
+  "Calves",
+  "Knees",
+  "Thighs",
+  "Buttocks",
+  "Lower back",
+  "Belly",
+  "Chest",
+  "Upper back",
+  "Hands",
+  "Forearms",
+  "Arms",
+  "Shoulders",
+  "Neck",
+  "Jaw",
+  "Tongue",
+  "Cheeks",
+  "Eyes",
+  "Forehead",
+  "Scalp",
+  "The whole body, heavy and warm"
+ ],
+ "mots_melange": [
+  "BOAT",
+  "PEBBLE",
+  "MEADOW",
+  "LANTERN",
+  "FOREST",
+  "FEATHER",
+  "MOUNTAIN",
+  "GARDEN",
+  "SEASHELL",
+  "CLOUD",
+  "PAINTBRUSH",
+  "SUITCASE",
+  "CABIN",
+  "DRUM",
+  "BUTTERFLY",
+  "RIVER"
+ ],
+ "fin": [
+  {
+   "go": "#outil/endormi",
+   "label": "🛏️ Note how I fell asleep tonight"
+  },
+  {
+   "links": [
+    "ted-sommeil",
+    "inserm-sommeil",
+    "insv",
+    "morphee",
+    "mynoise",
+    "insighttimer"
+   ]
+  }
+ ]
+}

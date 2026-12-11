@@ -1,0 +1,1002 @@
+{
+ "intro": [
+  "Breathing is the **only automatic body function you can steer**. By changing your rhythm, you change the state of your brain: more awake, more focused or calmer.",
+  {
+   "note": "**Breathing in longer or harder** than you breathe out → you \"accelerate\" (alertness, energy).\n**Breathing out longer** than you breathe in → you \"brake\" (calm, sleep).",
+   "titre": "The rule to remember"
+  },
+  "Choose what you want to feel, then a breathing exercise. Each one has its animated guide: the bubble grows when you breathe in and shrinks when you breathe out. With sound on, you can even close your eyes."
+ ],
+ "fin": [
+  {
+   "h": "Which breathing, when?"
+  },
+  {
+   "table": {
+    "head": [
+     "Situation",
+     "Suggested breathing"
+    ],
+    "rows": [
+     [
+      "In the morning, energy dip, before exercise",
+      "Ignition, Raised arms"
+     ],
+     [
+      "Before working or an exam",
+      "Box breathing, Triangle"
+     ],
+     [
+      "Sudden stress, anger, before speaking in public",
+      "Physiological sigh, 4-4-8"
+     ],
+     [
+      "Someone really annoys you, you feel like exploding",
+      "STOP anger, then Back to calm"
+     ],
+     [
+      "After an adrenaline rush",
+      "Back to calm"
+     ],
+     [
+      "Background stress, 3 times a day",
+      "Cardiac coherence"
+     ],
+     [
+      "In bed, to fall asleep",
+      "Stepping-down breathing, 4-7-8, Bee"
+     ],
+     [
+      "Out of breath after effort",
+      "Pursed lips"
+     ],
+     [
+      "To learn to breathe well",
+      "Belly breathing"
+     ]
+    ]
+   }
+  },
+  {
+   "warn": [
+    "Always **sitting or lying down** for breathing with holds or forced breathing. **Never in water** (bath, pool, sea) or while driving.",
+    "Dizziness, tingling, feeling unwell: stop and breathe normally.",
+    "Pregnancy, heart problem, untreated blood pressure, epilepsy, severe asthma, anxiety attacks: choose the gentle exercises (belly, coherence, stepping-down) and ask your doctor about the others."
+   ],
+   "titre": "Safety rules"
+  },
+  {
+   "links": [
+    "respirelax",
+    "petitbambou"
+   ]
+  }
+ ],
+ "besoins": [
+  {
+   "id": "reveil",
+   "em": "⚡",
+   "nom": "Wake up, get a boost"
+  },
+  {
+   "id": "concentrer",
+   "em": "🎯",
+   "nom": "Focus"
+  },
+  {
+   "id": "calmer",
+   "em": "🧯",
+   "nom": "Calm down fast"
+  },
+  {
+   "id": "colere",
+   "em": "😤",
+   "nom": "Keep calm (anger)"
+  },
+  {
+   "id": "stress",
+   "em": "🌊",
+   "nom": "Manage stress"
+  },
+  {
+   "id": "dormir",
+   "em": "🌙",
+   "nom": "Fall asleep"
+  },
+  {
+   "id": "sport",
+   "em": "🏃",
+   "nom": "Before or after exercise"
+  },
+  {
+   "id": "apprendre",
+   "em": "🌱",
+   "nom": "Learn to breathe well"
+  }
+ ],
+ "du_jour": [
+  "coherence",
+  "allumage",
+  "soupir",
+  "carree",
+  "retour-calme",
+  "triangle",
+  "abeille"
+ ],
+ "liste": [
+  {
+   "id": "allumage",
+   "em": "🔥",
+   "nom": "Ignition (raise adrenaline)",
+   "besoins": [
+    "reveil",
+    "sport"
+   ],
+   "duree": "6 cycles + 2 to come down",
+   "preuve": 2,
+   "resume": "One breath in through the nose, two powerful breaths out through the mouth. A natural pick-me-up.",
+   "precautions": [
+    "**Always sitting**, back straight. **Never standing**, **never in the bath** or in water, never while driving: you may feel dizzy.",
+    "**6 cycles maximum**. Only once you are used to it can you go a little higher.",
+    "Dizziness, tingling in the fingers or lips: stop and breathe normally.",
+    "For the settling breath: if holding for 30 s is too hard, hold for less. **2 times, no more.**",
+    "Avoid if: pregnancy, heart problem, untreated blood pressure, epilepsy, anxiety or panic attacks. And not in the evening: it stops you sleeping."
+   ],
+   "etapes": [
+    "Sit down, back straight, feet flat.",
+    "**Breathe in through your nose for 2 seconds**, fully.",
+    "**Breathe out hard through your mouth, in 2 powerful puffs**: \"Ha! Ha!\", pulling your belly in sharply with each puff.",
+    "Repeat **6 times** (no more at first).",
+    "**Then settle (to come down)**: breathe in through your nose, filling your belly, **hold for 30 seconds**, then breathe out slowly through your mouth. **2 times, no more.**",
+    "Then breathe normally. If you still feel too wound up, do \"Back to calm\"."
+   ],
+   "pourquoi": "Breathing hard and fast activates the \"accelerator\" nervous system (sympathetic): the heart speeds up, adrenaline and noradrenaline rise, alertness climbs in a few seconds. Useful before effort, in the morning or during a slump.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     5,
+     6
+    ],
+    "unite": "Cycle",
+    "info": "6 cycles (2 s nose + 2 mouth puffs), then 2 × settling breath (30 s hold)",
+    "phases": [
+     [
+      "in",
+      2,
+      "Breathe in hard through the nose"
+     ],
+     [
+      "out",
+      0.7,
+      "Blow hard through the mouth! HA!"
+     ],
+     [
+      "out2",
+      0.7,
+      "Even harder! HA!"
+     ]
+    ],
+    "ensuite": {
+     "tours": 2,
+     "phases": [
+      [
+       "in",
+       5,
+       "Big breath in through the nose, fill your belly"
+      ],
+      [
+       "hold",
+       30,
+       "Hold… shoulders relaxed"
+      ],
+      [
+       "out",
+       10,
+       "Breathe out slowly through the mouth"
+      ],
+      [
+       "pause",
+       4,
+       "Breathe normally"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "retour-calme",
+   "em": "🧊",
+   "nom": "Back to calm (come back down)",
+   "besoins": [
+    "calmer",
+    "stress",
+    "sport",
+    "colere"
+   ],
+   "duree": "2 to 3 min",
+   "preuve": 2,
+   "resume": "A big belly breath in, a hold, then a breath out in a tiny thin stream until the lungs are empty.",
+   "precautions": [
+    "Sitting or lying down, **never in water**.",
+    "The hold must stay **comfortable**. Start at **10 seconds** and slowly go up to 30 seconds over the days (set the time under the bubble).",
+    "If you urgently need to gulp air, the hold is too long: go down a notch.",
+    "Pregnancy, heart or lung problem: keep holds short (10 s) and ask your doctor."
+   ],
+   "etapes": [
+    "Sit down, one hand on your belly.",
+    "**Big breath in through the nose**, filling your **belly** first, then your chest.",
+    "**Hold your breath** (10 s at first, up to 30 s later). Relax your shoulders and jaw during the hold.",
+    "**Breathe out through your mouth, very gently, in a thin stream**, as if through a straw, until your lungs are completely empty, **pulling your belly in with your abs**.",
+    "Breathe normally for a few seconds, then start again. 3 to 5 times."
+   ],
+   "pourquoi": "The hold slightly raises carbon dioxide in the blood, and the very long breath out activates the vagus nerve, the heart's \"brake\". The body switches to recovery mode (parasympathetic): the heart slows down, adrenaline drops.",
+   "guide": {
+    "tours": 3,
+    "tours_choix": [
+     3,
+     4,
+     5
+    ],
+    "unite": "Cycle",
+    "info": "Fill your belly, hold, then empty in a thin stream",
+    "phases": [
+     [
+      "in",
+      5,
+      "Big breath in through the nose, belly swells"
+     ],
+     [
+      "hold",
+      10,
+      "Hold… shoulders and jaw relaxed"
+     ],
+     [
+      "out",
+      12,
+      "Breathe out very gently through the mouth, in a thin stream… pull your belly in to empty"
+     ],
+     [
+      "pause",
+      5,
+      "Breathe normally"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stop-colere",
+   "em": "🛑",
+   "nom": "STOP anger (keep control)",
+   "besoins": [
+    "colere",
+    "calmer",
+    "stress"
+   ],
+   "duree": "1 to 2 min",
+   "preuve": 3,
+   "resume": "Someone or something really annoys you? 4 steps to get back in control before reacting.",
+   "etapes": [
+    "**S for Stop**: say nothing, do nothing, don't type any message. If you can, step back or leave the room (\"I'll be back in 2 minutes\").",
+    "**T for Take a breath**: 2 physiological sighs (2 breaths in through the nose, one very long breath out through the mouth).",
+    "**O for Observe**: for 4 slow breaths (in 4, out 8), unclench your fists, jaw and shoulders, and name in your head what you feel: \"I'm angry\", \"I feel humiliated\". Naming the emotion makes it go down.",
+    "**P for Proceed**: ask yourself \"what do I really want to achieve?\", then answer calmly, later if needed. A useful sentence: \"I don't agree, let's talk about it again when we're both calm.\""
+   ],
+   "pourquoi": "Anger triggers a wave of adrenaline that puts the thinking part of the brain (the prefrontal cortex) on standby for a few minutes. Winning those few minutes with breathing (the long breath out activates the heart's brake) and naming the emotion (it calms the amygdala, the brain's \"alarm detector\", as brain imaging studies have shown) gives reason time to come back.",
+   "plus": [
+    {
+     "note": "Practise **when you're calm**, when all is well, twice a week. The day you really need it, your body will already know the way.",
+     "titre": "The secret"
+    },
+    {
+     "ul": [
+      "Count down from 10 to 0, breathing out on each number.",
+      "Drink a glass of cold water, slowly.",
+      "Walk briskly for 5 minutes.",
+      "Write what you'd like to say… and don't send it. Reread it the next day."
+     ]
+    }
+   ],
+   "attention": "If anger comes back very often, makes you lose control or pushes you to violent actions, talk to a doctor or a psychologist: it can be learned, and there's no shame in getting help.",
+   "guide": {
+    "tours": 1,
+    "unite": "Step",
+    "info": "2 sighs, then 4 breaths 4-8",
+    "phases": [
+     [
+      "in",
+      2,
+      "STOP. Breathe in through the nose"
+     ],
+     [
+      "in",
+      1,
+      "A little more"
+     ],
+     [
+      "out",
+      7,
+      "Breathe out very slowly… take a step back"
+     ],
+     [
+      "in",
+      2,
+      "Breathe in through the nose"
+     ],
+     [
+      "in",
+      1,
+      "A little more"
+     ],
+     [
+      "out",
+      7,
+      "Breathe out… unclench your fists"
+     ],
+     [
+      "in",
+      4,
+      "Breathe in… name what you feel"
+     ],
+     [
+      "out",
+      8,
+      "Breathe out… relax your jaw"
+     ],
+     [
+      "in",
+      4,
+      "Breathe in"
+     ],
+     [
+      "out",
+      8,
+      "Breathe out… drop your shoulders"
+     ],
+     [
+      "in",
+      4,
+      "Breathe in"
+     ],
+     [
+      "out",
+      8,
+      "Breathe out… what do I really want?"
+     ],
+     [
+      "in",
+      4,
+      "Breathe in"
+     ],
+     [
+      "out",
+      8,
+      "Breathe out. You're back in control."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "soupir",
+   "em": "😮‍💨",
+   "nom": "Physiological sigh",
+   "besoins": [
+    "calmer",
+    "stress",
+    "concentrer",
+    "colere"
+   ],
+   "duree": "1 min",
+   "preuve": 3,
+   "resume": "Two breaths in through the nose, one very long breath out. The fastest \"calm\" button.",
+   "etapes": [
+    "Breathe in through the nose.",
+    "Without breathing out, add a **2nd small breath in** through the nose to fill up completely.",
+    "**Breathe out very slowly through the mouth**, all the way.",
+    "3 to 5 times. It also works while walking, discreetly, before a meeting."
+   ],
+   "pourquoi": "The double breath in reopens the tiny air sacs in the lungs, and the long breath out slows the heart. A Stanford University study (2023) showed it reduces stress better than other breathing exercises, with 5 minutes a day.",
+   "guide": {
+    "tours": 5,
+    "tours_choix": [
+     3,
+     5,
+     10
+    ],
+    "unite": "Sigh",
+    "phases": [
+     [
+      "in",
+      2,
+      "Breathe in through the nose"
+     ],
+     [
+      "in",
+      1,
+      "Just a little more!"
+     ],
+     [
+      "out",
+      6,
+      "Breathe out very slowly through the mouth"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "carree",
+   "em": "🟦",
+   "nom": "Box breathing",
+   "besoins": [
+    "concentrer",
+    "stress"
+   ],
+   "duree": "2 to 4 min",
+   "preuve": 2,
+   "resume": "4 counts to breathe in, 4 to hold, 4 to breathe out, 4 to hold. Used by soldiers and athletes.",
+   "precautions": [
+    "Sitting, never in water. If the holds bother you, go down to 3 counts."
+   ],
+   "etapes": [
+    "Imagine a square.",
+    "Side 1: **breathe in** for 4 seconds.",
+    "Side 2: **hold**, lungs full, 4 seconds.",
+    "Side 3: **breathe out** for 4 seconds.",
+    "Side 4: **hold**, lungs empty, 4 seconds. Start again."
+   ],
+   "pourquoi": "The steady rhythm and the counting keep the mind busy, which calms without making you sleepy. Perfect just before an exam, an interview or a hard task.",
+   "guide": {
+    "tours": 8,
+    "tours_choix": [
+     6,
+     8,
+     12
+    ],
+    "unite": "Square",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in (1, 2, 3, 4)"
+     ],
+     [
+      "holdin",
+      4,
+      "Hold, lungs full"
+     ],
+     [
+      "out",
+      4,
+      "Breathe out (1, 2, 3, 4)"
+     ],
+     [
+      "holdout",
+      4,
+      "Hold, lungs empty"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "triangle",
+   "em": "🔺",
+   "nom": "Triangle breathing",
+   "besoins": [
+    "concentrer",
+    "apprendre"
+   ],
+   "duree": "2 min",
+   "preuve": 2,
+   "resume": "Like box breathing, but with 3 sides: easier to start with.",
+   "etapes": [
+    "Breathe in for 4 seconds.",
+    "Hold for 4 seconds.",
+    "Breathe out for 4 seconds.",
+    "When it's easy, lengthen the breath out to 6 seconds."
+   ],
+   "pourquoi": "Only one hold, lungs full: gentler than box breathing, ideal to start with holds.",
+   "guide": {
+    "tours": 8,
+    "tours_choix": [
+     6,
+     8,
+     12
+    ],
+    "unite": "Triangle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in"
+     ],
+     [
+      "holdin",
+      4,
+      "Hold"
+     ],
+     [
+      "out",
+      4,
+      "Breathe out"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "coherence",
+   "em": "💗",
+   "nom": "Cardiac coherence",
+   "besoins": [
+    "stress",
+    "concentrer",
+    "apprendre"
+   ],
+   "duree": "5 min",
+   "preuve": 2,
+   "resume": "5 seconds to breathe in, 5 to breathe out, for 5 minutes, 3 times a day.",
+   "etapes": [
+    "Sitting, back straight, feet on the floor.",
+    "Breathe in through the nose for 5 seconds, filling your belly.",
+    "Breathe out through the mouth for 5 seconds.",
+    "5 minutes. Ideally in the morning, before lunch and late in the afternoon (the \"365\" rule: 3 times a day, 6 breaths a minute, 5 minutes)."
+   ],
+   "pourquoi": "6 breaths a minute is the rhythm where breathing and heart rate synchronise. Many people feel calmer for several hours. The scientific evidence is encouraging, but still debated in the long term.",
+   "guide": {
+    "tours": 30,
+    "tours_choix": [
+     18,
+     30,
+     60
+    ],
+    "unite": "Breathing",
+    "info": "30 breaths = 5 minutes",
+    "phases": [
+     [
+      "in",
+      5,
+      "Breathe in through the nose"
+     ],
+     [
+      "out",
+      5,
+      "Breathe out through the mouth"
+     ]
+    ]
+   },
+   "liens": [
+    "mymooc-coherence",
+    "respirelax"
+   ]
+  },
+  {
+   "id": "448",
+   "em": "🍃",
+   "nom": "4-4-8 anti-stress breathing",
+   "besoins": [
+    "stress",
+    "calmer",
+    "dormir",
+    "colere"
+   ],
+   "duree": "2 to 3 min",
+   "preuve": 2,
+   "resume": "In 4, hold 4, out 8: breathing out twice as long brings the pressure down.",
+   "etapes": [
+    "Breathe in through the nose for 4 seconds.",
+    "Hold for 4 seconds.",
+    "Breathe out through the mouth for 8 seconds, slowly.",
+    "6 times."
+   ],
+   "pourquoi": "The longer the breath out compared to the breath in, the more the heart's brake (vagus nerve) is activated.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     6,
+     10
+    ],
+    "unite": "Cycle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in through the nose"
+     ],
+     [
+      "holdin",
+      4,
+      "Hold"
+     ],
+     [
+      "out",
+      8,
+      "Breathe out slowly through the mouth"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "478",
+   "em": "🌙",
+   "nom": "4-7-8 breathing",
+   "besoins": [
+    "dormir",
+    "stress"
+   ],
+   "duree": "1 to 2 min",
+   "preuve": 2,
+   "resume": "In 4, hold 7, blow out for 8. The bedtime breathing.",
+   "precautions": [
+    "You may feel a little dizzy the first few times: **stop** and breathe normally.",
+    "7 or 8 seconds too long for you? **Count faster**, keeping the same 4-7-8 rhythm."
+   ],
+   "etapes": [
+    "Sitting with your back straight, or lying in bed.",
+    {
+     "t": "Place the **tip of your tongue** just behind your top teeth, and **empty the air** through your mouth.",
+     "x": "Your tongue stays there for the whole exercise."
+    },
+    "**Breathe in** gently through your **nose**, counting to **4**.",
+    "**Hold the air**, counting to **7**, without forcing.",
+    "**Blow** slowly through your **mouth**, counting to **8**, with a little whooshing sound.",
+    {
+     "t": "**4 times** at first, then up to 8 times when you're comfortable.",
+     "x": "In the evening before sleep, when you wake up at night, or in a stressful moment. Twice a day is great."
+    }
+   ],
+   "pourquoi": "Holding the air and then blowing out for a long time puts the body in \"rest\" mode: the heart slows down, nervousness drops, and counting keeps the mind busy, which stops racing thoughts. Ideal for drifting into sleep.",
+   "guide": {
+    "tours": 4,
+    "tours_choix": [
+     4,
+     6,
+     8
+    ],
+    "unite": "Cycle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in through the nose (1… 4)"
+     ],
+     [
+      "holdin",
+      7,
+      "Hold (1… 7)"
+     ],
+     [
+      "out",
+      8,
+      "Blow out through the mouth (1… 8)"
+     ]
+    ]
+   },
+   "liens": [
+    "yt-478"
+   ]
+  },
+  {
+   "id": "descendante",
+   "em": "🪜",
+   "nom": "Stepping-down breathing",
+   "besoins": [
+    "dormir"
+   ],
+   "duree": "3 min",
+   "preuve": 3,
+   "resume": "10 breaths 4-6, then 5 breaths 4-8. The one in the evening routine.",
+   "etapes": [
+    "Lying down, one hand on your belly, jaw relaxed.",
+    "10 times: breathe in for 4 counts through the nose (belly swells), breathe out for 6 counts through the mouth, as if through a straw.",
+    "Then 5 times: breathe in for 4 counts, breathe out for 8 counts.",
+    "If 8 counts is too much, stay at 6."
+   ],
+   "pourquoi": "The longer and longer breath out switches the body into recovery mode, step by step, like walking down a staircase into sleep.",
+   "guide": {
+    "tours": 10,
+    "unite": "Breathing",
+    "info": "10 × 4-6, then 5 × 4-8",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in through the nose, belly swells"
+     ],
+     [
+      "out",
+      6,
+      "Breathe out gently through the mouth"
+     ]
+    ],
+    "ensuite": {
+     "tours": 5,
+     "phases": [
+      [
+       "in",
+       4,
+       "Breathe in through the nose"
+      ],
+      [
+       "out",
+       8,
+       "Breathe out even more slowly"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "abeille",
+   "em": "🐝",
+   "nom": "The bee (humming)",
+   "besoins": [
+    "dormir",
+    "stress",
+    "calmer"
+   ],
+   "duree": "2 min",
+   "preuve": 2,
+   "resume": "Breathe out humming \"mmmm\" like a bee: the vibration soothes.",
+   "etapes": [
+    "Sitting, eyes closed. You can gently block your ears with your thumbs.",
+    "Breathe in through the nose.",
+    "Breathe out with a long \"mmmmm\", mouth closed, like a bee.",
+    "Feel the vibration in your head. 6 times."
+   ],
+   "pourquoi": "This yoga breathing (bhramari) naturally lengthens the breath out, and the humming holds your attention. Many people find it very soothing before sleep.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     6,
+     10
+    ],
+    "unite": "Humming",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in through the nose"
+     ],
+     [
+      "out",
+      8,
+      "Mmmmmmm… mouth closed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "alternee",
+   "em": "👃",
+   "nom": "Alternate nostril breathing",
+   "besoins": [
+    "stress",
+    "concentrer"
+   ],
+   "duree": "3 min",
+   "preuve": 2,
+   "resume": "One nostril after the other. Balance and calm before focusing.",
+   "etapes": [
+    "Sitting. Right thumb on the right nostril, ring finger ready for the left.",
+    "Close the right nostril, breathe in through the left.",
+    "Close both, hold for a moment.",
+    "Open the right, breathe out through the right. Then breathe in through the right, hold, breathe out through the left.",
+    "5 cycles."
+   ],
+   "pourquoi": "A yoga breathing (nadi shodhana). The slow rhythm and the precise gesture need attention: it's a small meditation that calms and refocuses.",
+   "guide": {
+    "tours": 5,
+    "tours_choix": [
+     3,
+     5,
+     8
+    ],
+    "unite": "Cycle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in through the LEFT nostril (right closed)"
+     ],
+     [
+      "holdin",
+      2,
+      "Close both nostrils"
+     ],
+     [
+      "out",
+      6,
+      "Breathe out through the RIGHT nostril"
+     ],
+     [
+      "in",
+      4,
+      "Breathe in through the RIGHT nostril"
+     ],
+     [
+      "holdin",
+      2,
+      "Close both nostrils"
+     ],
+     [
+      "out",
+      6,
+      "Breathe out through the LEFT nostril"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "abdominale",
+   "em": "🎈",
+   "nom": "Belly breathing",
+   "besoins": [
+    "apprendre",
+    "stress",
+    "dormir"
+   ],
+   "duree": "3 min",
+   "preuve": 3,
+   "resume": "The basis of all the others: breathing with your belly rather than your shoulders.",
+   "etapes": [
+    "Lying or sitting. One hand on your chest, one hand on your belly.",
+    "Breathe in through the nose: **the belly hand rises**, the chest hand barely moves.",
+    "Breathe out through the mouth: the belly goes back down.",
+    "Imagine a balloon inflating and deflating in your belly. 10 times."
+   ],
+   "pourquoi": "When stressed, we often breathe high in the chest, fast and short. Breathing with the diaphragm (the muscle under the lungs) is more efficient and sends the brain the signal \"all is well\".",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     6,
+     10,
+     20
+    ],
+    "unite": "Breathing",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in: the belly swells like a balloon"
+     ],
+     [
+      "out",
+      6,
+      "Breathe out: the belly goes back down"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bras-leves",
+   "em": "🙆",
+   "nom": "Raised arms (gentle wake-up)",
+   "besoins": [
+    "reveil",
+    "apprendre"
+   ],
+   "duree": "1 min",
+   "preuve": 2,
+   "resume": "Raise your arms as you breathe in, lower them as you breathe out. A gentle wake-up.",
+   "etapes": [
+    "Sitting or standing, arms by your sides.",
+    "Breathe in through the nose, raising your arms out to the sides up above your head.",
+    "Breathe out through the mouth, bringing them back down.",
+    "6 times. Stretch well upwards."
+   ],
+   "pourquoi": "The movement opens the rib cage and gets the circulation going. Gentler than Ignition, it can be done standing and by everyone.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     6,
+     10
+    ],
+    "unite": "Movement",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in, raising your arms"
+     ],
+     [
+      "out",
+      4,
+      "Breathe out, lowering them"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "levres-pincees",
+   "em": "😗",
+   "nom": "Pursed lips (recover)",
+   "besoins": [
+    "sport",
+    "calmer"
+   ],
+   "duree": "1 to 2 min",
+   "preuve": 3,
+   "resume": "Out of breath after effort? Breathe out slowly through pursed lips.",
+   "etapes": [
+    "Breathe in through the nose for 2 to 3 seconds.",
+    "Purse your lips as if to whistle.",
+    "Breathe out gently through your lips, twice as long.",
+    "Keep going until you get your breath back."
+   ],
+   "pourquoi": "Pursed lips slow down the air going out: the small airways stay open longer and the lungs empty better. This technique is taught to people who have trouble breathing.",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     6,
+     10,
+     15
+    ],
+    "unite": "Breathing",
+    "phases": [
+     [
+      "in",
+      3,
+      "Breathe in through the nose"
+     ],
+     [
+      "out",
+      6,
+      "Breathe out through pursed lips, gently"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "comptee",
+   "em": "🔢",
+   "nom": "Counted breathing (counting to 10)",
+   "besoins": [
+    "concentrer",
+    "stress",
+    "apprendre"
+   ],
+   "duree": "5 to 10 min",
+   "preuve": 4,
+   "resume": "You breathe normally and count each time you breathe out: 1, 2, 3… up to 10. That's all!",
+   "etapes": [
+    "Sit down, close your eyes (or look at the floor).",
+    {
+     "t": "Breathe **as usual**. Don't change anything.",
+     "x": "No need to breathe hard or slowly. Let your body do it, you just watch."
+    },
+    {
+     "t": "Each time **you breathe out**, count in your head: **1**. The next breath out: **2**. Then **3**… up to **10**.",
+     "x": "Example: I breathe in… I breathe out \"**one**\". I breathe in… I breathe out \"**two**\". I breathe in… I breathe out \"**three**\"…"
+    },
+    "Got to 10? Start again at **1**.",
+    {
+     "t": "Got lost, or reached 15 without noticing? **Well done, you noticed!** Start again at 1.",
+     "x": "Getting lost isn't failing: it's **the exercise itself**. Each time you notice your mind has wandered and you bring it back, your attention gets stronger, like a muscle lifting a weight."
+    }
+   ],
+   "pourquoi": "It's the simplest meditation there is. Counting gives your mind a small job, and each time it escapes and you bring it back, you train your focus.",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     10,
+     20,
+     30
+    ],
+    "unite": "Breath out",
+    "phases": [
+     [
+      "in",
+      4,
+      "Breathe in naturally"
+     ],
+     [
+      "out",
+      6,
+      "Breathe out… and count in your head"
+     ]
+    ]
+   }
+  }
+ ]
+}

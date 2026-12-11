@@ -1,0 +1,1002 @@
+{
+ "intro": [
+  "La respiración es la **única función automática del cuerpo que puedes controlar**. Cambiando tu ritmo, cambias el estado de tu cerebro: más despierto, más concentrado o más tranquilo.",
+  {
+   "note": "**Inspirar durante más tiempo o con más fuerza** de lo que espiras → «aceleras» (alerta, energía).\n**Espirar durante más tiempo** de lo que inspiras → «frenas» (calma, sueño).",
+   "titre": "La regla que hay que recordar"
+  },
+  "Elige lo que quieres sentir y luego una respiración. Cada una tiene su guía animada: la burbuja crece cuando inspiras y se encoge cuando espiras. Con el sonido, puedes incluso cerrar los ojos."
+ ],
+ "fin": [
+  {
+   "h": "¿Qué respiración y cuándo?"
+  },
+  {
+   "table": {
+    "head": [
+     "Situación",
+     "Respiración recomendada"
+    ],
+    "rows": [
+     [
+      "Por la mañana, bajón, antes del deporte",
+      "Encendido, Brazos arriba"
+     ],
+     [
+      "Antes de trabajar o de un examen",
+      "Respiración cuadrada, Triángulo"
+     ],
+     [
+      "Estrés repentino, enfado, antes de hablar en público",
+      "Suspiro fisiológico, 4-4-8"
+     ],
+     [
+      "Alguien te saca de quicio, ganas de explotar",
+      "STOP enfado, luego Vuelta a la calma"
+     ],
+     [
+      "Después de un subidón de adrenalina",
+      "Vuelta a la calma"
+     ],
+     [
+      "Estrés de fondo, 3 veces al día",
+      "Coherencia cardiaca"
+     ],
+     [
+      "En la cama, para dormirse",
+      "Respiración descendente, 4-7-8, Abeja"
+     ],
+     [
+      "Sin aliento después de un esfuerzo",
+      "Labios fruncidos"
+     ],
+     [
+      "Para aprender a respirar bien",
+      "Respiración abdominal"
+     ]
+    ]
+   }
+  },
+  {
+   "warn": [
+    "Siempre **sentado o tumbado** para las respiraciones con retención o respiración forzada. **Nunca en el agua** (baño, piscina, mar) ni conduciendo.",
+    "Mareo, hormigueo, malestar: para y respira con normalidad.",
+    "Embarazo, problema cardiaco, tensión sin tratar, epilepsia, asma grave, crisis de ansiedad: elige las respiraciones suaves (abdominal, coherencia, descendente) y pregunta a tu médico por las demás."
+   ],
+   "titre": "Las normas de seguridad"
+  },
+  {
+   "links": [
+    "respirelax",
+    "petitbambou"
+   ]
+  }
+ ],
+ "besoins": [
+  {
+   "id": "reveil",
+   "em": "⚡",
+   "nom": "Despertarme, activarme"
+  },
+  {
+   "id": "concentrer",
+   "em": "🎯",
+   "nom": "Concentrarme"
+  },
+  {
+   "id": "calmer",
+   "em": "🧯",
+   "nom": "Calmarme rápido"
+  },
+  {
+   "id": "colere",
+   "em": "😤",
+   "nom": "Mantener la calma (enfado)"
+  },
+  {
+   "id": "stress",
+   "em": "🌊",
+   "nom": "Gestionar el estrés"
+  },
+  {
+   "id": "dormir",
+   "em": "🌙",
+   "nom": "Dormirme"
+  },
+  {
+   "id": "sport",
+   "em": "🏃",
+   "nom": "Antes o después del deporte"
+  },
+  {
+   "id": "apprendre",
+   "em": "🌱",
+   "nom": "Aprender a respirar bien"
+  }
+ ],
+ "du_jour": [
+  "coherence",
+  "allumage",
+  "soupir",
+  "carree",
+  "retour-calme",
+  "triangle",
+  "abeille"
+ ],
+ "liste": [
+  {
+   "id": "allumage",
+   "em": "🔥",
+   "nom": "Encendido (subir la adrenalina)",
+   "besoins": [
+    "reveil",
+    "sport"
+   ],
+   "duree": "6 ciclos + 2 para bajar",
+   "preuve": 2,
+   "resume": "Una inspiración por la nariz, dos espiraciones potentes por la boca. El chute de energía natural.",
+   "precautions": [
+    "**Siempre sentado**, con la espalda recta. **Nunca de pie**, **nunca en la bañera** ni en el agua, nunca conduciendo: te puedes marear.",
+    "**6 ciclos como máximo**. Solo cuando ya tengas costumbre podrás subir un poco más.",
+    "Mareo, hormigueo en los dedos o en los labios: para y respira con normalidad.",
+    "Para la estabilización: si aguantar 30 s es demasiado, aguanta menos. **2 veces, no más.**",
+    "Evítala en caso de: embarazo, problema cardiaco, tensión sin tratar, epilepsia, crisis de ansiedad o de pánico. Y no por la noche: no deja dormir."
+   ],
+   "etapes": [
+    "Siéntate con la espalda recta y los pies planos.",
+    "**Inspira por la nariz durante 2 segundos**, a fondo.",
+    "**Espira fuerte por la boca, en 2 soplidos potentes**: «¡Ja! ¡Ja!», metiendo la tripa de golpe en cada soplido.",
+    "Repite **6 veces** (no más al principio).",
+    "**Después estabiliza (para bajar)**: inspira por la nariz hinchando la tripa, **aguanta 30 segundos** y espira despacio por la boca. **2 veces, no más.**",
+    "Luego respira con normalidad. Si aún te sientes demasiado excitado, haz «Vuelta a la calma»."
+   ],
+   "pourquoi": "Respirar fuerte y rápido activa el sistema nervioso «acelerador» (simpático): el corazón se acelera, la adrenalina y la noradrenalina suben, la alerta sube en unos segundos. Útil antes de un esfuerzo, por la mañana o en un momento de cansancio.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     5,
+     6
+    ],
+    "unite": "Ciclo",
+    "info": "6 ciclos (2 s nariz + 2 soplidos boca), luego 2 × estabilización (aguantar 30 s)",
+    "phases": [
+     [
+      "in",
+      2,
+      "Inspira fuerte por la nariz"
+     ],
+     [
+      "out",
+      0.7,
+      "¡Sopla fuerte por la boca! ¡JA!"
+     ],
+     [
+      "out2",
+      0.7,
+      "¡Más fuerte aún! ¡JA!"
+     ]
+    ],
+    "ensuite": {
+     "tours": 2,
+     "phases": [
+      [
+       "in",
+       5,
+       "Inspira hondo por la nariz, hincha la tripa"
+      ],
+      [
+       "hold",
+       30,
+       "Aguanta… hombros relajados"
+      ],
+      [
+       "out",
+       10,
+       "Espira despacio por la boca"
+      ],
+      [
+       "pause",
+       4,
+       "Respira con normalidad"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "retour-calme",
+   "em": "🧊",
+   "nom": "Vuelta a la calma (bajar las revoluciones)",
+   "besoins": [
+    "calmer",
+    "stress",
+    "sport",
+    "colere"
+   ],
+   "duree": "2 a 3 min",
+   "preuve": 2,
+   "resume": "Gran inspiración abdominal, retención y luego una espiración en un hilito muy fino hasta vaciar los pulmones.",
+   "precautions": [
+    "Sentado o tumbado, **nunca en el agua**.",
+    "La retención debe ser **cómoda**. Empieza con **10 segundos** y sube poco a poco hasta 30 segundos con los días (ajusta la duración debajo de la burbuja).",
+    "Si necesitas tragar aire con urgencia, la retención es demasiado larga: baja un nivel.",
+    "Embarazo, problema cardiaco o pulmonar: haz retenciones cortas (10 s) y pide consejo a tu médico."
+   ],
+   "etapes": [
+    "Siéntate, con una mano en la tripa.",
+    "**Gran inspiración por la nariz**, hinchando primero la **tripa** y luego el pecho.",
+    "**Retén la respiración** (10 s al principio, hasta 30 s después). Relaja los hombros y la mandíbula durante la retención.",
+    "**Espira por la boca, muy despacio, en un hilito**, como por una pajita, hasta vaciar por completo los pulmones **metiendo la tripa con los abdominales**.",
+    "Respira con normalidad unos segundos y vuelve a empezar. De 3 a 5 veces."
+   ],
+   "pourquoi": "La retención hace subir un poco el dióxido de carbono en la sangre, y la espiración muy larga activa el nervio vago, el «freno» del corazón. El cuerpo pasa a modo recuperación (parasimpático): el corazón se ralentiza, la adrenalina baja.",
+   "guide": {
+    "tours": 3,
+    "tours_choix": [
+     3,
+     4,
+     5
+    ],
+    "unite": "Ciclo",
+    "info": "Hincha la tripa, retén y vacía en un hilito",
+    "phases": [
+     [
+      "in",
+      5,
+      "Gran inspiración por la nariz, la tripa se hincha"
+     ],
+     [
+      "hold",
+      10,
+      "Retén… hombros y mandíbula relajados"
+     ],
+     [
+      "out",
+      12,
+      "Espira muy despacio por la boca, en un hilito… mete la tripa para vaciar"
+     ],
+     [
+      "pause",
+      5,
+      "Respira con normalidad"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stop-colere",
+   "em": "🛑",
+   "nom": "STOP enfado (mantener el control)",
+   "besoins": [
+    "colere",
+    "calmer",
+    "stress"
+   ],
+   "duree": "1 a 2 min",
+   "preuve": 3,
+   "resume": "¿Alguien o algo te saca de quicio de verdad? 4 pasos para recuperar el control antes de reaccionar.",
+   "etapes": [
+    "**S de Stop**: no digas nada, no hagas nada, no escribas ningún mensaje. Si puedes, da un paso atrás o sal de la habitación («vuelvo en 2 minutos»).",
+    "**T de Tomar aire**: 2 suspiros fisiológicos (2 inspiraciones por la nariz, una espiración muy larga por la boca).",
+    "**O de Observar**: durante 4 respiraciones lentas (inspira 4, espira 8), afloja los puños, la mandíbula y los hombros, y nombra mentalmente lo que sientes: «estoy enfadado», «me siento humillado». Nombrar la emoción la hace bajar.",
+    "**P de Proseguir**: pregúntate «¿qué quiero conseguir de verdad?» y luego responde con calma, más tarde si hace falta. Una frase útil: «No estoy de acuerdo, lo hablamos cuando estemos tranquilos»."
+   ],
+   "pourquoi": "El enfado dispara una ola de adrenalina que deja en pausa la parte del cerebro que reflexiona (la corteza prefrontal) durante unos minutos. Ganar esos minutos con la respiración (la espiración larga activa el freno del corazón) y nombrar la emoción (calma la amígdala, el «detector de alarma» del cerebro, como han mostrado estudios de imagen) da tiempo a que vuelva la razón.",
+   "plus": [
+    {
+     "note": "Entrénate **en frío**, cuando todo va bien, 2 veces por semana. El día que de verdad lo necesites, tu cuerpo ya conocerá el camino.",
+     "titre": "El secreto"
+    },
+    {
+     "ul": [
+      "Cuenta hacia atrás de 10 a 0 espirando en cada número.",
+      "Bebe un vaso de agua fría, despacio.",
+      "Camina 5 minutos a buen paso.",
+      "Escribe lo que te gustaría decir… y no lo envíes. Reléelo al día siguiente."
+     ]
+    }
+   ],
+   "attention": "Si el enfado vuelve muy a menudo, te hace perder el control o te empuja a gestos violentos, háblalo con un médico o un psicólogo: se puede aprender a gestionarlo, y no hay ninguna vergüenza en pedir ayuda.",
+   "guide": {
+    "tours": 1,
+    "unite": "Paso",
+    "info": "2 suspiros y luego 4 respiraciones 4-8",
+    "phases": [
+     [
+      "in",
+      2,
+      "STOP. Inspira por la nariz"
+     ],
+     [
+      "in",
+      1,
+      "Un poco más"
+     ],
+     [
+      "out",
+      7,
+      "Espira muy despacio… da un paso atrás"
+     ],
+     [
+      "in",
+      2,
+      "Inspira por la nariz"
+     ],
+     [
+      "in",
+      1,
+      "Un poco más"
+     ],
+     [
+      "out",
+      7,
+      "Espira… afloja los puños"
+     ],
+     [
+      "in",
+      4,
+      "Inspira… nombra lo que sientes"
+     ],
+     [
+      "out",
+      8,
+      "Espira… afloja la mandíbula"
+     ],
+     [
+      "in",
+      4,
+      "Inspira"
+     ],
+     [
+      "out",
+      8,
+      "Espira… relaja los hombros"
+     ],
+     [
+      "in",
+      4,
+      "Inspira"
+     ],
+     [
+      "out",
+      8,
+      "Espira… ¿qué quiero de verdad?"
+     ],
+     [
+      "in",
+      4,
+      "Inspira"
+     ],
+     [
+      "out",
+      8,
+      "Espira. Has recuperado el control."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "soupir",
+   "em": "😮‍💨",
+   "nom": "Suspiro fisiológico",
+   "besoins": [
+    "calmer",
+    "stress",
+    "concentrer",
+    "colere"
+   ],
+   "duree": "1 min",
+   "preuve": 3,
+   "resume": "Dos inspiraciones por la nariz, una espiración muy larga. El botón de «calma» más rápido.",
+   "etapes": [
+    "Inspira por la nariz.",
+    "Sin espirar, añade una **2.ª pequeña inspiración** por la nariz para llenar a fondo.",
+    "**Espira muy despacio por la boca**, hasta el final.",
+    "De 3 a 5 veces. También funciona caminando, con discreción, antes de una reunión."
+   ],
+   "pourquoi": "La doble inspiración vuelve a abrir los pequeños alvéolos de los pulmones, y la espiración larga ralentiza el corazón. Un estudio de la Universidad de Stanford (2023) mostró que reduce el estrés mejor que otras respiraciones, con 5 minutos al día.",
+   "guide": {
+    "tours": 5,
+    "tours_choix": [
+     3,
+     5,
+     10
+    ],
+    "unite": "Suspiro",
+    "phases": [
+     [
+      "in",
+      2,
+      "Inspira por la nariz"
+     ],
+     [
+      "in",
+      1,
+      "¡Un poquito más!"
+     ],
+     [
+      "out",
+      6,
+      "Espira muy despacio por la boca"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "carree",
+   "em": "🟦",
+   "nom": "Respiración cuadrada (en caja)",
+   "besoins": [
+    "concentrer",
+    "stress"
+   ],
+   "duree": "2 a 4 min",
+   "preuve": 2,
+   "resume": "4 tiempos para inspirar, 4 para retener, 4 para espirar, 4 para retener. La usan militares y deportistas.",
+   "precautions": [
+    "Sentado, nunca en el agua. Si las retenciones te molestan, pasa a 3 tiempos."
+   ],
+   "etapes": [
+    "Imagina un cuadrado.",
+    "Lado 1: **inspira** 4 segundos.",
+    "Lado 2: **retén**, pulmones llenos, 4 segundos.",
+    "Lado 3: **espira** 4 segundos.",
+    "Lado 4: **retén**, pulmones vacíos, 4 segundos. Vuelve a empezar."
+   ],
+   "pourquoi": "El ritmo regular y el conteo ocupan la mente, lo que calma sin adormecer. Perfecto justo antes de un examen, una entrevista o una tarea difícil.",
+   "guide": {
+    "tours": 8,
+    "tours_choix": [
+     6,
+     8,
+     12
+    ],
+    "unite": "Cuadrado",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira (1, 2, 3, 4)"
+     ],
+     [
+      "holdin",
+      4,
+      "Retén, pulmones llenos"
+     ],
+     [
+      "out",
+      4,
+      "Espira (1, 2, 3, 4)"
+     ],
+     [
+      "holdout",
+      4,
+      "Retén, pulmones vacíos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "triangle",
+   "em": "🔺",
+   "nom": "Respiración en triángulo",
+   "besoins": [
+    "concentrer",
+    "apprendre"
+   ],
+   "duree": "2 min",
+   "preuve": 2,
+   "resume": "Como la cuadrada, pero con 3 lados: más fácil para empezar.",
+   "etapes": [
+    "Inspira 4 segundos.",
+    "Retén 4 segundos.",
+    "Espira 4 segundos.",
+    "Cuando te resulte fácil, alarga la espiración a 6 segundos."
+   ],
+   "pourquoi": "Una sola retención, con los pulmones llenos: más suave que la respiración cuadrada, ideal para empezar con las retenciones.",
+   "guide": {
+    "tours": 8,
+    "tours_choix": [
+     6,
+     8,
+     12
+    ],
+    "unite": "Triángulo",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira"
+     ],
+     [
+      "holdin",
+      4,
+      "Retén"
+     ],
+     [
+      "out",
+      4,
+      "Espira"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "coherence",
+   "em": "💗",
+   "nom": "Coherencia cardiaca",
+   "besoins": [
+    "stress",
+    "concentrer",
+    "apprendre"
+   ],
+   "duree": "5 min",
+   "preuve": 2,
+   "resume": "5 segundos para inspirar, 5 para espirar, durante 5 minutos, 3 veces al día.",
+   "etapes": [
+    "Sentado, con la espalda recta y los pies en el suelo.",
+    "Inspira 5 segundos por la nariz hinchando la tripa.",
+    "Espira 5 segundos por la boca.",
+    "5 minutos. Lo ideal: por la mañana, antes de comer y al final de la tarde (la regla «365»)."
+   ],
+   "pourquoi": "6 respiraciones por minuto es el ritmo en el que la respiración y el corazón se sincronizan. Mucha gente se siente en calma durante varias horas. Las pruebas científicas son alentadoras, pero aún se debaten a largo plazo.",
+   "guide": {
+    "tours": 30,
+    "tours_choix": [
+     18,
+     30,
+     60
+    ],
+    "unite": "Respiración",
+    "info": "30 respiraciones = 5 minutos",
+    "phases": [
+     [
+      "in",
+      5,
+      "Inspira por la nariz"
+     ],
+     [
+      "out",
+      5,
+      "Espira por la boca"
+     ]
+    ]
+   },
+   "liens": [
+    "mymooc-coherence",
+    "respirelax"
+   ]
+  },
+  {
+   "id": "448",
+   "em": "🍃",
+   "nom": "Respiración 4-4-8 antiestrés",
+   "besoins": [
+    "stress",
+    "calmer",
+    "dormir",
+    "colere"
+   ],
+   "duree": "2 a 3 min",
+   "preuve": 2,
+   "resume": "Inspira 4, retén 4, espira 8: la espiración el doble de larga hace bajar la presión.",
+   "etapes": [
+    "Inspira por la nariz 4 segundos.",
+    "Retén 4 segundos.",
+    "Espira por la boca 8 segundos, despacio.",
+    "6 veces."
+   ],
+   "pourquoi": "Cuanto más larga es la espiración en comparación con la inspiración, más se activa el freno del corazón (nervio vago).",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     6,
+     10
+    ],
+    "unite": "Ciclo",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira por la nariz"
+     ],
+     [
+      "holdin",
+      4,
+      "Retén"
+     ],
+     [
+      "out",
+      8,
+      "Espira despacio por la boca"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "478",
+   "em": "🌙",
+   "nom": "Respiración 4-7-8",
+   "besoins": [
+    "dormir",
+    "stress"
+   ],
+   "duree": "1 a 2 min",
+   "preuve": 2,
+   "resume": "Inspira 4, retén 7, espira 8 soplando. La respiración de la hora de dormir.",
+   "precautions": [
+    "Te puedes marear un poco las primeras veces: **para** y respira con normalidad.",
+    "¿7 u 8 segundos es demasiado para ti? **Cuenta más rápido**, manteniendo el mismo ritmo 4-7-8."
+   ],
+   "etapes": [
+    "Sentado con la espalda recta, o tumbado en la cama.",
+    {
+     "t": "Pon la **punta de la lengua** justo detrás de los dientes de arriba y **saca el aire** por la boca.",
+     "x": "La lengua se queda ahí durante todo el ejercicio."
+    },
+    "**Inspira** suavemente por la **nariz** contando hasta **4**.",
+    "**Retén el aire** contando hasta **7**, sin forzar.",
+    "**Sopla** despacio por la **boca** contando hasta **8**, con un pequeño ruido de soplido.",
+    {
+     "t": "**4 veces** al principio, luego hasta 8 veces cuando estés cómodo.",
+     "x": "Por la noche antes de dormir, si te despiertas de madrugada o en un momento de estrés. Dos veces al día está muy bien."
+    }
+   ],
+   "pourquoi": "Retener el aire y luego soplar largo rato pone el cuerpo en modo «reposo»: el corazón se ralentiza, los nervios bajan, y contar ocupa la mente, lo que corta los pensamientos que dan vueltas. Ideal para pasar al sueño.",
+   "guide": {
+    "tours": 4,
+    "tours_choix": [
+     4,
+     6,
+     8
+    ],
+    "unite": "Ciclo",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira por la nariz (1… 4)"
+     ],
+     [
+      "holdin",
+      7,
+      "Retén (1… 7)"
+     ],
+     [
+      "out",
+      8,
+      "Espira por la boca soplando (1… 8)"
+     ]
+    ]
+   },
+   "liens": [
+    "yt-478"
+   ]
+  },
+  {
+   "id": "descendante",
+   "em": "🪜",
+   "nom": "Respiración descendente",
+   "besoins": [
+    "dormir"
+   ],
+   "duree": "3 min",
+   "preuve": 3,
+   "resume": "10 respiraciones 4-6 y luego 5 respiraciones 4-8. La del protocolo de la noche.",
+   "etapes": [
+    "Tumbado, con una mano en la tripa y la mandíbula relajada.",
+    "10 veces: inspira 4 tiempos por la nariz (la tripa se hincha), espira 6 tiempos por la boca, como por una pajita.",
+    "Luego 5 veces: inspira 4 tiempos, espira 8 tiempos.",
+    "Si 8 tiempos es demasiado, quédate en 6."
+   ],
+   "pourquoi": "La espiración cada vez más larga hace pasar el cuerpo a modo recuperación, paso a paso, como quien baja una escalera hacia el sueño.",
+   "guide": {
+    "tours": 10,
+    "unite": "Respiración",
+    "info": "10 × 4-6 y luego 5 × 4-8",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira por la nariz, la tripa se hincha"
+     ],
+     [
+      "out",
+      6,
+      "Espira suavemente por la boca"
+     ]
+    ],
+    "ensuite": {
+     "tours": 5,
+     "phases": [
+      [
+       "in",
+       4,
+       "Inspira por la nariz"
+      ],
+      [
+       "out",
+       8,
+       "Espira aún más despacio"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "abeille",
+   "em": "🐝",
+   "nom": "La abeja (zumbido)",
+   "besoins": [
+    "dormir",
+    "stress",
+    "calmer"
+   ],
+   "duree": "2 min",
+   "preuve": 2,
+   "resume": "Espirar haciendo «mmmm» como una abeja: la vibración tranquiliza.",
+   "etapes": [
+    "Sentado, con los ojos cerrados. Puedes taparte suavemente los oídos con los pulgares.",
+    "Inspira por la nariz.",
+    "Espira haciendo un largo «mmmmm» con la boca cerrada, como una abeja.",
+    "Siente la vibración en la cabeza. 6 veces."
+   ],
+   "pourquoi": "Esta respiración del yoga (bhramari) alarga de forma natural la espiración, y el zumbido ocupa la atención. A mucha gente le resulta muy relajante antes de dormir.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     6,
+     10
+    ],
+    "unite": "Zumbido",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira por la nariz"
+     ],
+     [
+      "out",
+      8,
+      "Mmmmmmm… con la boca cerrada"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "alternee",
+   "em": "👃",
+   "nom": "Respiración alterna",
+   "besoins": [
+    "stress",
+    "concentrer"
+   ],
+   "duree": "3 min",
+   "preuve": 2,
+   "resume": "Una fosa nasal después de la otra. Equilibrio y calma antes de concentrarse.",
+   "etapes": [
+    "Sentado. Pulgar derecho sobre la fosa nasal derecha, anular preparado para la izquierda.",
+    "Tapa la fosa derecha, inspira por la izquierda.",
+    "Tapa las dos, retén un instante.",
+    "Abre la derecha, espira por la derecha. Luego inspira por la derecha, retén, espira por la izquierda.",
+    "5 ciclos."
+   ],
+   "pourquoi": "Respiración del yoga (nadi shodhana). El ritmo lento y el gesto preciso piden atención: es una pequeña meditación que calma y centra.",
+   "guide": {
+    "tours": 5,
+    "tours_choix": [
+     3,
+     5,
+     8
+    ],
+    "unite": "Ciclo",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira por la fosa IZQUIERDA (derecha tapada)"
+     ],
+     [
+      "holdin",
+      2,
+      "Tapa las dos fosas"
+     ],
+     [
+      "out",
+      6,
+      "Espira por la fosa DERECHA"
+     ],
+     [
+      "in",
+      4,
+      "Inspira por la fosa DERECHA"
+     ],
+     [
+      "holdin",
+      2,
+      "Tapa las dos fosas"
+     ],
+     [
+      "out",
+      6,
+      "Espira por la fosa IZQUIERDA"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "abdominale",
+   "em": "🎈",
+   "nom": "Respiración abdominal",
+   "besoins": [
+    "apprendre",
+    "stress",
+    "dormir"
+   ],
+   "duree": "3 min",
+   "preuve": 3,
+   "resume": "La base de todas las demás: respirar con la tripa en lugar de con los hombros.",
+   "etapes": [
+    "Tumbado o sentado. Una mano en el pecho, una mano en la tripa.",
+    "Inspira por la nariz: **la mano de la tripa sube**, la del pecho apenas se mueve.",
+    "Espira por la boca: la tripa baja.",
+    "Imagina un globo que se hincha y se deshincha en tu tripa. 10 veces."
+   ],
+   "pourquoi": "Con estrés, solemos respirar en la parte alta del pecho, rápido y corto. Respirar con el diafragma (el músculo bajo los pulmones) es más eficaz y envía al cerebro la señal de «todo va bien».",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     6,
+     10,
+     20
+    ],
+    "unite": "Respiración",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira: la tripa se hincha como un globo"
+     ],
+     [
+      "out",
+      6,
+      "Espira: la tripa baja"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bras-leves",
+   "em": "🙆",
+   "nom": "Brazos arriba (despertar suave)",
+   "besoins": [
+    "reveil",
+    "apprendre"
+   ],
+   "duree": "1 min",
+   "preuve": 2,
+   "resume": "Subir los brazos al inspirar, bajarlos al espirar. Un despertar suave.",
+   "etapes": [
+    "Sentado o de pie, con los brazos a lo largo del cuerpo.",
+    "Inspira por la nariz subiendo los brazos por los lados hasta encima de la cabeza.",
+    "Espira por la boca bajándolos.",
+    "6 veces. Estírate bien hacia arriba."
+   ],
+   "pourquoi": "El movimiento abre la caja torácica y reactiva la circulación. Más suave que el Encendido, se puede hacer de pie y lo puede hacer todo el mundo.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     6,
+     10
+    ],
+    "unite": "Movimiento",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira subiendo los brazos"
+     ],
+     [
+      "out",
+      4,
+      "Espira bajándolos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "levres-pincees",
+   "em": "😗",
+   "nom": "Labios fruncidos (recuperar)",
+   "besoins": [
+    "sport",
+    "calmer"
+   ],
+   "duree": "1 a 2 min",
+   "preuve": 3,
+   "resume": "¿Sin aliento después de un esfuerzo? Espira despacio a través de los labios fruncidos.",
+   "etapes": [
+    "Inspira por la nariz 2 o 3 segundos.",
+    "Frunce los labios como para silbar.",
+    "Espira suavemente a través de los labios, el doble de tiempo.",
+    "Sigue hasta recuperar el aliento."
+   ],
+   "pourquoi": "Los labios fruncidos frenan el aire que sale: los pequeños bronquios se quedan abiertos más tiempo y los pulmones se vacían mejor. Esta técnica se enseña a las personas a las que les cuesta respirar.",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     6,
+     10,
+     15
+    ],
+    "unite": "Respiración",
+    "phases": [
+     [
+      "in",
+      3,
+      "Inspira por la nariz"
+     ],
+     [
+      "out",
+      6,
+      "Espira con los labios fruncidos, suavemente"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "comptee",
+   "em": "🔢",
+   "nom": "Respiración contada (contar hasta 10)",
+   "besoins": [
+    "concentrer",
+    "stress",
+    "apprendre"
+   ],
+   "duree": "5 a 10 min",
+   "preuve": 4,
+   "resume": "Respiras con normalidad y cuentas cada vez que sueltas el aire: 1, 2, 3… hasta 10. ¡Eso es todo!",
+   "etapes": [
+    "Siéntate, cierra los ojos (o mira al suelo).",
+    {
+     "t": "Respira **como siempre**. No cambies nada.",
+     "x": "No hace falta respirar fuerte ni despacio. Dejas que tu cuerpo lo haga, solo observas."
+    },
+    {
+     "t": "Cada vez que **sueltes el aire**, cuenta mentalmente: **1**. La siguiente: **2**. Luego **3**… hasta **10**.",
+     "x": "Ejemplo: inspiro… suelto el aire «**uno**». Inspiro… suelto «**dos**». Inspiro… suelto «**tres**»…"
+    },
+    "¿Has llegado a 10? Vuelve a empezar en **1**.",
+    {
+     "t": "¿Te has perdido o has llegado a 15 sin darte cuenta? **¡Bien, te has dado cuenta!** Vuelve a empezar en 1.",
+     "x": "Perderse no es fallar: es **el propio ejercicio**. Cada vez que notas que tu mente se ha ido y la traes de vuelta, tu atención se hace más fuerte, como un músculo que se entrena."
+    }
+   ],
+   "pourquoi": "Es la meditación más sencilla que existe. Contar le da a tu mente un pequeño trabajo, y cada vez que se escapa y la traes de vuelta, entrenas tu concentración.",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     10,
+     20,
+     30
+    ],
+    "unite": "Espiración",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspira con naturalidad"
+     ],
+     [
+      "out",
+      6,
+      "Espira… y cuenta mentalmente"
+     ]
+    ]
+   }
+  }
+ ]
+}

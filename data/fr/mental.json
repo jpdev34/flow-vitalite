@@ -1,0 +1,480 @@
+{
+  "intro": [
+    "Le corps et le cerveau, c'est bien. Mais ce qui fait vraiment la différence, c'est **le mental** : la volonté de continuer, la force de se relever, et savoir se protéger de ce qui abîme.",
+    {
+      "note": "Si tu traverses un moment difficile, tu n'as pas à rester seul. Les numéros d'aide sont **gratuits** et **anonymes** : personne ne saura que tu as appelé.",
+      "titre": "Tu n'es pas seul"
+    }
+  ],
+  "themes": [
+    {
+      "id": "volonte",
+      "em": "💪",
+      "nom": "C'est ta volonté qui paie",
+      "resume": "Pourquoi on ne voit pas les résultats tout de suite, et comment tenir quand même.",
+      "texte": [
+        {
+          "h": "Le piège : vouloir des résultats tout de suite"
+        },
+        "Quand on commence à s'entraîner, à mieux manger ou à travailler sa concentration, **on ne voit presque rien pendant plusieurs semaines**. Beaucoup abandonnent à ce moment-là. C'est dommage, car c'est justement là que tout se prépare.",
+        {
+          "note": "Imagine un glaçon dans une pièce froide. Tu chauffes la pièce d'un degré : rien. Encore un degré : rien. Encore un : rien… Et à 0 °C, d'un coup, le glaçon fond. **Les degrés d'avant n'étaient pas perdus : ils préparaient le résultat.** C'est pareil pour ton cerveau, ton corps et ton poids.",
+          "titre": "L'histoire du glaçon"
+        },
+        {
+          "h": "Ce qui marche vraiment"
+        },
+        {
+          "steps": [
+            {
+              "t": "**Des petits pas, tous les jours.**",
+              "x": "5 minutes chaque jour valent mieux qu'une heure une fois par semaine. Le cerveau apprend par répétition."
+            },
+            {
+              "t": "**Ne jamais rater deux fois de suite.**",
+              "x": "Un jour raté, ça arrive à tout le monde. Deux jours, ça devient une nouvelle habitude. Alors le lendemain d'un raté, fais au moins la version mini (2 minutes)."
+            },
+            {
+              "t": "**Regarde ce que tu FAIS, pas seulement les résultats.**",
+              "x": "Coche tes cases dans « Aujourd'hui ». Les résultats ne dépendent pas que de toi (l'eau dans le corps, la fatigue…). Tes efforts, eux, dépendent de toi."
+            },
+            {
+              "t": "**Félicite-toi pour l'effort.**",
+              "x": "Dis-toi « j'ai tenu » plutôt que « j'ai réussi ». Le cerveau aime être récompensé : il redemandera."
+            },
+            {
+              "t": "**Dis « pas encore » au lieu de « je n'y arrive pas ».**",
+              "x": "« Je ne sais pas encore faire 10 pompes. » Ce petit mot rappelle que tu es en train d'apprendre."
+            },
+            {
+              "t": "**Écris une lettre à toi-même dans 3 mois.**",
+              "x": "Raconte pourquoi tu commences et ce que tu espères. Relis-la les jours où tu as envie de lâcher."
+            }
+          ]
+        },
+        {
+          "h": "Pour les enfants (et les parents)"
+        },
+        {
+          "ul": [
+            "Dis « **tu as bien travaillé** » plutôt que « tu es doué ». L'enfant comprend que l'effort compte, et il n'a plus peur de se tromper.",
+            "Montre l'exemple : un adulte qui essaie, rate, et recommence, c'est la meilleure leçon.",
+            "Un tableau avec des cases à cocher et une petite récompense (un jeu, une sortie, pas forcément un bonbon) motive beaucoup.",
+            "Rappelle-lui ses progrès : « Tu te souviens, au début tu n'y arrivais pas. »"
+          ]
+        },
+        {
+          "rappel": true
+        }
+      ]
+    },
+    {
+      "id": "resilience",
+      "em": "🌱",
+      "nom": "La résilience : se relever",
+      "resume": "Apprendre à encaisser les coups durs et à rebondir, petit à petit.",
+      "texte": [
+        "La **résilience**, c'est la capacité à traverser une épreuve (un échec, une rupture, une maladie, une perte de travail…) et à se relever, parfois même plus fort. **Ce n'est pas un don : ça s'apprend**, comme un muscle.",
+        {
+          "h": "7 outils pour être plus résilient"
+        },
+        {
+          "steps": [
+            {
+              "t": "**Trie ce que tu contrôles et ce que tu ne contrôles pas.**",
+              "x": "Prends une feuille, fais deux colonnes. À gauche : ce qui dépend de toi (mes efforts, mes réactions, demander de l'aide). À droite : le reste (le passé, les autres, la météo). **Mets ton énergie seulement dans la colonne de gauche.**"
+            },
+            {
+              "t": "**Parle à quelqu'un.**",
+              "x": "Un ami, un proche, un médecin, une ligne d'écoute. Garder tout pour soi rend la douleur plus lourde. En parler la rend plus légère."
+            },
+            {
+              "t": "**Prends soin de ton corps, même un peu.**",
+              "x": "Dormir, marcher 10 minutes, boire de l'eau, manger un vrai repas. Quand tout va mal, ce sont les premières choses qui sautent… et les premières qui aident à remonter."
+            },
+            {
+              "t": "**Fixe-toi un tout petit objectif par jour.**",
+              "x": "Faire son lit. Sortir 5 minutes. Appeler quelqu'un. Chaque petite victoire redonne un peu de force."
+            },
+            {
+              "t": "**Pose-toi la question : « Qu'est-ce que ça m'apprend ? »**",
+              "x": "Pas tout de suite, quand c'est trop frais. Mais plus tard, on trouve souvent une leçon, une force, une rencontre, qu'on n'aurait pas eue sinon."
+            },
+            {
+              "t": "**Note 3 choses positives chaque soir.**",
+              "x": "Même minuscules : un café chaud, un sourire, un rayon de soleil. Le cerveau apprend à voir aussi ce qui va bien. Les études montrent que ça améliore l'humeur en quelques semaines."
+            },
+            {
+              "t": "**Souviens-toi des tempêtes que tu as déjà traversées.**",
+              "x": "Écris 3 moments difficiles de ta vie que tu as surmontés. Tu es la preuve vivante que tu sais te relever."
+            }
+          ]
+        },
+        {
+          "respi": "soupir",
+          "label": "Un coup dur maintenant ? 3 soupirs pour calmer le corps"
+        },
+        {
+          "warn": "Être résilient, **ce n'est pas tout supporter seul en silence**. Si la tristesse dure plus de 2 semaines, si tu ne dors plus ou si tu as des idées noires : parles-en à un médecin, ou appelle le **3114** (gratuit, 24 h/24).",
+          "titre": "Demander de l'aide, c'est être fort"
+        },
+        {
+          "rappel": true
+        }
+      ]
+    },
+    {
+      "id": "alcool-drogues",
+      "em": "🚫",
+      "nom": "Alcool et drogues : les vrais dégâts",
+      "resume": "Ce que ça fait au cerveau, à une vie et à tout l'entourage (mensonges, vols, violences), et où trouver de l'aide.",
+      "texte": [
+        {
+          "h": "Le cerveau se construit jusqu'à 25 ans"
+        },
+        "Jusqu'à environ **25 ans**, le cerveau est encore en chantier, surtout la partie de devant, celle qui sert à **se contrôler, réfléchir avant d'agir et se concentrer**. L'alcool et les drogues tapent directement dessus, pendant qu'il se construit.",
+        {
+          "note": "**Plus on commence jeune, plus le risque de devenir dépendant est grand.** Commencer à boire ou à fumer du cannabis au collège ou au lycée, ce n'est pas « comme les adultes » : c'est beaucoup plus dangereux pour un cerveau qui se construit.",
+          "titre": "Le plus important à retenir"
+        },
+        {
+          "h": "Ce que ça abîme"
+        },
+        {
+          "ul": [
+            "🧠 **La mémoire et la concentration** : on retient moins, on décroche à l'école ou au travail.",
+            "😶 **La motivation** : le cannabis, en particulier, peut éteindre l'envie de faire des choses.",
+            "😴 **Le sommeil** : l'alcool fait tomber de sommeil, mais il casse le sommeil profond. On se réveille fatigué.",
+            "😟 **Le moral** : anxiété, déprime, crises d'angoisse, parfois des troubles plus graves.",
+            "⚖️ **Le poids** : un verre d'alcool apporte autant de calories qu'une petite part de gâteau, et donne faim.",
+            "🚗 **Les accidents, les bagarres, les mauvaises décisions** qu'on regrette toute sa vie.",
+            "💸 **L'argent, les amis, la famille, le travail** : petit à petit, la consommation prend toute la place."
+          ]
+        },
+        {
+          "h": "Ça détruit aussi l'entourage"
+        },
+        "La dépendance ne fait pas souffrir qu'une seule personne. **La famille, le couple, les enfants et les amis** en paient souvent le prix fort, parfois pendant des années.",
+        {
+          "ul": [
+            "🤥 **Les mensonges** : cacher, minimiser, promettre d'arrêter… La confiance se casse.",
+            "💰 **Les vols** : de l'argent pris dans le porte-monnaie des parents, des objets de la maison revendus, des dettes. Pour payer la drogue ou l'alcool, certains volent leurs proches.",
+            "👊 **Les violences et les agressions** : cris, insultes, coups, violences dans le couple, bagarres. L'alcool est présent dans une grande partie des violences conjugales.",
+            "🚗 **Les accidents** : conduire après avoir bu ou consommé, c'est mettre en danger d'autres personnes, parfois des inconnus.",
+            "🧒 **Les enfants** grandissent dans la peur et l'imprévu. Beaucoup se sentent responsables, ou gardent le secret par honte.",
+            "😔 **L'épuisement des proches** : surveiller, excuser, réparer, payer… On s'oublie soi-même, jusqu'à tomber malade.",
+            "💔 **Les séparations**, la perte du logement ou du travail, l'isolement."
+          ]
+        },
+        {
+          "note": "**Si tu es un proche** : tu n'es pas responsable de la consommation de l'autre, et tu ne peux pas le sauver seul. Tu as le droit de te protéger, de poser des limites et de demander de l'aide pour toi. Alcool Info Service et Drogues Info Service répondent aussi **aux proches**, et il existe des groupes de parole pour les familles (par exemple Al-Anon, et Alateen pour les jeunes).",
+          "titre": "Pour l'entourage"
+        },
+        {
+          "warn": "**En cas de violence ou de danger** : appelle le **17** (police) ou le **112**. Violences dans le couple : **3919** (gratuit, anonyme, 24 h/24). Enfant en danger : **119**. Tu peux aussi envoyer un SMS au **114** si tu ne peux pas parler."
+        },
+        {
+          "h": "Si tu es adulte : les repères"
+        },
+        "Pour les adultes, Santé publique France conseille : **pas plus de 10 verres par semaine, pas plus de 2 verres par jour, et des jours sans alcool** chaque semaine. Pour les **mineurs** et les **femmes enceintes** : **zéro**.",
+        {
+          "h": "Savoir dire non"
+        },
+        {
+          "ul": [
+            "« Non merci, je fais du sport demain. »",
+            "« Non, je conduis. »",
+            "« Non, ça ne m'intéresse pas. » (Tu n'as pas à te justifier.)",
+            "Un vrai ami respecte ton non. Celui qui insiste n'est pas un ami."
+          ]
+        },
+        {
+          "h": "Les signes qu'il faut en parler"
+        },
+        {
+          "ul": [
+            "Tu as besoin de boire ou de fumer pour te détendre, dormir ou t'amuser.",
+            "Tu consommes plus qu'avant pour le même effet.",
+            "Tu caches ta consommation, ou on te fait des remarques.",
+            "Tu as essayé d'arrêter et tu n'y arrives pas."
+          ]
+        },
+        "Ce n'est **pas une question de volonté faible** : c'est une dépendance, et ça se soigne. Les **Consultations jeunes consommateurs (CJC)** sont **gratuites et confidentielles**, même sans l'accord des parents. Les lignes ci-dessous t'indiquent la plus proche.",
+        {
+          "h": "📞 De l'aide, gratuite et anonyme"
+        },
+        {
+          "tel": [
+            {
+              "em": "💊",
+              "nom": "Drogues Info Service",
+              "num": "0 800 23 13 13",
+              "texte": "Drogues, médicaments détournés, alcool. Gratuit, anonyme, 7 j/7, 8 h à 2 h.",
+              "url": "https://www.drogues-info-service.fr"
+            },
+            {
+              "em": "🍺",
+              "nom": "Alcool Info Service",
+              "num": "0 980 980 930",
+              "texte": "Pour toi ou un proche. Anonyme, 7 j/7, 8 h à 2 h.",
+              "url": "https://www.alcool-info-service.fr"
+            },
+            {
+              "em": "🌿",
+              "nom": "Écoute Cannabis",
+              "num": "0 980 980 940",
+              "texte": "Anonyme, 7 j/7, 8 h à 2 h."
+            },
+            {
+              "em": "🚬",
+              "nom": "Tabac Info Service",
+              "num": "39 89",
+              "texte": "Un tabacologue gratuit (le prix d'un appel normal), du lundi au samedi, 8 h à 20 h.",
+              "url": "https://www.tabac-info-service.fr"
+            },
+            {
+              "em": "🎰",
+              "nom": "Joueurs Info Service",
+              "num": "09 74 75 13 13",
+              "texte": "Jeux d'argent, paris sportifs. Anonyme, 7 j/7, 8 h à 2 h."
+            },
+            {
+              "em": "🧑",
+              "nom": "Fil Santé Jeunes (12-25 ans)",
+              "num": "0 800 235 236",
+              "texte": "Gratuit, anonyme, 7 j/7, 9 h à 23 h. Aussi par tchat.",
+              "url": "https://www.filsantejeunes.com"
+            }
+          ]
+        },
+        {
+          "rappel": true
+        }
+      ],
+      "liens": [
+        "drogues-info",
+        "alcool-info",
+        "filsantejeunes",
+        "tabac-info"
+      ]
+    },
+    {
+      "id": "moqueries",
+      "em": "🛡️",
+      "nom": "Moqueries sur le poids ou le physique",
+      "resume": "« Gros », « maigre », « moche »… Ce n'est jamais ta faute. Que faire, et qui appeler.",
+      "texte": [
+        "Se faire traiter de **gros, de maigre, de moche**, ou être moqué pour sa taille, sa peau ou ses vêtements, ça fait mal. Très mal. Et quand ça se répète, à l'école, au travail ou sur les réseaux, ça s'appelle du **harcèlement**. **C'est interdit par la loi.**",
+        {
+          "note": "**Ce n'est jamais la faute de la personne moquée.** Ton corps n'a pas à plaire à tout le monde. Ta valeur ne se mesure pas en kilos.",
+          "titre": "À retenir"
+        },
+        {
+          "h": "Si ça t'arrive"
+        },
+        {
+          "steps": [
+            {
+              "t": "**N'en reste pas là tout seul.**",
+              "x": "Parles-en à un adulte de confiance, un ami, un parent, un professeur, l'infirmière scolaire, un collègue, ou appelle le 3018."
+            },
+            {
+              "t": "**Garde les preuves.**",
+              "x": "Fais des captures d'écran des messages, des commentaires, des photos, avec la date. Ça servira si tu veux porter plainte ou faire supprimer les contenus."
+            },
+            {
+              "t": "**Bloque et signale.**",
+              "x": "Sur les réseaux, bloque la personne et signale le contenu. Le 3018 peut faire supprimer des contenus en quelques heures."
+            },
+            {
+              "t": "**Ne réponds pas par la violence.**",
+              "x": "C'est ce que cherche souvent le harceleur. Une respiration STOP colère t'aide à garder le contrôle.",
+              "respi": "stop-colere"
+            },
+            {
+              "t": "**Prends soin de toi.**",
+              "x": "Fais des choses qui te font du bien, avec des gens qui t'aiment comme tu es."
+            }
+          ]
+        },
+        {
+          "h": "Si tu en es témoin"
+        },
+        "Ne ris pas, ne partage pas. Va voir la personne moquée, montre-lui qu'elle n'est pas seule. Préviens un adulte. **Le silence des témoins, c'est ce qui fait durer le harcèlement.**",
+        {
+          "h": "Quand manger devient une angoisse"
+        },
+        "Après des moqueries, certaines personnes arrêtent de manger, se font vomir ou au contraire mangent sans pouvoir s'arrêter. Si c'est ton cas, **ce n'est pas un manque de volonté** : ce sont des troubles qui se soignent très bien quand on en parle tôt.",
+        {
+          "h": "📞 Les numéros"
+        },
+        {
+          "tel": [
+            {
+              "em": "🛡️",
+              "nom": "3018 : harcèlement (école et internet)",
+              "num": "3018",
+              "texte": "Moqueries sur le poids ou le physique, insultes, rumeurs, photos partagées. Gratuit, anonyme, 7 j/7, 9 h à 23 h, aussi en appli.",
+              "url": "https://e-enfance.org/numero-3018/"
+            },
+            {
+              "em": "🧒",
+              "nom": "119 : enfance en danger",
+              "num": "119",
+              "texte": "Un enfant en danger, à la maison ou ailleurs. Gratuit, 24 h/24."
+            },
+            {
+              "em": "⚖️",
+              "nom": "Défenseur des droits (discriminations)",
+              "num": "39 28",
+              "texte": "Refusé à un travail, un logement ou un service à cause de ton apparence physique ou de ton poids ? C'est puni par la loi."
+            },
+            {
+              "em": "🍽️",
+              "nom": "Anorexie Boulimie Info Écoute",
+              "num": "09 69 325 900",
+              "texte": "Quand manger devient une angoisse (anorexie, boulimie, crises de faim). Lundi, mardi, jeudi et vendredi, 16 h à 18 h.",
+              "url": "https://www.ffab.fr"
+            },
+            {
+              "em": "🧑",
+              "nom": "Fil Santé Jeunes (12-25 ans)",
+              "num": "0 800 235 236",
+              "texte": "Pour parler de tout, sans être jugé. 7 j/7, 9 h à 23 h."
+            }
+          ]
+        }
+      ],
+      "liens": [
+        "3018",
+        "ffab",
+        "filsantejeunes"
+      ]
+    },
+    {
+      "id": "arnaques",
+      "em": "🕵️",
+      "nom": "Les arnaques à éviter",
+      "resume": "Pilules minceur, « détox », compléments miracles, faux coachs : comment les repérer.",
+      "texte": [
+        "Le bien-être, la minceur et le « boost du cerveau », ça rapporte énormément d'argent. Alors les arnaqueurs sont partout : publicités sur les réseaux, faux articles, faux médecins, et même **fausses vidéos de célébrités** fabriquées par intelligence artificielle.",
+        {
+          "h": "Les arnaques les plus fréquentes"
+        },
+        {
+          "ul": [
+            "💊 **Pilules « brûle-graisses » et coupe-faim** : au mieux inutiles, au pire dangereuses pour le cœur. Certaines sont interdites.",
+            "🍵 **Cures « détox »** : ton foie et tes reins font déjà la détox, gratuitement, tous les jours.",
+            "🧠 **Compléments « booster de cerveau »** : aucun ne remplace le sommeil, le sport et l'entraînement. Ils coûtent cher pour rien.",
+            "⚡ **Ceintures électriques « ventre plat »** : elles ne font pas fondre la graisse.",
+            "🥤 **Shakes et produits vendus par des amis** qui t'expliquent qu'en plus tu pourras « devenir ton propre patron » : souvent de la vente pyramidale. Ce sont surtout eux qui gagnent de l'argent.",
+            "📱 **Coachs en ligne** qui vendent des programmes à plusieurs centaines d'euros avec des photos « avant/après » retouchées.",
+            "💳 **« Essai gratuit, payez juste les frais de port »** : c'est souvent un abonnement caché, prélevé chaque mois.",
+            "🧪 **Faux tests de QI ou de mémoire** en ligne qui demandent ton numéro de téléphone ou ta carte bancaire pour voir le résultat."
+          ]
+        },
+        {
+          "h": "Les signaux d'alerte"
+        },
+        {
+          "steps": [
+            {
+              "t": "**Résultat rapide et sans effort** (« -10 kg en 1 mois sans sport »).",
+              "x": "Perdre plus de 2 kg par mois de façon durable, sans effort, c'est impossible. Si c'était vrai, tout le monde le ferait."
+            },
+            {
+              "t": "**Un « secret » que les médecins cacheraient.**",
+              "x": "Les médecins n'ont aucune raison de cacher une solution qui marche. C'est un argument de vendeur."
+            },
+            {
+              "t": "**L'urgence** (« plus que 3 en stock », « offre valable 10 minutes »).",
+              "x": "Ça sert à t'empêcher de réfléchir. Une vraie bonne affaire sera encore là demain."
+            },
+            {
+              "t": "**Une célébrité ou un médecin connu dans la pub.**",
+              "x": "Les vidéos peuvent être fausses, fabriquées par intelligence artificielle. Les vraies célébrités ne vendent pas de pilules miracles."
+            },
+            {
+              "t": "**On te demande ta carte bancaire pour un « cadeau ».**",
+              "x": "Un cadeau ne demande jamais de carte bancaire."
+            }
+          ]
+        },
+        {
+          "h": "Que faire ?"
+        },
+        {
+          "ul": [
+            "Un SMS bizarre : transfère-le gratuitement au **33700**.",
+            "Tu as été arnaqué ou tu as un doute : **Info Escroqueries**, 0 805 805 817 (gratuit).",
+            "Un produit ou un site douteux : signale-le sur **signal.conso.gouv.fr**.",
+            "Avant d'acheter un complément ou un régime : demande l'avis de ton **médecin** ou de ton **pharmacien**, c'est gratuit."
+          ]
+        },
+        {
+          "note": "Pour aller plus loin sur la manipulation et les techniques des arnaqueurs, l'appli gratuite **[Analyse comportementale](https://jpdev34.github.io/analyse-comportementale/)** explique tout, simplement.",
+          "titre": "🧩 Pour apprendre à les repérer"
+        }
+      ],
+      "liens": [
+        "analyse-comportementale"
+      ]
+    },
+    {
+      "id": "aide",
+      "em": "💛",
+      "nom": "Quand ça ne va pas",
+      "resume": "Idées noires, grosse fatigue morale : les numéros à garder sous la main.",
+      "texte": [
+        "Tout le monde traverse des moments où ça ne va pas. **En parler n'est pas une faiblesse** : c'est la première étape pour aller mieux.",
+        {
+          "tel": [
+            {
+              "em": "💛",
+              "nom": "3114 : prévention du suicide",
+              "num": "3114",
+              "texte": "Si tu as des idées noires, ou si tu t'inquiètes pour quelqu'un. Gratuit, 24 h/24, 7 j/7.",
+              "url": "https://3114.fr"
+            },
+            {
+              "em": "☎️",
+              "nom": "SOS Amitié",
+              "num": "09 72 39 40 50",
+              "texte": "Quelqu'un pour t'écouter, jour et nuit."
+            },
+            {
+              "em": "🚑",
+              "nom": "SAMU",
+              "num": "15",
+              "texte": "Urgence médicale. Depuis l'étranger ou un portable : **112**."
+            }
+          ]
+        },
+        {
+          "tel": [
+            {
+              "em": "🧑",
+              "nom": "Fil Santé Jeunes (12-25 ans)",
+              "num": "0 800 235 236",
+              "texte": "Gratuit, anonyme, 7 j/7, 9 h à 23 h. Aussi par tchat.",
+              "url": "https://www.filsantejeunes.com"
+            },
+            {
+              "em": "🛡️",
+              "nom": "3018 : harcèlement (école et internet)",
+              "num": "3018",
+              "texte": "Moqueries sur le poids ou le physique, insultes, rumeurs, photos partagées. Gratuit, anonyme, 7 j/7, 9 h à 23 h, aussi en appli.",
+              "url": "https://e-enfance.org/numero-3018/"
+            }
+          ]
+        },
+        "Ces numéros sont pour la France. Ailleurs, le site **findahelpline.com** donne les numéros de chaque pays."
+      ]
+    }
+  ],
+  "fin": [
+    {
+      "rappel": true
+    }
+  ]
+}

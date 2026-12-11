@@ -1,0 +1,1266 @@
+{
+ "textes": {
+  "retour": "Volver",
+  "suivant": "Siguiente",
+  "cest_parti": "¡Vamos!",
+  "ton_prenom": "Tu nombre (opcional)",
+  "changer_theme": "Cambiar el tema día / noche",
+  "nav_accueil": "Inicio",
+  "nav_jour": "Hoy",
+  "nav_fiches": "Tarjetas",
+  "nav_suivi": "Mi seguimiento",
+  "nav_plus": "Más",
+  "bonjour": "Hola",
+  "accueil_sous": "Un pequeño paso cada día: así es como cambia el cerebro.",
+  "sous_titre": "Concentración, memoria, sueño: la app para aprender y triunfar",
+  "que_faire": "¿Qué hago hoy?",
+  "tu_es_au_jour": "Tu día está listo. Estás en el día",
+  "commencer_programme": "Toca aquí para empezar tu programa (60 sesiones en 2 fases)",
+  "les_portes": "Las 6 puertas",
+  "programme_30": "El programa de 60 sesiones",
+  "programme_30_d": "2 fases de 6 semanas, 30 min al día, de lunes a viernes",
+  "toutes_techniques": "Todas las técnicas",
+  "toutes_techniques_d": "Concentración, memoria, Flow, cerebro, hábitos",
+  "astuce_du_jour": "El truco del día",
+  "porte_cerveau": "Cerebro y Flow",
+  "porte_cerveau_s": "Concentración, memoria, Flow",
+  "porte_respirer": "Respirar",
+  "porte_respirer_s": "Una respiración para cada necesidad",
+  "porte_sommeil": "Sueño",
+  "porte_sommeil_s": "Dormir mejor, sin medicamentos",
+  "porte_manger": "Comer con calma",
+  "porte_manger_s": "Adelgazar sin privarse",
+  "porte_bouger": "Moverse",
+  "porte_bouger_s": "Desde el primer paso hasta el nivel avanzado",
+  "exercices_interactifs": "Los ejercicios que se hacen en la app",
+  "techniques_par_theme": "Las técnicas por tema",
+  "tout": "Todo",
+  "niveau_preuve_aide": "Las etiquetas de color indican si una técnica está **muy probada**, **probada**, es **prometedora** o sobre todo **un buen calentamiento**.",
+  "rien_ici": "Aquí no hay nada por ahora.",
+  "comment_faire": "Cómo hacerlo",
+  "pourquoi_ca_marche": "Por qué funciona",
+  "attention": "Atención",
+  "pour_aller_plus_loin": "Para ir más lejos",
+  "deroule_seance": "El desarrollo de cada sesión",
+  "moment": "Momento",
+  "duree": "Duración",
+  "contenu": "Contenido",
+  "semaine": "Semana",
+  "objectif": "Objetivo",
+  "jour": "Día",
+  "tests_vendredi": "Las pruebas del viernes",
+  "apres_30": "Después de las 60 sesiones: el modo Mantenimiento",
+  "ce_qui_est_prouve": "Lo que está probado y lo que no tanto",
+  "rituel_booster": "Ritual y potenciador",
+  "exercice_flash": "Ejercicio rápido",
+  "focus_profond": "Concentración profunda",
+  "la_theorie": "La teoría",
+  "la_pratique": "La práctica",
+  "ancrage": "Anclaje",
+  "en_plus_ce_jour": "Además, ese día",
+  "approfondir": "Profundizar (para los curiosos)",
+  "pret_a_commencer": "¿Listo para empezar?",
+  "commencer_jour1": "▶ Empezar el día 1",
+  "mode_entretien": "Modo mantenimiento",
+  "bravo_30": "¡Enhorabuena, has terminado las 30 sesiones!",
+  "recommencer_programme": "Volver a empezar el programa en el día 1",
+  "confirmer_recommencer": "¿Volver al día 1? Tus puntuaciones se quedan guardadas.",
+  "mon_bilan_du_jour": "📝 Mi pequeño balance (1 min)",
+  "energie_q": "Mi energía hoy, de 1 a 5:",
+  "note_du_jour": "Lo que ha funcionado, lo que cambio mañana",
+  "note_ph": "Ej.: la respiración Encendido me despertó bien, pero me desconecté a los 10 min.",
+  "enregistre": "Guardado",
+  "jai_fini": "He terminado mi día",
+  "jai_fini_aide": "Pasa al día siguiente. ¿No lo has hecho todo? No pasa nada: haz lo que puedas y sigue mañana.",
+  "bravo_jour": "Enhorabuena por el día",
+  "changer_de_jour": "Cambiar de día (recuperar o volver atrás)",
+  "aller_au_jour": "Ir al día",
+  "ma_seance": "Mi sesión",
+  "defi_cerveau": "Reto cerebral (5 min)",
+  "respiration_du_jour": "Respiración del día",
+  "bouger_15": "Moverse (15 min o más)",
+  "manger_doux": "Comer con calma",
+  "boire_eau": "Beber agua",
+  "boire_eau_d": "Unos 1,5 L al día: un vaso al despertar, un vaso antes de cada sesión.",
+  "protocole_soir": "El protocolo de la noche",
+  "protocole_soir_d": "Pantallas apagadas 1 h antes, cierre de los puertos, respiración, escaneo corporal.",
+  "faits": "hechos",
+  "ouvrir": "Abrir",
+  "midi": "Mediodía",
+  "soir": "Noche",
+  "je_veux": "Quiero…",
+  "pour_ca": "Las respiraciones para eso",
+  "toutes_respirations": "Todas las respiraciones",
+  "precautions": "precauciones",
+  "avant_de_commencer": "Antes de empezar",
+  "pret": "Listo",
+  "blocage_duree": "Duración de la retención (auméntala poco a poco)",
+  "tours": "vueltas",
+  "tour": "Ronda",
+  "guidage_sonore": "Guía sonora (un sonido agudo para inspirar, grave para espirar)",
+  "commencer": "Empezar",
+  "arreter": "Parar",
+  "ecran_noir": "Pantalla negra",
+  "arretee": "Parada. Sigue cuando quieras.",
+  "termine": "Terminado",
+  "inspire": "Inspira",
+  "expire": "Espira",
+  "bloque": "Retén",
+  "respire": "Respira",
+  "toucher_pour_revenir": "Toca la pantalla para volver",
+  "ce_soir_etapes": "Esta noche, paso a paso",
+  "six_semaines_sommeil": "6 semanas para dormir mejor: una mejora por semana",
+  "astuces_sommeil": "Todos los trucos para dormir",
+  "mon_profil_alimentaire": "Mi perfil",
+  "profil_alim_aide": "Marca lo que te concierne: la app te propondrá los menús adecuados y filtrará las recetas.",
+  "les_recettes": "Las recetas",
+  "les_recettes_d": "Fáciles, baratas, de todo el mundo",
+  "imc_titre": "Mi peso y mi IMC",
+  "imc_d": "Tu altura, tu peso, tu IMC. Pésate una vez por semana o cada 15 días.",
+  "les_rubriques": "Las secciones",
+  "les_bases": "Las bases de la «dieta suave»",
+  "menu_7_jours": "Menú tipo de 7 días",
+  "petits_dejeuners": "Ideas de desayunos",
+  "recettes_adaptees": "Recetas adaptadas",
+  "portions": "raciones",
+  "filtres_aide": "Toca uno o varios filtros: solo quedan las recetas que cumplen TODOS los filtros elegidos.",
+  "chercher_recette": "Buscar (ej.: lentejas, huevos…)",
+  "recettes": "recetas",
+  "aucune_recette": "Ninguna receta cumple todos estos filtros. Quita uno.",
+  "ingredients": "Ingredientes (márcalos sobre la marcha)",
+  "preparation": "Preparación",
+  "astuce": "Truco",
+  "variantes": "Variantes",
+  "si_tu_naccroches_pas": "Si no te convence:",
+  "securite_dabord": "La seguridad primero",
+  "choisis_niveau": "Elige tu nivel",
+  "mon_niveau": "mi nivel",
+  "choisir_ce_niveau": "Es mi nivel",
+  "niveau_choisi": "Nivel elegido",
+  "ma_semaine_type": "Mi semana tipo",
+  "lancer_minuteur": "Poner el temporizador",
+  "demarrer": "Empezar",
+  "ensuite": "Después",
+  "seance_terminee": "¡Sesión terminada, enhorabuena!",
+  "seance_arretee": "Sesión parada. Aunque sean unos minutos, cuenta.",
+  "exercice": "Ejercicio",
+  "en_savoir_plus": "Saber más sobre esta técnica",
+  "cherche": "Busca",
+  "nouvelle_grille": "Nueva tabla",
+  "recommencer": "Volver a empezar",
+  "enregistre_suivi": "(guardado en «Mi seguimiento»)",
+  "stroop_echauffement": "1. Calentamiento",
+  "stroop_conflit": "2. Conflicto",
+  "stroop_inverse": "3. Invertido",
+  "stroop_inverse_aide": "Invertido: esta vez, toca la PALABRA escrita, no el color.",
+  "erreurs": "errores",
+  "cout_stroop": "Coste Stroop",
+  "niveau": "Nivel",
+  "pareil": "Igual",
+  "trouves": "encontrados",
+  "fausses_alertes": "falsas alarmas",
+  "nouvelle_liste": "Nueva lista",
+  "cacher_tester": "Ocultar y comprobar",
+  "tes_mots_ordre": "Tus palabras, en orden (una por línea)",
+  "verifier": "Comprobar",
+  "temps_ecoule": "Se acabó el tiempo: pulsa «Ocultar y comprobar».",
+  "mots_retrouves": "palabras recordadas",
+  "bonne_place": "en su sitio",
+  "a_lenvers": "Al revés (más difícil)",
+  "nouvelle_serie": "Nueva serie",
+  "regarde": "Mira",
+  "attends": "Espera",
+  "tape_serie": "Te toca: escribe la serie",
+  "tape_envers": "Te toca: escribe la serie AL REVÉS",
+  "juste": "Correcto",
+  "la_serie_etait": "La respuesta correcta era",
+  "je_me_suis_evade": "Me he distraído",
+  "evasions": "distracciones",
+  "mon_but": "Mi objetivo concreto para este bloque",
+  "mon_but_ph": "Ej.: escribir la introducción de mi trabajo",
+  "liste_parking": "Mi lista de aparcamiento (las ideas parásitas, para después)",
+  "liste_parking_ph": "¿Se te pasa una idea por la cabeza? Apúntala aquí y vuelve a tu tarea.",
+  "bloc_fini": "¡Bloque terminado! Levántate, muévete 5 min, bebe un vaso de agua.",
+  "bloc_arrete": "Bloque parado.",
+  "court": "Corto",
+  "long": "Largo",
+  "un_autre_mot": "Otra palabra",
+  "endormi_en": "Me dormí en (minutos, estimado)",
+  "heure_lever": "Hora de levantarse",
+  "qualite_nuit": "Mi noche",
+  "mes_fiches": "Mis propias tarjetas",
+  "reviser_tout": "Repasar las tarjetas del día",
+  "mes_paquets": "Mis mazos",
+  "fiches": "tarjetas",
+  "a_revoir": "por repasar",
+  "bien_sues": "bien sabidas",
+  "creer_fiche": "Crear mi tarjeta",
+  "question": "Pregunta (anverso)",
+  "reponse": "Respuesta (reverso)",
+  "ajouter": "Añadir",
+  "exporter_anki": "Descargar todas las tarjetas para Anki",
+  "remplis_les_deux": "Rellena la pregunta y la respuesta.",
+  "fiche_ajoutee": "Tarjeta añadida a «Mis propias tarjetas»",
+  "fiches_sous": "Repasar con repetición espaciada",
+  "reviser_paquet": "Repasar este mazo",
+  "toutes_les_fiches": "Todas las tarjetas",
+  "supprimer": "Borrar",
+  "pas_de_fiche": "Aún no hay tarjetas aquí. Crea la tuya desde la pestaña Tarjetas.",
+  "confirmer_suppr": "¿Borrar definitivamente?",
+  "revision": "Repaso",
+  "revision_finie": "¡Repaso terminado!",
+  "revision_finie_d": "Las tarjetas volverán en el momento justo: justo antes de que las olvides.",
+  "retour_fiches": "Volver a las tarjetas",
+  "touche_pour_reponse": "Piensa y luego toca la tarjeta para ver la respuesta",
+  "pas_su": "No la sabía",
+  "difficile": "Difícil",
+  "je_savais": "La sabía",
+  "donnees_locales": "🔒 Todo se queda en tu dispositivo. No se envía nada a Internet.",
+  "taille_cm": "Mi altura (cm)",
+  "sexe": "Para el contorno de cintura",
+  "femme": "Mujer",
+  "homme": "Hombre",
+  "nouvelle_pesee": "Nuevo pesaje",
+  "date": "Fecha",
+  "poids_kg": "Peso (kg)",
+  "tour_taille": "Contorno de cintura (cm)",
+  "enregistrer": "Guardar",
+  "ton_imc": "Tu IMC",
+  "imc_vide": "Introduce tu altura y un primer pesaje para ver tu IMC.",
+  "mon_poids": "Mi curva de peso",
+  "poids_aide": "⚖️ Necesitas una **báscula**, aunque sea sencilla. Pésate **una vez por semana o cada 15 días**: el mismo día, por la mañana, en ayunas, después de ir al baño, con la misma ropa (o sin ella). No todos los días: el peso varía de 1 a 2 kg de un día a otro (agua, sal), y desanima para nada. Lo que cuenta es la tendencia en un mes.",
+  "mes_pesees": "Mis pesajes",
+  "mes_scores": "Mis puntuaciones",
+  "sauvegarde": "Copia de seguridad",
+  "sauvegarde_aide": "Tus datos se quedan en este navegador. Para cambiar de móvil o no perder nada, descarga una copia de seguridad de vez en cuando.",
+  "exporter": "Descargar mi copia de seguridad",
+  "importer": "Recuperar una copia de seguridad",
+  "tout_effacer": "Borrarlo todo",
+  "importe": "Copia de seguridad recuperada",
+  "fichier_invalide": "Este archivo no es una copia de seguridad de la app.",
+  "confirmer_tout_effacer": "¿Borrar TODOS tus datos (puntuaciones, pesajes, tarjetas)? Es definitivo.",
+  "poids_invalide": "Introduce un peso válido (en kg).",
+  "suivi_sous": "Peso, IMC, puntuaciones, copia de seguridad",
+  "liens_titre": "Enlaces, vídeos y webs",
+  "liens_d": "Webs serias, apps gratuitas y vídeos",
+  "aide_titre": "¿Cómo funciona la app?",
+  "aide_d": "El modo de empleo, muy sencillo",
+  "installer_titre": "Instalar la app",
+  "installer_d": "En el móvil o en el ordenador, gratis",
+  "apropos_titre": "Acerca de",
+  "apropos_d": "Quién ha hecho la app, privacidad, aviso de salud",
+  "reglages": "Ajustes",
+  "auto": "Auto",
+  "jour_theme": "Día",
+  "nuit_theme": "Noche",
+  "revoir_presentation": "Volver a ver la presentación",
+  "soutenir": "Apoyar la app",
+  "soutenir_d": "La app es y seguirá siendo gratuita, sin anuncios y sin cuenta. Si te ayuda, puedes invitar a un café a su creador (solo mayores de edad).",
+  "pas_enregistre": "Atención: este navegador no guarda tus datos (¿modo privado?).",
+  "oui": "Sí",
+  "non": "No",
+  "maj_dispo": "Nueva versión disponible",
+  "mettre_a_jour": "Actualizar",
+  "voir_exercice": "Ver el ejercicio en dibujos",
+  "site": "Web",
+  "piqure_rappel": "Recordatorio",
+  "cout_gratuit": "100 % gratis",
+  "cout_don": "gratis (donativos)",
+  "cout_partiel": "gratis + opciones de pago",
+  "cout_payant": "de pago",
+  "partager_soutenir": "Compartir y apoyar",
+  "partager_court": "Compartir",
+  "partager_titre": "Comparte la app",
+  "partager_accroche": "Un código QR para enseñar, un enlace para enviar: ayuda a un ser querido a sentirse mejor, gratis.",
+  "partager_texte": "Haz que escaneen este código QR con la cámara de un móvil: la app se abre al momento. O envía el enlace por mensaje.",
+  "qr_alt": "Código QR que abre la app Flow Vitalité",
+  "qr_aide": "El código QR abre la dirección de la app: jpdev34.github.io/flow-vitalite",
+  "partager_lien": "Enviar el enlace",
+  "copier_lien": "Copiar el enlace",
+  "lien_copie": "Enlace copiado",
+  "partager_message": "Una app gratuita, sin anuncios y sin cuenta, para concentrarse, dormir, respirar, comer y moverse mejor:",
+  "dons_majeurs": "Donativos solo para mayores de edad. No hace falta donar nada para usarlo todo.",
+  "autres_applis": "Mis otras apps gratuitas",
+  "lien_analyse": "Entender los comportamientos, las emociones y las manipulaciones: otra app gratuita de JPdev34.",
+  "toutes_mes_applis": "Todas las apps de JPdev34",
+  "toutes_mes_applis_d": "Inglés práctico, Atlas del técnico, Análisis del comportamiento…",
+  "erreurs_a_eviter": "Los errores que hay que evitar",
+  "exos_dessins": "Los ejercicios en dibujos",
+  "exos_dessins_d": "Toca un ejercicio para ver el movimiento, los errores que hay que evitar y la versión más fácil.",
+  "tous_les_exos": "Todos los ejercicios",
+  "plus_facile": "Versión más fácil",
+  "plus_dur": "Versión más difícil",
+  "respiration": "Respiración",
+  "porte_mental": "La mente",
+  "porte_mental_s": "Voluntad, resiliencia, peligros y ayuda",
+  "etape": "Paso",
+  "temps_total": "Duración total",
+  "temps_total_restant": "Total restante",
+  "etape_suivante": "Paso siguiente",
+  "remise_zero": "Poner a cero",
+  "pause": "Pausa",
+  "reprendre": "Seguir",
+  "minuteur_aide": "El número grande es el tiempo del paso en curso. El pequeño es el tiempo que queda de toda la sesión.",
+  "duree_libre": "O elige tu duración (en minutos, de 1 a 120)",
+  "max_2h": "2 horas como máximo: ¡acuérdate de hacer pausas!",
+  "bruit_blanc": "Blanco",
+  "bruit_rose": "Rosa",
+  "bruit_brun": "Marrón",
+  "volume": "Volumen",
+  "bruit_aide": "Mantén el volumen bajo: el sonido debe tapar los ruidos de alrededor, no romperte los oídos. Con auriculares, aún más bajo.",
+  "pas_de_son": "El sonido no funciona en este dispositivo.",
+  "lancer_chrono": "Poner el cronómetro",
+  "cest_fait": "Hecho",
+  "noter_scores": "Anotar mis puntuaciones a mano",
+  "noter_scores_aide": "¿Has hecho un ejercicio en papel o en otro sitio? Escribe aquí tus resultados. Deja vacío lo que no hayas hecho. Las curvas aparecen desde la primera puntuación.",
+  "scores_enregistres": "puntuación(es) guardada(s)",
+  "rituel_guide": "Hacer el ritual guiado",
+  "schulte_6_chiffres": "La tabla de 6 × 6 se hace con números (del 1 al 36): el abecedario solo tiene 26 letras.",
+  "animation": "El movimiento en bucle",
+  "voir_les_recettes": "Ver las {n} recetas",
+  "ajouter_recette": "Añadir mi receta",
+  "par_pays": "País o tema",
+  "tous_les_pays": "Todos",
+  "mes_recettes": "Mis recetas",
+  "nom_recette": "Nombre de la receta",
+  "pays_origine": "País",
+  "temps": "Tiempo",
+  "convient_pour": "Es apta para (toca para marcar):",
+  "ingredients_ligne": "Ingredientes (uno por línea)",
+  "etapes_ligne": "Pasos (uno por línea)",
+  "recette_incomplete": "Falta el nombre, los ingredientes o los pasos.",
+  "recette_ajoutee": "Receta añadida",
+  "partager_recette": "Compartir esta receta con todo el mundo",
+  "partager_recette_d": "Tu receta está guardada en tu dispositivo. Para que aparezca a todos los usuarios, envíasela al creador: la revisa y la añade en la próxima actualización, en el país correcto.",
+  "envoyer_recette": "Enviar mi receta",
+  "modifier": "Editar",
+  "menus_titre": "Menús de la semana",
+  "menus_d": "7 días, comida y cena",
+  "ajouter_d": "Comparte tu receta",
+  "conseils_titre": "Consejos de dietética",
+  "conseils_d": "Lo básico, de forma sencilla",
+  "menu_classique": "Clásico",
+  "menus_aide": "Elige una o varias dietas (se combinan) y lo que no quieres:",
+  "menus_note": "Toca un plato para ver la receta. Cada clic propone un menú nuevo: quédate con el que te guste, se queda guardado con su lista de la compra.",
+  "tout_sur": "Todo sobre:",
+  "conseils_note": "Estos consejos siguen las recomendaciones oficiales (OMS y autoridades sanitarias). No sustituyen a un dietista-nutricionista ni a un médico, sobre todo si tienes una enfermedad.",
+  "dicton": "El refrán del día",
+  "pimper": "Para darle un toque",
+  "remplacer": "¿Te falta un ingrediente?",
+  "decouverte": "Descubrimiento",
+  "decouvertes": "Descubrimientos",
+  "astuces_titre": "Trucos de cocina",
+  "astuces_d": "Trucos de profesional, sencillos",
+  "astuces_intro": "Pequeños trucos para cocinar más rápido, más ligero y sin desperdicio. La lista crece con cada actualización.",
+  "astuce_envoyer": "¿Tienes un truco?",
+  "astuce_envoyer_d": "Envíalo: quizá se añada para todos en la próxima actualización.",
+  "envoyer": "Enviar",
+  "gm_titre": "Recetas de la abuela",
+  "gm_d": "Remedios, trucos, alimentos saludables",
+  "gm_alicaments": "Bueno o malo para…",
+  "gm_remedes": "Remedios",
+  "gm_astuces": "Trucos",
+  "gm_mythes": "Ideas falsas",
+  "gm_bon": "Bueno para ti",
+  "gm_mauvais": "Limitar",
+  "gm_preuve": "¿Está probado?",
+  "gm_sites": "Webs serias",
+  "gm_limiter": "Limitar",
+  "gm_crise": "En caso de crisis",
+  "menu_autre": "Otras ideas de menús",
+  "jours_semaine": "Lunes,Martes,Miércoles,Jueves,Viernes,Sábado,Domingo",
+  "courses_titre": "Lista de la compra de la semana",
+  "courses_aide": "Marca lo que ya tienes. Las cantidades son para la receta entera (unas 4 personas): adáptalas a tu familia. ×2 = el ingrediente aparece en 2 recetas.",
+  "courses_partager": "Copiar o enviar la lista",
+  "rayon_frais": "Carne, pescado, huevos",
+  "rayon_cremerie": "Lácteos",
+  "rayon_legumes": "Frutas, verduras, hierbas",
+  "rayon_epicerie": "Despensa",
+  "copie": "Copiado",
+  "sans_titre": "No quiero:",
+  "sans_porc": "Cerdo",
+  "sans_poisson": "Pescado y marisco",
+  "sans_lactose": "Leche y queso",
+  "sans_oeufs": "Huevos",
+  "sans_alcool": "Alcohol",
+  "sans_noix": "Frutos secos y cacahuetes",
+  "menu_trop_filtre": "Solo {n} platos cumplen todos tus filtros. Quita un filtro para tener una semana completa.",
+  "bravo_60": "¡Enhorabuena, has terminado las 60 sesiones!",
+  "seance_entretien": "Sesión de mantenimiento del día",
+  "autre_seance": "Otra sesión",
+  "etudes_titre": "Estudios, formación, exámenes",
+  "etudes_d": "Estudiar mejor, recordar más, estresarse menos",
+  "etudes_pour_qui": "¿Para quién?",
+  "etudes_problemes": "Tu problema, tu solución",
+  "etudes_plan": "Tu plan de estudio",
+  "etudes_bandeau": "¿Preparas un examen, unas oposiciones o te estás formando?",
+  "etudes_bandeau_d": "Así es como la app te ayuda a conseguirlo →",
+  "quitter_plein_ecran": "Salir",
+  "langue": "Idioma",
+  "mail_astuce": "Flow Vitalité: un truco de cocina",
+  "mail_recette": "Flow Vitalité: receta «{nom}» ({pays})",
+  "outil_schulte": "Tabla de Schulte",
+  "outil_stroop": "Stroop",
+  "outil_nback": "N-back",
+  "outil_mots": "Memoria de palabras",
+  "outil_chiffres": "Números en bloques",
+  "outil_pointfixe": "Punto fijo",
+  "outil_bloc": "Bloque Flow (temporizador)",
+  "outil_minuteur": "Temporizador",
+  "outil_bruit": "Ruido blanco, rosa y marrón",
+  "outil_rituel": "Ritual de arranque guiado",
+  "outil_scan": "Escaneo corporal",
+  "outil_melange": "Mezcla mental",
+  "outil_endormi": "Mi tiempo para dormirme",
+  "ha": "¡JA!"
+ },
+ "preuves": [
+  "",
+  "Sobre todo un calentamiento",
+  "Prometedora",
+  "Probada",
+  "Muy probada"
+ ],
+ "portes": [
+  {
+   "id": "cerveau",
+   "route": "cerveau",
+   "nom": "Cerebro y Flow",
+   "texte": "Concentración, memoria, Flow"
+  },
+  {
+   "id": "respirer",
+   "route": "respirer",
+   "nom": "Respirar",
+   "texte": "Despertarse, calmarse, dormirse"
+  },
+  {
+   "id": "sommeil",
+   "route": "sommeil",
+   "nom": "Sueño",
+   "texte": "Dormirse y dormir mejor"
+  },
+  {
+   "id": "manger",
+   "route": "manger",
+   "nom": "Comer con calma",
+   "texte": "Recetas, menús, IMC"
+  },
+  {
+   "id": "bouger",
+   "route": "bouger",
+   "nom": "Moverse",
+   "texte": "De la vuelta suave al nivel avanzado"
+  },
+  {
+   "id": "mental",
+   "route": "mental",
+   "nom": "La mente",
+   "texte": "Voluntad, resiliencia, ayuda"
+  }
+ ],
+ "onboarding": [
+  {
+   "titre": "¡Bienvenido a Flow Vitalité!",
+   "texte": [
+    "Esta app te ayuda a **concentrarte mejor**, **recordar mejor**, **dormir mejor**, **comer mejor sin privarte** y **moverte**. Ideal para **estudios, cursos, oposiciones y exámenes**.",
+    "Todo está explicado de forma muy sencilla, paso a paso. No hace falta ser deportista ni un genio."
+   ]
+  },
+  {
+   "titre": "6 puertas, un botón mágico",
+   "icone": "jour",
+   "couleur": "bouger",
+   "texte": [
+    "En el inicio hay **6 puertas**: Cerebro y Flow, Respirar, Sueño, Comer con calma, Moverse, La mente.",
+    "¿No sabes por dónde empezar? Toca el gran botón amarillo ==«¿Qué hago hoy?»==: la app te da tu día y tú lo vas marcando."
+   ]
+  },
+  {
+   "titre": "Con suavidad, nunca a la fuerza",
+   "icone": "etoile",
+   "couleur": "manger",
+   "texte": [
+    "Aquí no hay dietas drásticas, ni prohibiciones, ni culpa. Cambiamos **un pequeño hábito cada vez**.",
+    "¿Un día fallido? No pasa nada: sigues al día siguiente, sin más."
+   ]
+  },
+  {
+   "titre": "Tus datos son tuyos",
+   "icone": "suivi",
+   "couleur": "cerveau",
+   "texte": [
+    "Sin cuenta, sin anuncios. Tus puntuaciones y tu peso se quedan **en tu dispositivo**, no se envía nada.",
+    "⚠️ Esta app da consejos generales de bienestar. No sustituye a un médico. Si tienes una enfermedad o un tratamiento, pídele su opinión antes de cambiar tu alimentación o de hacer un esfuerzo intenso."
+   ]
+  }
+ ],
+ "debut": [
+  "El programa dura **60 días de sesión**, en 2 fases de 30 (12 semanas, de lunes a viernes). Después, la app pasa al modo Mantenimiento. Cada día, la app te prepara una lista sencilla: tu sesión de 30 minutos, una respiración, un poco de deporte, una idea de comida y el protocolo de la noche.",
+  "Marcas lo que has hecho. Por la noche, tocas «He terminado mi día» y la app pasa al día siguiente.",
+  {
+   "note": "Si te saltas un día, no se pierde: lo haces al día siguiente o el fin de semana. El programa te espera.",
+   "titre": "La única regla"
+  }
+ ],
+ "astuces": [
+  "**Nada de cafeína después de las 14 h** (café, té, cola, bebidas energéticas): la mitad de la cafeína sigue en tu cuerpo 5 o 6 h después.",
+  "**El móvil en otra habitación** mientras trabajas: solo con que esté en la mesa, tu concentración baja.",
+  "**Un vaso de agua al despertar**: perder solo un 1 o 2 % de agua basta para reducir la atención.",
+  "**Al despertar, estírate**, aunque no te apetezca: oblígate al principio, las ganas llegan solas al hacerlo.",
+  "**10 minutos fuera por la mañana**, aunque esté nublado: la luz del día ajusta tu reloj interno y te ayudará a dormir por la noche.",
+  "**Levántate a la misma hora los 7 días de la semana** (1 h de diferencia como máximo el fin de semana): es el truco de sueño más potente.",
+  "**Escribe tus 3 tareas de mañana** antes de dormir: tu cabeza ya no necesita retenerlas y puede descansar.",
+  "**¿Atascado? Levántate y camina 5 minutos.** El movimiento reactiva la atención mejor que una pantalla.",
+  "**Ponerse a prueba es mejor que releer.** Cierra el cuaderno y vuelve a escribirlo de memoria: es el recuerdo activo.",
+  "**La mitad del plato de verduras**, un cuarto de proteínas, un cuarto de féculas: la base de todo, sin contar calorías.",
+  "**Come sentado, despacio, sin pantallas.** El cerebro tarda unos 20 minutos en notar que estamos saciados.",
+  "**Una comida de capricho por semana**, sin culpa y sin «compensar» nada después.",
+  "**Una sola tarea a la vez.** Pasar de una tarea a otra cuesta tiempo y energía en cada cambio.",
+  "**¿No te has dormido en 20 minutos?** Levántate, luz tenue, actividad tranquila, y vuelve cuando te pesen los párpados.",
+  "**Espirar durante más tiempo del que se inspira** calma el cuerpo en menos de un minuto (el suspiro fisiológico).",
+  "**El ritual de arranque** (agua, móvil lejos, frase clave) se convierte en un interruptor: al cabo de 2 o 3 semanas, pone en marcha la concentración por sí solo.",
+  "**La dificultad justa**: una tarea demasiado fácil aburre, una demasiado difícil angustia. El Flow está entre las dos.",
+  "**Apunta una idea parásita en la lista de aparcamiento** y vuelve a tu tarea: la idea está a salvo, y tu concentración también.",
+  "**Moverse 15 minutos alternando rápido y lento** hace que el cerebro produzca BDNF, el «abono» de las neuronas.",
+  "**Nada de deporte intenso en las 2 h antes de acostarte**, pero un paseo tranquilo después de cenar ayuda a dormir.",
+  "**Aprender algo nuevo** (hacer malabares, un idioma, un instrumento) mantiene el cerebro flexible a cualquier edad.",
+  "**Prepara una «comida de emergencia»** con antelación: es cuando no hay nada listo cuando picamos cualquier cosa.",
+  "**Las verduras congeladas al natural** son tan buenas para la salud como las frescas, y a menudo más baratas.",
+  "**La cena 2 o 3 h antes de acostarte**, más bien ligera: una digestión pesada molesta al sueño.",
+  "**Dormitorio fresco (18 a 19 °C), oscuro y tranquilo**: el cuerpo tiene que bajar su temperatura para dormirse.",
+  "**No mires la hora por la noche**: dispara el estrés del «me quedan X horas».",
+  "**Una microsiesta de 10 a 20 minutos antes de las 15 h** recarga sin estropear la noche.",
+  "**Prevé tus respuestas a las distracciones**: «si mi móvil vibra, entonces termino la frase y sigo».",
+  "**Engancha un hábito nuevo a uno antiguo**: «después del café, hago mi respiración Encendido».",
+  "**Desayuno con proteínas** (huevos, queso fresco batido, yogur): menos antojos a media mañana.",
+  "**Una fruta entera mejor que un zumo**: la fibra frena el azúcar y sacia."
+ ],
+ "couleurs": [
+  [
+   "ROJO",
+   "Rojo",
+   "#d32f2f"
+  ],
+  [
+   "AZUL",
+   "Azul",
+   "#1565c0"
+  ],
+  [
+   "VERDE",
+   "Verde",
+   "#2e7d32"
+  ],
+  [
+   "NARANJA",
+   "Naranja",
+   "#ef6c00"
+  ],
+  [
+   "VIOLETA",
+   "Violeta",
+   "#7b1fa2"
+  ]
+ ],
+ "mots": [
+  "paraguas",
+  "piña",
+  "martillo",
+  "pollito",
+  "trompeta",
+  "jabón",
+  "dinosaurio",
+  "corbata",
+  "neumático",
+  "fresa",
+  "elefante",
+  "reloj",
+  "mermelada",
+  "bicicleta",
+  "nube",
+  "llave",
+  "pizza",
+  "guitarra",
+  "montaña",
+  "calcetín",
+  "lámpara",
+  "tiburón",
+  "libro",
+  "cohete",
+  "limón",
+  "jirafa",
+  "tambor",
+  "tenedor",
+  "volcán",
+  "plátano",
+  "casco",
+  "vela",
+  "cocodrilo",
+  "escalera",
+  "sombrero",
+  "violín",
+  "globo",
+  "pingüino",
+  "tomate",
+  "maleta",
+  "tijeras",
+  "castillo",
+  "delfín",
+  "zanahoria",
+  "escoba",
+  "espejo",
+  "regadera",
+  "cactus",
+  "canguro",
+  "bocadillo",
+  "paracaídas",
+  "brújula",
+  "cepillo",
+  "caracol",
+  "corona",
+  "tortuga",
+  "sandía",
+  "iglú",
+  "gafas",
+  "hamaca",
+  "sirena",
+  "robot",
+  "olla",
+  "león",
+  "rana",
+  "cereza",
+  "tractor",
+  "abeto",
+  "ventilador",
+  "bigote",
+  "abeja",
+  "queso",
+  "camión",
+  "almohada",
+  "búho",
+  "bañera",
+  "cama elástica",
+  "loro",
+  "helado",
+  "aspiradora",
+  "cebra",
+  "gorro",
+  "molino",
+  "crepe",
+  "lagartija",
+  "destornillador",
+  "frambuesa",
+  "acordeón",
+  "ballena",
+  "cazo",
+  "helicóptero",
+  "chimenea",
+  "piano",
+  "panda",
+  "lupa",
+  "tienda de campaña",
+  "arpa",
+  "camello",
+  "manzana",
+  "botas",
+  "payaso",
+  "pulpo",
+  "pastel",
+  "satélite",
+  "flauta",
+  "oso",
+  "telescopio",
+  "calabaza",
+  "zorro",
+  "campana",
+  "moto",
+  "kiwi",
+  "imán",
+  "lechuza",
+  "alfombra",
+  "serpiente",
+  "guante",
+  "acuario",
+  "cojín",
+  "espada",
+  "fantasma",
+  "erizo",
+  "prismáticos",
+  "kayak",
+  "conejo",
+  "margarita",
+  "pirata",
+  "raqueta",
+  "cubo",
+  "tipi",
+  "vaca",
+  "vagón",
+  "xilófono",
+  "dragón",
+  "esponja",
+  "flamenco",
+  "gorila",
+  "koala",
+  "tiovivo",
+  "pala",
+  "rábano",
+  "mono",
+  "ukelele"
+ ],
+ "imc": [
+  {
+   "max": 18.5,
+   "nom": "Bajo peso",
+   "c": "#9ec5e8",
+   "texte": "Tu peso está un poco por debajo de la zona habitual. Aquí el objetivo **no** es perder peso: busca comidas completas y regulares. Si has adelgazado sin querer o si comer se ha vuelto complicado, háblalo con un médico."
+  },
+  {
+   "max": 25,
+   "nom": "Zona habitual",
+   "c": "#8fd19e",
+   "texte": "Tu peso está en la zona habitual. Mantén tus buenos hábitos: comer variado, moverte, dormir bien."
+  },
+  {
+   "max": 30,
+   "nom": "Sobrepeso",
+   "c": "#ffe27a",
+   "texte": "Un poco por encima de la zona habitual, como mucha gente. Con suavidad, el plato en 3 partes y un poco más de movimiento suelen bastar. Apunta a 0,5 a 2 kg al mes, no más."
+  },
+  {
+   "max": 35,
+   "nom": "Obesidad (clase 1)",
+   "c": "#f6b26b",
+   "texte": "Buena noticia: perder solo un 5 a 10 % de tu peso ya mejora mucho la salud (tensión, azúcar, articulaciones). Un médico o un dietista-nutricionista puede acompañarte."
+  },
+  {
+   "max": 40,
+   "nom": "Obesidad (clase 2)",
+   "c": "#ef8a62",
+   "texte": "Tu médico de cabecera es tu mejor aliado: puede orientarte hacia un dietista-nutricionista y un programa adaptado. Avanza con suavidad, sin dietas drásticas. Cada pequeño paso cuenta."
+  },
+  {
+   "max": 999,
+   "nom": "Obesidad (clase 3)",
+   "c": "#d9534f",
+   "texte": "Mereces estar bien acompañado: tu médico puede orientarte hacia un equipo especializado. No tienes que hacerlo solo, y cada pequeño paso cuenta de verdad."
+  }
+ ],
+ "imc_aide": [
+  {
+   "note": "**IMC = peso (kg) ÷ (altura en m × altura en m).** Ejemplo: 80 kg y 1,75 m → 80 ÷ (1,75 × 1,75) = 26,1. Son las categorías de la Organización Mundial de la Salud (OMS) para adultos.\n\nEl IMC es una **referencia**, no una nota ni un diagnóstico. **No dice nada de tu valor.** No sirve para **niños y adolescentes**, **embarazadas**, **personas muy musculosas** ni del todo para **personas mayores**.",
+   "titre": "¿Qué es el IMC?"
+  },
+  {
+   "note": "Una persona de 1,90 m tiene por fuerza un contorno de cintura mayor que una de 1,60 m. ¡Es normal! Por eso la app **divide tu contorno de cintura entre tu altura** (en cm). Ejemplo: 95 cm ÷ 190 cm = **0,50**.\n\n**Menos de 0,5**: zona habitual. **Entre 0,5 y 0,6**: un poco de tripa, nada grave, los pequeños hábitos de la app ayudan. **0,6 o más**: merece la pena hablarlo con tu médico, con calma.\n\nCómo medirlo: de pie, relajado, la cinta métrica a la altura del ombligo, después de espirar con normalidad.",
+   "titre": "El contorno de cintura, según tu altura"
+  }
+ ],
+ "tour_taille": [
+  "en la zona habitual 👍",
+  "un poco por encima de 0,5: nada preocupante, los pequeños hábitos de la app (caminar, plato en 3 partes, sueño) reducen la cintura con suavidad",
+  "0,6 o más: merece la pena hablarlo con tu médico, sin preocuparte. Podrá revisar tu tensión y tu azúcar"
+ ],
+ "series": [
+  {
+   "k": "schulte",
+   "nom": "Tabla de Schulte (segundos)",
+   "c": "cerveau",
+   "aide": "Cuanto más bajo, mejor."
+  },
+  {
+   "k": "stroopC",
+   "nom": "Stroop, conflicto (segundos)",
+   "c": "cerveau",
+   "aide": "Cuanto más bajo, mejor, sin cometer más errores."
+  },
+  {
+   "k": "nback",
+   "nom": "N-back (nivel alcanzado)",
+   "c": "cerveau",
+   "aide": "Medio punto más cuando la partida es sin fallos."
+  },
+  {
+   "k": "mots",
+   "nom": "Palabras recordadas",
+   "c": "bouger",
+   "aide": "Cuanto más alto, mejor."
+  },
+  {
+   "k": "chiffres",
+   "nom": "Números recordados (mejor serie)",
+   "c": "bouger",
+   "aide": "La mayoría de los adultos retiene 7 cifras. Con los bloques se llega más lejos."
+  },
+  {
+   "k": "distractions",
+   "nom": "Punto fijo (evasiones)",
+   "c": "respirer",
+   "aide": "Menos evasiones = una atención que aguanta mejor."
+  },
+  {
+   "k": "endormi",
+   "nom": "Tiempo para dormirse (minutos)",
+   "c": "sommeil",
+   "aide": "Cuanto más bajo, mejor. Entre 10 y 20 min es normal."
+  },
+  {
+   "k": "sport",
+   "nom": "Deporte (minutos)",
+   "c": "manger",
+   "aide": "Objetivo: al menos 150 min tranquilos o 75 min intensos por semana."
+  },
+  {
+   "k": "energie",
+   "nom": "Energía (1 a 5)",
+   "c": "sommeil",
+   "aide": "Cómo te has sentido."
+  }
+ ],
+ "outils": {
+  "schulte": {
+   "intro": "Una tabla de números mezclados. Tienes que tocarlos **en orden** (1, 2, 3…) lo más rápido posible, **manteniendo los ojos en el centro** de la tabla.",
+   "erreurs": [
+    "**Mover los ojos** para buscar los números: es el error n.º 1. Si tus ojos se pasean, el ejercicio ya no sirve. Tus ojos se quedan en la casilla del centro (la amarilla) y buscas los números **con el rabillo del ojo**.",
+    "**Querer ir demasiado rápido al principio.** Despacio con los ojos fijos es mucho mejor que rápido con los ojos moviéndose.",
+    "**Contener la respiración.** Respira con normalidad, por la nariz.",
+    "**Enfadarse cuando los ojos se escapan.** Es normal. Devuélvelos con suavidad al centro, sin regañarte."
+   ],
+   "avant": [
+    {
+     "dessin": "schulte-regard",
+     "legende": "El ojo se queda en la casilla amarilla del centro. Se ve el 1, luego el 2… **con el rabillo del ojo**, sin girar los ojos."
+    }
+   ],
+   "etapes": [
+    "Siéntate a unos 40 cm de la pantalla. Respira con calma.",
+    {
+     "t": "Toca «Empezar» y mira la **casilla amarilla del centro**. Tus ojos ya no se mueven.",
+     "x": "Al principio es raro: parece que no ves nada. Es normal, tu campo de visión se amplía con el entrenamiento, al cabo de unos días."
+    },
+    "Encuentra el **1** con el rabillo del ojo y tócalo. Luego el **2**, el **3**… hasta el último.",
+    {
+     "t": "**Al revés** (más difícil): elige «fin → 1» arriba. Empiezas por el número más alto (25) y bajas: 24, 23, 22… hasta el 1.",
+     "x": "Es el mismo ejercicio, pero contando hacia atrás. Tu cerebro tiene que hacer un pequeño esfuerzo extra, porque estamos acostumbrados a contar hacia arriba. Hazlo solo cuando tardes menos de 30 segundos en el sentido normal."
+    },
+    {
+     "t": "**Con letras** (variante): elige «A → Y». Buscas A, B, C… en el orden del abecedario.",
+     "x": "También entrena la velocidad de lectura. Hay 25 casillas, así que se va de la A a la Y."
+    },
+    "Haz 2 tablas. La app mezcla una **tabla nueva cada vez**, para que no te aprendas el sitio de los números. Tu mejor tiempo va a «Mi seguimiento»."
+   ],
+   "apres": [
+    {
+     "table": {
+      "head": [
+       "Tiempo (5 × 5)",
+       "Qué significa"
+      ],
+      "rows": [
+       [
+        "Más de 45 s",
+        "Principiante: normal al principio"
+       ],
+       [
+        "30 a 45 s",
+        "Correcto"
+       ],
+       [
+        "20 a 30 s",
+        "Bien"
+       ],
+       [
+        "Menos de 20 s",
+        "Muy bien: pasa a «fin → 1» o al 6 × 6"
+       ]
+      ]
+     }
+    },
+    {
+     "links": [
+      "yt-schulte-fr",
+      "yt-schulte"
+     ]
+    }
+   ],
+   "technique": "schulte"
+  },
+  "stroop": {
+   "intro": "Toca el color de la **tinta**, no la palabra escrita. Ejemplo: si ves la palabra ROJO escrita en azul, tocas «Azul».",
+   "etapes": [
+    "**Calentamiento**: XXXX de colores. Toca simplemente su color.",
+    "**Conflicto**: nombres de colores trampa. Toca el color de la tinta.",
+    "**Invertido** (más difícil): toca la palabra escrita, sin hacer caso del color.",
+    "Cada partida tiene 20 palabras. El coste Stroop = tiempo del conflicto menos tiempo del calentamiento: debe bajar con las semanas."
+   ],
+   "technique": "stroop"
+  },
+  "nback": {
+   "intro": "Aparecen letras una a una. Toca «¡Igual!» (o la barra espaciadora) cuando la letra sea la misma que la de hace **N** letras.",
+   "etapes": [
+    "Nivel 1: B, K, **K** → «¡Igual!» (la misma letra que justo antes).",
+    "Nivel 2: B, K, **B** → «¡Igual!» (la misma letra que hace 2 letras).",
+    "Si no es igual, no toques nada. Una partida dura más o menos 1 minuto.",
+    "Pasa al nivel siguiente después de 2 partidas seguidas sin fallos."
+   ],
+   "technique": "nback"
+  },
+  "mots": {
+   "intro": "La app saca una lista de palabras al azar. Memorízalas **en orden** con la cadena de imágenes o tu palacio de la memoria.",
+   "etapes": [
+    "Elige 10, 15 o 20 palabras y toca «Nueva lista». Tienes 30 segundos por palabra.",
+    "Para cada palabra, crea una imagen **exagerada, graciosa y en movimiento**, unida a la palabra siguiente (o colocada en un lugar de tu casa).",
+    "Toca «Ocultar y comprobar» y escribe las palabras en orden.",
+    "«Comprobar» te da tu puntuación (en verde: correcta y en su sitio)."
+   ],
+   "technique": "palais"
+  },
+  "chiffres": {
+   "intro": "Retén una serie de números cortándola en **bloques** que tengan sentido (una edad, un año, un código postal…).",
+   "etapes": [
+    "Elige la longitud. Tienes 2 segundos por cifra para mirar.",
+    "Córtala en bloques de 2: 47 15 83 → «47, la edad de mi tío; 15, mi número de camiseta; 83, el año de la casa de mis abuelos».",
+    "La serie desaparece, esperas 5 segundos y la escribes.",
+    "Versión difícil: marca «Al revés» y escríbela empezando por el final (entrena la memoria de trabajo)."
+   ],
+   "technique": "paquets"
+  },
+  "pointfixe": {
+   "intro": "Mira el punto negro. Cada vez que tu mente se vaya a otra parte, toca «Me he distraído» y vuelve al punto, sin enfadarte.",
+   "etapes": [
+    "Siéntate cómodo, con la espalda recta. Elige de 2 a 8 minutos.",
+    "Mira fijamente el punto. Respira con normalidad.",
+    "¿Un pensamiento te arrastra? Toca el botón y vuelve al punto.",
+    "El número de evasiones se guarda: debe bajar con las semanas."
+   ],
+   "technique": "pointfixe"
+  },
+  "bloc": {
+   "intro": "Un temporizador para trabajar **en una sola tarea**, con tu lista de aparcamiento para apuntar las ideas parásitas en lugar de seguirlas.",
+   "etapes": [
+    "Escribe tu objetivo concreto (no «estudiar», sino «hacer las 10 tarjetas del tema 3»).",
+    "Móvil en otra habitación, vaso de agua, frase clave.",
+    "Pon el temporizador. Los 10 primeros minutos suelen ser duros: es la fase de lucha, es normal.",
+    "¿Se te pasa una idea? Apúntala en la lista de aparcamiento y vuelve. Al final: pausa activa de 5 minutos."
+   ],
+   "technique": "bloc25"
+  },
+  "scan": {
+   "intro": "El ejercicio más sencillo para dormirse: **relajas tu cuerpo, una parte cada vez**, de los pies a la cabeza. La app te dice cuándo cambiar.",
+   "etapes": [
+    "Túmbate, cierra los ojos, pon la guía.",
+    "Piensa en la parte que aparece (los pies, las pantorrillas…) y dite: «**suelta**». Imagínala **pesada y caliente**.",
+    "¿Un pequeño sonido? Pasamos a la parte siguiente.",
+    "Si te duermes antes del final: ¡objetivo cumplido!"
+   ],
+   "technique": "scan"
+  },
+  "melange": {
+   "intro": "Toma esta palabra neutra. Para la 1.ª letra, imagina objetos que empiecen por esa letra, **uno a uno, de 5 a 10 segundos cada uno**, en color y con detalles.",
+   "etapes": [
+    "Para la B: un **balón** rojo que rebota… un **barco** de vela… una **bota** de agua…",
+    "Cuando no se te ocurra nada más, pasa a la letra siguiente.",
+    "Normalmente uno se duerme antes de terminar la palabra."
+   ],
+   "technique": "melange"
+  },
+  "endormi": {
+   "intro": "Cada mañana, apunta cuánto crees que tardaste en dormirte (¡sin haber mirado la hora por la noche!) y tu hora de levantarte.",
+   "technique": "lever-fixe"
+  },
+  "minuteur": {
+   "intro": "Un temporizador sencillo: elige una duración (hasta 2 horas), ponlo en marcha, páusalo o ponlo a cero cuando quieras.",
+   "technique": "bloc25"
+  },
+  "bruit": {
+   "intro": "Un **sonido de fondo regular** que tapa los ruidos de tu alrededor (vecinos, conversaciones, tráfico). La app lo fabrica ella misma: funciona incluso sin internet.",
+   "etapes": [
+    "**Ruido blanco**: un «shhhh» agudo, como una tele sin señal. Tapa bien las voces, pero a algunos les resulta molesto.",
+    "**Ruido rosa**: más suave, como la lluvia que cae. Mucha gente lo prefiere, también se usa para dormirse.",
+    "**Ruido marrón**: el más grave, como una cascada o un avión a lo lejos. Muy apreciado para concentrarse, sobre todo por quienes tienen dificultades para mantener la atención.",
+    "Prueba cada uno 2 o 3 días y quédate con el que **te** vaya bien. No funciona para todo el mundo: si prefieres el silencio, ¡quédate con el silencio!"
+   ],
+   "technique": "musique"
+  },
+  "rituel": {
+   "intro": "Te guío paso a paso, como un entrenador a tu lado. Haz cada paso y toca «Hecho». Dura unos **5 minutos**.",
+   "technique": "rituel"
+  }
+ },
+ "pages": {
+  "aide": {
+   "titre": "¿Cómo funciona la app?",
+   "texte": [
+    {
+     "h": "En 3 frases"
+    },
+    {
+     "steps": [
+      "Abre la app y toca el gran botón amarillo **«¿Qué hago hoy?»**.",
+      "Haz lo que puedas de la lista y **márcalo** sobre la marcha (toca «Abrir» para ver las explicaciones).",
+      "Por la noche, toca **«He terminado mi día»**: mañana la lista siguiente estará lista."
+     ]
+    },
+    {
+     "h": "Los botones de abajo de la pantalla"
+    },
+    {
+     "ul": [
+      "🏠 **Inicio**: las 6 puertas (Cerebro y Flow, Respirar, Sueño, Comer con calma, Moverse, La mente).",
+      "📅 **Hoy**: tu lista del día.",
+      "🃏 **Tarjetas**: repasar como con Anki y crear tus propias tarjetas.",
+      "📈 **Mi seguimiento**: tu peso, tu IMC, tus puntuaciones y tu copia de seguridad.",
+      "☰ **Más**: los enlaces, la instalación, los ajustes."
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes"
+    },
+    {
+     "note": "Sí: el programa nunca se salta un día. Sigues donde lo dejaste.",
+     "titre": "Me he saltado un día, ¿es grave?"
+    },
+    {
+     "note": "No. Todo se queda en tu dispositivo. Acuérdate de descargar tu copia de seguridad (Mi seguimiento → Copia de seguridad) de vez en cuando.",
+     "titre": "¿Mis datos se envían a Internet?"
+    },
+    {
+     "note": "Sí, una vez instalada, la app funciona sin conexión. Solo los enlaces a webs y vídeos necesitan Internet.",
+     "titre": "¿Funciona sin Internet?"
+    },
+    {
+     "note": "Toca 🌙 arriba a la derecha (o Más → Ajustes).",
+     "titre": "¿La pantalla es demasiado clara por la noche?"
+    }
+   ]
+  },
+  "installer": {
+   "titre": "Instalar la app",
+   "texte": [
+    "La app se instala **gratis** desde el navegador, sin pasar por una tienda de apps. Después tiene su icono y funciona **sin conexión**.",
+    {
+     "h3": "📱 Android (Chrome)"
+    },
+    {
+     "steps": [
+      "Abre la app en Chrome.",
+      "Toca los **3 puntitos** de arriba a la derecha.",
+      "Toca **«Añadir a pantalla de inicio»** o **«Instalar aplicación»**."
+     ]
+    },
+    {
+     "h3": "🍏 iPhone o iPad (Safari)"
+    },
+    {
+     "steps": [
+      "Abre la app en **Safari** (no en otro navegador).",
+      "Toca el botón **Compartir** (el cuadrado con una flecha hacia arriba).",
+      "Baja y toca **«Añadir a pantalla de inicio»**, luego «Añadir»."
+     ]
+    },
+    {
+     "h3": "💻 Ordenador (Chrome o Edge)"
+    },
+    {
+     "steps": [
+      "Abre la app en Chrome o Edge.",
+      "Haz clic en el pequeño icono **«Instalar»** a la derecha de la barra de direcciones (una pantalla con una flecha).",
+      "Confirma: la app se abre en su propia ventana."
+     ]
+    }
+   ]
+  },
+  "apropos": {
+   "titre": "Acerca de",
+   "texte": [
+    {
+     "h3": "Flow Vitalité: Cerebro y Concentración"
+    },
+    "Versión {version}. App **gratuita, sin publicidad y sin cuenta**, creada por **JPdev34**.",
+    {
+     "warn": [
+      "Esta app da **consejos generales** de bienestar, nutrición y actividad física. **No sustituye** a un médico, a un dietista-nutricionista ni a un psicólogo.",
+      "Si tienes una enfermedad (diabetes, gota, celiaquía, problemas de corazón…), un tratamiento, estás embarazada o tienes menos de 18 años: pide consejo a un profesional antes de cambiar tu alimentación o de hacer un esfuerzo intenso.",
+      "Urgencias: llama al **112** (España y toda Europa) o al **911** (México y gran parte de América). Pensamientos suicidas: en España, el **024** (gratuito, 24 h); en México, la **Línea de la Vida 800 911 2000**; en Francia, el **3114**."
+     ],
+     "titre": "Aviso de salud"
+    },
+    {
+     "h3": "🔒 Privacidad"
+    },
+    "No se recoge ningún dato personal. Tus puntuaciones, tu peso y tus tarjetas se quedan en el navegador de tu dispositivo. La app no contiene rastreadores ni publicidad.",
+    {
+     "h3": "☕ Apoyar"
+    },
+    "La app seguirá siendo gratuita. Donativos posibles (mayores de edad): [ko-fi.com/jpdev34]({dons})",
+    {
+     "h3": "Las otras apps gratuitas de JPdev34"
+    },
+    "[Todas las apps en la web de JPdev34]({site})",
+    {
+     "h3": "Contacto"
+    },
+    "JPdev34 · {contact}",
+    "Fuentes: Caveat, Patrick Hand, Lexend (licencia SIL Open Font). Dibujos: hechos para la app.",
+    "© JPdev34. Todos los derechos reservados."
+   ]
+  }
+ },
+ "rappels": [
+  "Lo que da frutos es **tu voluntad**. No la suerte ni la genética: los pequeños esfuerzos repetidos, aunque todavía no veas nada.",
+  "Los resultados llegan **con retraso**. Hoy plantamos una semilla, la flor sale dentro de unas semanas. Sigue regando.",
+  "No hace falta estar motivado para empezar. **Empieza, y la motivación llega por el camino.**",
+  "Un día fallido no borra nada. **No falles nunca dos veces seguidas**: es la única regla.",
+  "Tu cerebro cambia con cada repetición, aunque no lo notes. **Cada sesión cuenta.**",
+  "Compárate con **tu yo de ayer**, nunca con los demás. En las redes solo se ven escaparates.",
+  "5 minutos es mejor que cero. **Los pasos pequeños, cada día, ganan a los grandes esfuerzos de vez en cuando.**",
+  "Cuando cuesta, es que tu cerebro está aprendiendo. **La dificultad es el entrenamiento.**",
+  "Ya has hecho cosas difíciles en tu vida. **Puedes volver a hacer esta, un pequeño paso cada vez.**",
+  "Nadie te va a regalar tu éxito: **lo construyes tú**, un hábito tras otro.",
+  "Los campeones no son los que nunca se caen. **Son los que se levantan una vez más.**",
+  "¿Sin resultados esta semana? Mira lo que has **hecho**, no solo la báscula o el cronómetro. Lo demás llegará.",
+  "La meseta es normal: el cuerpo y el cerebro consolidan. **Justo ahí es donde no hay que rendirse.**",
+  "Felicítate por el esfuerzo, no solo por el resultado. **El esfuerzo lo controlas tú.**",
+  "Dentro de 3 meses, le darás las gracias a la persona que no abandonó hoy. **Esa persona eres tú.**",
+  "Para los más jóvenes también: **lo que repites es en lo que te conviertes.** Un poco cada día, y un día estarás orgulloso de ti."
+ ],
+ "etudes": {
+  "intro": [
+   "¿Estás en el **instituto**, en la **universidad**, en un **curso**, cambiando de profesión, preparando unas **oposiciones**, un **examen**, el **teórico del carné** o una **certificación**? Esta app está hecha para ti.",
+   "Tener éxito no es solo trabajar más. Es **concentrarse, recordar, dormir, gestionar el estrés y mantener la energía**. Todo eso está aquí, en una sola app, **gratuita, sin anuncios, sin cuenta**, y que funciona **sin internet**."
+  ],
+  "pour_qui": [
+   "🎒 Estudiantes de instituto: selectividad, exámenes, controles",
+   "🎓 Universitarios: parciales, TFG, oposiciones",
+   "🛠️ Adultos en formación o cambiando de profesión",
+   "📜 Certificaciones, exámenes profesionales, carné de conducir",
+   "🌍 Aprender un idioma",
+   "💼 Todos los que necesitan aprender rápido y bien"
+  ],
+  "problemes": {
+   "head": [
+    "Tu problema",
+    "Lo que te da la app"
+   ],
+   "rows": [
+    [
+     "No consigo concentrarme",
+     "[El bloque de 25 y luego 50 min](#technique/bloc25), [el punto fijo](#outil/pointfixe), [el aparcamiento de ideas](#technique/parking)"
+    ],
+    [
+     "Olvido lo que estudio",
+     "[Las tarjetas de repaso](#fiches) con repetición espaciada, [el palacio de la memoria](#technique/palais)"
+    ],
+    [
+     "Leo sin retener nada",
+     "[La lectura activa](#technique/lecture-active), [el método Feynman](#technique/feynman)"
+    ],
+    [
+     "Lo dejo todo para mañana",
+     "[La regla de los 2 minutos](#technique/deux-minutes), [los planes si… entonces](#technique/si-alors)"
+    ],
+    [
+     "Me estreso antes del examen",
+     "[Respirar](#respirer): el suspiro, la coherencia cardiaca, la vuelta a la calma"
+    ],
+    [
+     "Duermo mal",
+     "[El protocolo de la noche](#sommeil), [el ruido marrón](#outil/bruit)"
+    ],
+    [
+     "Bajón por la tarde",
+     "[La microsiesta](#technique/micro-sieste), [los tentempiés inteligentes](#recettes), [la cafeína bien usada](#technique/cafeine)"
+    ],
+    [
+     "Poco presupuesto",
+     "Recetas sencillas y baratas, [listas de la compra](#menus) ya hechas"
+    ]
+   ]
+  },
+  "plan": [
+   {
+    "h3": "📅 Un mes antes"
+   },
+   {
+    "ul": [
+     "Haz tus **tarjetas** en la app y repasa un poco **cada día** (la repetición espaciada hace el trabajo).",
+     "**Ponte a prueba** en lugar de releer: es el método más eficaz que se conoce.",
+     "Trabaja en **bloques de 25 a 50 min**, con el móvil en otra habitación."
+    ]
+   },
+   {
+    "h3": "📅 La última semana"
+   },
+   {
+    "ul": [
+     "**Exámenes de años anteriores** o ejercicios en condiciones reales.",
+     "Mantén tu **sueño** regular: es por la noche cuando el cerebro ordena lo que has aprendido.",
+     "Muévete 20 min al día: ayuda a la memoria y al estrés."
+    ]
+   },
+   {
+    "h3": "🌙 La víspera"
+   },
+   {
+    "ul": [
+     "Nada de pasar la noche en vela: hace perder más de lo que hace ganar.",
+     "Un repaso ligero y luego el **protocolo de la noche**.",
+     "Prepara tus cosas para no tener que buscar nada por la mañana."
+    ]
+   },
+   {
+    "h3": "☀️ El gran día"
+   },
+   {
+    "ul": [
+     "Un desayuno normal, agua, sin pasarse con el café.",
+     "Justo antes: **3 suspiros** (2 inspiraciones por la nariz, una espiración larga).",
+     "¿Atascado en una pregunta? Pásala, respira y vuelve después."
+    ]
+   }
+  ],
+  "fin": "Gratuita, sin anuncios, sin cuenta, sin conexión. Si te ayuda, **compártela** con tus compañeros: es lo que la mantiene viva."
+ },
+ "pays_liste": [
+  "Francia",
+  "España",
+  "Italia",
+  "Portugal",
+  "Grecia",
+  "Marruecos",
+  "Argelia",
+  "Túnez",
+  "Líbano",
+  "Turquía",
+  "Senegal",
+  "Costa de Marfil",
+  "Camerún",
+  "Antillas francesas",
+  "Reunión",
+  "India",
+  "China",
+  "Japón",
+  "Corea",
+  "Vietnam",
+  "Tailandia",
+  "México",
+  "Brasil",
+  "Perú",
+  "Estados Unidos",
+  "Reino Unido",
+  "Alemania",
+  "Bélgica",
+  "Suiza",
+  "Polonia",
+  "Rusia",
+  "Mundo",
+  "Argentina",
+  "Colombia",
+  "Chile",
+  "Venezuela",
+  "Cuba",
+  "Ecuador",
+  "Bolivia",
+  "Uruguay"
+ ]
+}

@@ -1,0 +1,2121 @@
+{
+  "intro": [
+    "En **12 semaines et 60 séances de 30 minutes** (2 phases de 30), tu entraînes ta concentration, ta mémoire, ton sommeil et ton cerveau, du plus simple au plus avancé. On construit d'abord les bases (attention, respiration, sommeil), puis la mémoire, puis le Flow. On accélère ensuite, et les deux dernières semaines rendent tout ça automatique.",
+    {
+      "note": "5 séances par semaine, du lundi au vendredi. Tu as de l'énergie ? Tu peux enchaîner 2 jours dans la même journée (10 min de pause et un booster entre les deux). Tu rates un jour ? Tu le rattrapes le week-end ou tu le décales : on ne saute jamais un jour, on le repousse.",
+      "titre": "Le rythme"
+    },
+    "En dehors des 30 minutes, chaque jour : le **défi cerveau** (5 min), **15 min de sport**, une **respiration**, et le **protocole du soir**. Le bouton « Que faire aujourd'hui ? » te prépare tout ça."
+  ],
+  "seance": [
+    [
+      "Rituel + booster",
+      "3 min",
+      "Téléphone dans une autre pièce, verre d'eau, phrase clé, 20 jumping jacks, 10 squats, 10 rotations des bras"
+    ],
+    [
+      "Exercice flash",
+      "4 min",
+      "Soupir physiologique, puis l'exercice d'échauffement du jour"
+    ],
+    [
+      "Focus profond",
+      "19 min",
+      "4 min de théorie, 15 min de pratique sur le thème du jour"
+    ],
+    [
+      "Ancrage",
+      "4 min",
+      "Rappel à l'aveugle : tu réécris de mémoire ce que tu viens d'apprendre"
+    ]
+  ],
+  "rituel": [
+    {
+      "steps": [
+        {
+          "t": "Mets ton **téléphone en mode avion dans une autre pièce**.",
+          "x": "Pas sur la table, pas dans la poche : même éteint, le voir suffit à attirer une partie de ton attention."
+        },
+        {
+          "t": "Prends un **verre d'eau** et garde-le à côté de toi.",
+          "x": "Un cerveau qui manque d'eau, même un peu, se concentre moins bien."
+        },
+        {
+          "t": "Lance un **minuteur de 30 minutes**.",
+          "x": "Tu sais quand ça s'arrête : c'est plus facile de rester concentré jusqu'au bout.",
+          "outil": "minuteur"
+        },
+        {
+          "t": "Dis ta **phrase clé** : « **Ports ouverts, je me connecte.** »",
+          "x": "Toujours la même phrase, au même moment. Au bout de 2 à 3 semaines, elle suffit à mettre ton cerveau en mode travail."
+        },
+        {
+          "t": "**20 jumping jacks** (ou 20 montées de genoux si tes genoux sont fragiles).",
+          "exo": "jumping-jacks",
+          "x": "Sauts sur place : tu écartes les jambes et tu montes les bras au-dessus de la tête, puis tu reviens pieds joints, bras le long du corps."
+        },
+        {
+          "t": "**10 squats** (ou 10 levers de chaise).",
+          "exo": "squat",
+          "x": "Comme si tu allais t'asseoir sur une chaise derrière toi : fesses en arrière, dos droit, puis tu remontes."
+        },
+        {
+          "t": "**10 rotations des bras** dans chaque sens.",
+          "exo": "rotations-bras",
+          "x": "Bras tendus sur les côtés, fais des petits cercles, puis des grands."
+        },
+        {
+          "t": "Fais **3 soupirs** : deux inspirations par le nez, une longue expiration par la bouche.",
+          "respi": "soupir",
+          "x": "Inspire par le nez, ajoute une 2e petite inspiration pour remplir à fond, puis souffle très lentement par la bouche."
+        }
+      ]
+    },
+    {
+      "tool": "rituel",
+      "label": "Je fais le rituel guidé avec l'appli"
+    }
+  ],
+  "defi": [
+    "Semaine 1 : un petit changement par jour (dents avec l'autre main, autre chemin) + 5 min de jonglerie à 1 balle",
+    "Semaine 2 : écrire une phrase de la main non dominante + jonglerie à 2 balles",
+    "Semaine 3 : dessiner un cercle et un carré en même temps + premiers essais à 3 balles",
+    "Semaine 4 : 3 balles, compte tes lancers réussis + un nouveau chemin",
+    "Semaine 5 : jonglerie 3 balles 5 min après le cardio + un défi de niveau 2 au choix",
+    "Semaine 6 : choisis ton projet long (instrument, langue, danse, dessin…) et fais tes 15 premières minutes"
+  ],
+  "semaines": [
+    {
+      "n": 1,
+      "titre": "Allumer l'attention",
+      "objectif": "Connaître les 7 exercices cérébraux de base et le protocole du soir.",
+      "sport": "Débutant : 30 s vite / 1 min 30 lent",
+      "alimentation": "L'eau et le petit-déjeuner",
+      "sommeil": "Lever fixe 7 j/7",
+      "phase": 1
+    },
+    {
+      "n": 2,
+      "titre": "La mémoire",
+      "objectif": "Retenir 20 éléments dans l'ordre et réviser avec la répétition espacée.",
+      "sport": "Débutant + 1 séance de renforcement",
+      "alimentation": "Les oméga-3 pas chers",
+      "sommeil": "La chambre idéale",
+      "phase": 1
+    },
+    {
+      "n": 3,
+      "titre": "Le Flow",
+      "objectif": "Tenir 25 min sans interruption sur une seule tâche.",
+      "sport": "Normal : 1 min / 1 min",
+      "alimentation": "La caféine bien utilisée",
+      "sommeil": "La lumière",
+      "phase": 1
+    },
+    {
+      "n": 4,
+      "titre": "Vitesse et mémoire de travail",
+      "objectif": "Battre tes scores de Schulte et de N-back de la semaine 1.",
+      "sport": "Normal + 2 renforcements",
+      "alimentation": "Les en-cas qui ne font pas chuter l'attention",
+      "sommeil": "Le soir du corps",
+      "phase": 1
+    },
+    {
+      "n": 5,
+      "titre": "Automatiser",
+      "objectif": "Une routine complète qui démarre toute seule.",
+      "sport": "Normal + jonglerie 3 balles",
+      "alimentation": "Le dîner et le sommeil",
+      "sommeil": "Les réveils la nuit",
+      "phase": 1
+    },
+    {
+      "n": 6,
+      "titre": "Consolider",
+      "objectif": "Ta routine personnelle définitive et ton plan d'entretien.",
+      "sport": "Maintien + test",
+      "alimentation": "Ton menu type de la semaine",
+      "sommeil": "Ton protocole définitif",
+      "phase": 1
+    },
+    {
+      "n": 7,
+      "phase": 2,
+      "titre": "Apprendre plus vite",
+      "objectif": "Lire, comprendre et retenir un texte en une seule lecture active.",
+      "sport": "Normal + 2 renforcements",
+      "alimentation": "Le petit-déjeuner qui tient jusqu'à midi",
+      "sommeil": "Le coucher à heure fixe"
+    },
+    {
+      "n": 8,
+      "phase": 2,
+      "titre": "Mémoire avancée",
+      "objectif": "Retenir 40 éléments, des noms, des visages et des nombres longs.",
+      "sport": "Intermédiaire : 1 min vite / 1 min lent",
+      "alimentation": "Manger pour le cerveau, sans compléments",
+      "sommeil": "La sieste de 20 min"
+    },
+    {
+      "n": 9,
+      "phase": 2,
+      "titre": "Le Flow au travail",
+      "objectif": "Tenir 2 blocs de 50 min de travail profond par jour.",
+      "sport": "Intermédiaire + 2 renforcements",
+      "alimentation": "Les repas qui évitent le coup de barre",
+      "sommeil": "Écrans : le couvre-feu digital"
+    },
+    {
+      "n": 10,
+      "phase": 2,
+      "titre": "Le corps au service du cerveau",
+      "objectif": "Bouger, respirer et récupérer pour mieux penser.",
+      "sport": "Intermédiaire + coordination",
+      "alimentation": "Bien s'hydrater toute la journée",
+      "sommeil": "Se réveiller en forme"
+    },
+    {
+      "n": 11,
+      "phase": 2,
+      "titre": "Le mental et les émotions",
+      "objectif": "Garder ta concentration quand le stress ou les idées noires arrivent.",
+      "sport": "Intermédiaire + marche en nature",
+      "alimentation": "Manger ses émotions : le repérer",
+      "sommeil": "Calmer les pensées du soir"
+    },
+    {
+      "n": 12,
+      "phase": 2,
+      "titre": "Ton système pour la vie",
+      "objectif": "Une routine solide qui tient sans effort, et ton plan à long terme.",
+      "sport": "Maintien + test",
+      "alimentation": "Ton menu type à vie",
+      "sommeil": "Ton protocole du soir définitif"
+    }
+  ],
+  "jours": [
+    {
+      "n": 1,
+      "semaine": 1,
+      "titre": "Le cerveau en éveil",
+      "flash": {
+        "titre": "Table de Schulte 5 × 5",
+        "texte": [
+          "Ton premier temps, c'est ta référence : plus de 45 secondes au début, c'est normal."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "Le Flow et ses 4 conditions",
+        "theorie": [
+          "Le Flow, c'est l'état où tu es tellement absorbé que tu oublies le temps. Il apparaît quand 4 conditions sont réunies : **D**ifficulté juste, **É**loigner les distractions, **F**ixer un but, **I**nformation immédiate (DÉFI).",
+          "Aujourd'hui, tu découvres 3 exercices de base : le point fixe (garder l'attention), la mémoire en chaîne (retenir avec des images) et les chiffres en paquets (dépasser les limites de la mémoire de travail)."
+        ],
+        "pratique": [
+          "**Point fixe, 4 min** : chaque évasion = un appui sur le bouton.",
+          "**Mémoire en chaîne, 15 mots** : relie chaque mot au suivant par une image bizarre.",
+          "**Chiffres en paquets** : 3 séries de 6 chiffres."
+        ],
+        "outil": "pointfixe"
+      },
+      "ancrage": "Réécris les 15 mots dans l'ordre, sur une feuille, sans regarder.",
+      "plus": [
+        "Ce soir : le **protocole du soir complet** (porte Sommeil).",
+        {
+          "tool": "mots",
+          "label": "Mémoire en chaîne (15 mots)"
+        },
+        {
+          "tool": "chiffres",
+          "label": "Chiffres en paquets"
+        }
+      ],
+      "approfondir": [
+        "Le mot « flow » a été choisi par le psychologue Mihaly Csikszentmihalyi parce que les personnes interrogées (alpinistes, chirurgiens, musiciens, joueurs d'échecs) décrivaient toutes la même sensation : être porté par un courant.",
+        "Dans le Flow, une partie du cortex préfrontal (celle qui se juge et s'inquiète) se met en veille : c'est pour ça qu'on oublie le temps et le regard des autres."
+      ],
+      "liens": [
+        "ted-flow"
+      ]
+    },
+    {
+      "n": 2,
+      "semaine": 1,
+      "titre": "Freiner et ranger",
+      "flash": {
+        "titre": "Texte multicolore (effet Stroop)",
+        "texte": [
+          "Touche la couleur de l'encre, pas le mot. Fais l'échauffement puis le conflit."
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Le palais de mémoire",
+        "theorie": [
+          "Ton cerveau retient très bien les **lieux** et les **images**, mal les listes abstraites. Le palais de mémoire utilise ça : on « pose » chaque chose à retenir dans un endroit d'un trajet connu.",
+          "Choisis ta maison : 10 endroits dans l'ordre, de la porte d'entrée à ta chambre."
+        ],
+        "pratique": [
+          "Écris tes 10 endroits dans l'ordre.",
+          "Prends 10 mots (exercice Mémoire des mots) et pose chaque mot dans un endroit avec une scène exagérée.",
+          "Cache la liste et refais le trajet dans ta tête pour retrouver les mots."
+        ],
+        "outil": "mots"
+      },
+      "ancrage": "Refais le trajet dans ta tête, sans la liste, puis à l'envers (de la chambre à la porte).",
+      "plus": [
+        "Soir : fixe ton **heure de lever**, la même 7 jours sur 7."
+      ]
+    },
+    {
+      "n": 3,
+      "semaine": 1,
+      "titre": "Voir autrement",
+      "flash": {
+        "titre": "Les yeux bandés",
+        "texte": [
+          "Demande à quelqu'un (ou prépare toi-même dans un sac) 5 objets. Yeux fermés, reconnais-les au toucher en décrivant leur forme, leur matière, leur poids."
+        ]
+      },
+      "focus": {
+        "titre": "La visualisation précise",
+        "theorie": [
+          "Bien visualiser, c'est la base de toutes les techniques de mémoire. Comme un muscle, ça s'entraîne : plus tu observes de détails, plus tes images mentales deviennent nettes."
+        ],
+        "pratique": [
+          "Choisis un objet du quotidien (une tasse, une clé).",
+          "Observe-le 1 minute : forme, couleurs, défauts, reflets.",
+          "Ferme les yeux et revois-le en détail 1 minute.",
+          "Dessine-le les yeux fermés, puis compare.",
+          "Recommence avec un objet plus compliqué."
+        ]
+      },
+      "ancrage": "Décris l'objet par écrit, avec le plus de détails possible, sans le regarder.",
+      "plus": [
+        "Soir : scan du corps **version longue** (10 min)."
+      ]
+    },
+    {
+      "n": 4,
+      "semaine": 1,
+      "titre": "Deux mains et la vague",
+      "flash": {
+        "titre": "Coordination des mains",
+        "texte": [
+          "Une main tapote la tête, l'autre frotte le ventre en rond. Puis on inverse. 2 minutes."
+        ]
+      },
+      "focus": {
+        "titre": "Surfer l'envie de distraction",
+        "theorie": [
+          "Une envie de décrocher, c'est une **vague** : elle monte, culmine, puis retombe, souvent en moins d'une minute. Si tu n'y obéis pas et que tu ne luttes pas non plus, elle passe. Et la suivante sera plus faible."
+        ],
+        "pratique": [
+          "Choisis une vraie tâche (ranger un papier, lire, écrire).",
+          "15 minutes, minuteur lancé.",
+          "Chaque envie de décrocher : un trait sur une feuille, sans y céder.",
+          "Observe l'envie monter puis redescendre."
+        ],
+        "outil": "bloc"
+      },
+      "ancrage": "Note ce qui t'a le plus distrait et pourquoi.",
+      "plus": [
+        "Défi cerveau : passe à **2 balles** en jonglerie."
+      ]
+    },
+    {
+      "n": 5,
+      "semaine": 1,
+      "titre": "La mémoire de travail",
+      "flash": {
+        "titre": "Mémoire des chiffres",
+        "texte": [
+          "Fais le test des chiffres de l'appli (ou « Number Memory » sur Human Benchmark)."
+        ],
+        "outil": "chiffres"
+      },
+      "focus": {
+        "titre": "Le N-back niveau 1",
+        "theorie": [
+          "La mémoire de travail, c'est la « mémoire vive » du cerveau : ce que tu gardes en tête quelques secondes pour réfléchir (un numéro, une consigne). Elle est petite : environ 4 éléments. Le N-back l'oblige à garder, comparer et mettre à jour en continu."
+        ],
+        "pratique": [
+          "3 parties de N-back niveau 1.",
+          "Note tes « pareil » trouvés et tes fausses alertes.",
+          "Puis le **bilan de la semaine** : les 6 tests du vendredi."
+        ],
+        "outil": "nback"
+      },
+      "ancrage": "Explique le N-back en 3 phrases, comme à un ami.",
+      "plus": [
+        "**Bilan de la semaine 1** : fais les tests du vendredi (voir « Le programme »)."
+      ],
+      "liens": [
+        "humanbenchmark"
+      ]
+    },
+    {
+      "n": 6,
+      "semaine": 2,
+      "titre": "Ne plus oublier",
+      "flash": {
+        "titre": "Schulte 5 × 5, de 25 à 1",
+        "texte": [
+          "Même règle, yeux au centre, mais à l'envers."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "La courbe de l'oubli et la répétition espacée",
+        "theorie": [
+          "Sans révision, on oublie environ la moitié d'une leçon en une journée. Chaque révision au bon moment ralentit l'oubli : 1 jour, 3 jours, 7 jours, 2 semaines, 1 mois. C'est la **répétition espacée**, la méthode la plus efficace pour apprendre."
+        ],
+        "pratique": [
+          "Va dans l'onglet **Fiches** et fais une révision.",
+          "Crée tes 10 premières fiches à toi (sur ce que tu as appris cette semaine).",
+          "Option : installe Anki et importe tes fiches (pas à pas dans l'onglet Fiches)."
+        ]
+      },
+      "ancrage": "Revois tes nouvelles fiches sans aide.",
+      "plus": [
+        "Alimentation : les **oméga-3 pas chers** (porte Manger en douceur, « Manger pour le cerveau »)."
+      ],
+      "liens": [
+        "anki"
+      ]
+    },
+    {
+      "n": 7,
+      "semaine": 2,
+      "titre": "Le palais avancé",
+      "flash": {
+        "titre": "Stroop chronométré",
+        "texte": [
+          "Échauffement puis conflit : note ton coût Stroop."
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Le palais de mémoire avancé",
+        "theorie": [
+          "Pour retenir plus, on pose **2 objets par endroit**, en les faisant interagir dans la même scène. 10 endroits = 20 objets."
+        ],
+        "pratique": [
+          "Exercice Mémoire des mots, 20 mots.",
+          "2 mots par endroit, dans une scène exagérée.",
+          "Cache, puis restitue."
+        ],
+        "outil": "mots"
+      },
+      "ancrage": "Restitue les 20 mots dans l'ordre, puis à l'envers.",
+      "plus": [
+        "Sport : ta **1re séance de renforcement** (10 min, porte Bouger)."
+      ]
+    },
+    {
+      "n": 8,
+      "semaine": 2,
+      "titre": "Les chiffres en images",
+      "flash": {
+        "titre": "Point fixe",
+        "texte": [
+          "Objectif : moins d'évasions que le jour 1."
+        ],
+        "outil": "pointfixe"
+      },
+      "focus": {
+        "titre": "Les chiffres en images",
+        "theorie": [
+          "Chaque chiffre devient un objet qui lui ressemble : 0 = ballon, 1 = bougie, 2 = cygne, 3 = cœur couché, 4 = voilier, 5 = crochet, 6 = cerise, 7 = boomerang, 8 = bonhomme de neige, 9 = ballon de baudruche avec sa ficelle. Un numéro devient une petite histoire."
+        ],
+        "pratique": [
+          "Apprends la liste des 10 images (fais-en des fiches).",
+          "Transforme un numéro de 10 chiffres en histoire.",
+          "Teste-toi le soir."
+        ]
+      },
+      "ancrage": "Réécris le numéro de mémoire.",
+      "plus": [
+        "Défi cerveau : dessine ta chambre de mémoire de tête."
+      ],
+      "approfondir": [
+        "Les champions utilisent le « système majeur » : chaque chiffre devient un son (1 = t, 2 = n, 3 = m…) et on forme des mots. C'est plus long à apprendre, mais permet de retenir des centaines de chiffres."
+      ]
+    },
+    {
+      "n": 9,
+      "semaine": 2,
+      "titre": "Deux mains, tête claire",
+      "flash": {
+        "titre": "Coordination des mains",
+        "texte": [
+          "Dessine un cercle avec une main et un carré avec l'autre, en même temps."
+        ]
+      },
+      "focus": {
+        "titre": "La technique de Feynman",
+        "theorie": [
+          "Si tu ne peux pas expliquer un sujet simplement, c'est que tu ne l'as pas encore compris. Expliquer comme à un enfant de 10 ans révèle tes trous."
+        ],
+        "pratique": [
+          "Choisis un sujet que tu crois connaître.",
+          "Explique-le par écrit, avec des mots simples et un exemple.",
+          "Souligne les endroits où tu bloques.",
+          "Retourne apprendre ces points, puis réécris plus simplement."
+        ]
+      },
+      "ancrage": "Repère les trous dans ton explication et note-les.",
+      "plus": [
+        "Soir : teste le **bruit brun** 3 soirs, puis 3 soirs sans."
+      ]
+    },
+    {
+      "n": 10,
+      "semaine": 2,
+      "titre": "La carte mentale",
+      "flash": {
+        "titre": "N-back niveau 1, plus rapide",
+        "texte": [
+          "Concentre-toi pour ne faire aucune fausse alerte."
+        ],
+        "outil": "nback"
+      },
+      "focus": {
+        "titre": "La carte mentale",
+        "theorie": [
+          "Une carte mentale résume un sujet sur une seule page : le sujet au centre, des branches de couleur, un mot-clé par branche, des dessins. Elle montre les liens entre les idées."
+        ],
+        "pratique": [
+          "Fais une carte de tout ce que tu as appris depuis le jour 1.",
+          "Une branche par semaine, une couleur par branche.",
+          "Ajoute un petit dessin par technique."
+        ]
+      },
+      "ancrage": "Refais la carte de mémoire.",
+      "plus": [
+        "**Bilan de la semaine 2** : les 6 tests du vendredi."
+      ]
+    },
+    {
+      "n": 11,
+      "semaine": 3,
+      "titre": "Ton heure de pic",
+      "flash": {
+        "titre": "Schulte 6 × 6",
+        "texte": [
+          "36 cases : c'est ton nouveau temps de référence."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "Le chronotype",
+        "theorie": [
+          "Chacun a son horloge : certains sont au top le matin, d'autres en fin de journée. Faire les tâches difficiles pendant ton pic d'énergie demande beaucoup moins d'effort."
+        ],
+        "pratique": [
+          "Pendant 3 jours, note ton énergie de 1 à 5 toutes les 2 heures (dans « Ce qui a marché » ou sur papier).",
+          "Repère tes 2 meilleurs créneaux."
+        ]
+      },
+      "ancrage": "Dis de mémoire tes 2 meilleurs créneaux de la journée.",
+      "plus": [
+        "Sport : passe en mode **Normal** (1 min vite / 1 min lent)."
+      ]
+    },
+    {
+      "n": 12,
+      "semaine": 3,
+      "titre": "La mono-tâche",
+      "flash": {
+        "titre": "Soupir physiologique, 5 min",
+        "texte": [
+          "5 minutes complètes, guidées."
+        ],
+        "respi": "soupir"
+      },
+      "focus": {
+        "titre": "La mono-tâche et la liste parking",
+        "theorie": [
+          "Le multitâche n'existe pas : le cerveau saute d'une tâche à l'autre, et chaque saut coûte du temps et de l'énergie. La liste parking permet de garer les idées parasites au lieu de les suivre."
+        ],
+        "pratique": [
+          "20 minutes sur une seule tâche, avec le minuteur Bloc Flow.",
+          "Chaque idée parasite : notée dans la liste parking.",
+          "Ne la traite pas : reviens à ta tâche."
+        ],
+        "outil": "bloc"
+      },
+      "ancrage": "Relis la liste parking : qu'est-ce qui pouvait attendre ?",
+      "plus": [
+        "Alimentation : 1 café ou thé vert le matin, **rien après 14 h**."
+      ]
+    },
+    {
+      "n": 13,
+      "semaine": 3,
+      "titre": "La méditation d'attention",
+      "flash": {
+        "titre": "Respiration comptée",
+        "texte": [
+          "Compte tes expirations de 1 à 10, recommence à 1 si tu perds le fil."
+        ],
+        "respi": "comptee"
+      },
+      "focus": {
+        "titre": "La méditation d'attention focalisée",
+        "theorie": [
+          "Méditer, ce n'est pas « faire le vide ». C'est remarquer que l'esprit est parti, et le ramener. Encore et encore. Chaque retour est une répétition, comme en musculation."
+        ],
+        "pratique": [
+          "10 minutes assis, attention sur la respiration.",
+          "Note combien de fois tu as dû repartir à 1."
+        ]
+      },
+      "ancrage": "Écris ce que tu as ressenti pendant les moments difficiles.",
+      "plus": [
+        "Défi cerveau : **jonglerie à 3 balles**, premiers essais."
+      ],
+      "liens": [
+        "petitbambou"
+      ]
+    },
+    {
+      "n": 14,
+      "semaine": 3,
+      "titre": "L'ancre du Flow",
+      "flash": {
+        "titre": "Stroop inversé",
+        "texte": [
+          "Cette fois, lis le mot et ignore la couleur."
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "L'ancre du Flow",
+        "theorie": [
+          "Le cerveau associe les lieux, les sons et les gestes à des états. Si tu utilises toujours le même déclencheur (la même musique, la même boisson, le même coin) uniquement pour te concentrer, il finit par lancer la concentration tout seul."
+        ],
+        "pratique": [
+          "Choisis ton déclencheur.",
+          "Écris ton rituel complet dans l'ordre : déclencheur, eau, téléphone, phrase clé, booster, respiration.",
+          "Fais-le, puis 10 minutes de travail."
+        ]
+      },
+      "ancrage": "Récite ton rituel complet dans l'ordre.",
+      "plus": [
+        "Soir : **douche tiède** 1 h avant le coucher."
+      ]
+    },
+    {
+      "n": 15,
+      "semaine": 3,
+      "titre": "Le bloc de 25 minutes",
+      "flash": {
+        "titre": "N-back niveau 2",
+        "texte": [
+          "Compare avec la lettre d'il y a 2 lettres."
+        ],
+        "outil": "nback"
+      },
+      "focus": {
+        "titre": "Le bloc de 25 min",
+        "theorie": [
+          "Aujourd'hui, tu réunis tout : DÉFI, but écrit, rituel, aucune interruption. Rappelle-toi : les 10 premières minutes sont la phase de lutte."
+        ],
+        "pratique": [
+          "Choisis une vraie tâche importante.",
+          "Écris ton but précis.",
+          "Rituel, puis 25 minutes de bloc, sans aucune interruption."
+        ],
+        "outil": "bloc"
+      },
+      "ancrage": "Note à quel moment tu es entré dans le Flow (si c'est arrivé).",
+      "plus": [
+        "**Bilan de la semaine 3**."
+      ]
+    },
+    {
+      "n": 16,
+      "semaine": 4,
+      "titre": "Ta « RAM »",
+      "flash": {
+        "titre": "Schulte 6 × 6, de 36 à 1",
+        "texte": [
+          "Bats ton temps de la semaine 3."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "La mémoire de travail",
+        "theorie": [
+          "La mémoire de travail se fatigue vite mais s'entraîne. Retenir des séries de plus en plus longues, à l'endroit puis à l'envers, la pousse à ses limites."
+        ],
+        "pratique": [
+          "Chiffres en paquets : commence à 6, monte d'un chiffre à chaque réussite.",
+          "Puis coche « À l'envers » et recommence à 5."
+        ],
+        "outil": "chiffres"
+      },
+      "ancrage": "Ton record de série est noté dans « Mon suivi ».",
+      "plus": [
+        "Sport : **2e séance de renforcement** de la semaine."
+      ]
+    },
+    {
+      "n": 17,
+      "semaine": 4,
+      "titre": "N-back niveau 2 et 3",
+      "flash": {
+        "titre": "Stroop mélangé",
+        "texte": [
+          "Alterne une partie Conflit et une partie Inversé."
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Le N-back en profondeur",
+        "theorie": [
+          "Le niveau 3 est très dur : c'est normal de faire des erreurs. Ce qui compte, c'est de rester concentré 3 minutes d'affilée."
+        ],
+        "pratique": [
+          "3 manches de 3 minutes : niveau 2, niveau 2, niveau 3."
+        ],
+        "outil": "nback"
+      },
+      "ancrage": "Explique pourquoi c'est si dur.",
+      "plus": [
+        "Alimentation : les **en-cas qui ne font pas chuter l'attention**."
+      ]
+    },
+    {
+      "n": 18,
+      "semaine": 4,
+      "titre": "La lecture active",
+      "flash": {
+        "titre": "Point fixe 6 min",
+        "texte": [
+          "Plus long : garde ton calme quand l'esprit s'agite."
+        ],
+        "outil": "pointfixe"
+      },
+      "focus": {
+        "titre": "La lecture active",
+        "theorie": [
+          "On lit souvent « en pilote automatique » : les yeux avancent, la tête est ailleurs. La lecture active donne un but à ton attention : survoler, questionner, lire, réciter, revoir."
+        ],
+        "pratique": [
+          "Prends un texte de 2 pages.",
+          "Survole 1 min, écris 3 questions.",
+          "Lis pour trouver les réponses.",
+          "Récite sans regarder."
+        ]
+      },
+      "ancrage": "Réponds à tes 3 questions sans le texte.",
+      "plus": [
+        "Défi cerveau : 3 balles, compte tes lancers réussis."
+      ]
+    },
+    {
+      "n": 19,
+      "semaine": 4,
+      "titre": "L'écoute sélective",
+      "flash": {
+        "titre": "Main non dominante",
+        "texte": [
+          "Écris une phrase complète avec ton autre main."
+        ]
+      },
+      "focus": {
+        "titre": "L'écoute sélective",
+        "theorie": [
+          "Ton cerveau filtre en permanence les sons. Compter un mot précis tout en suivant le sens entraîne ce filtre."
+        ],
+        "pratique": [
+          "Podcast de 10 minutes.",
+          "Compte chaque fois qu'un mot précis est dit.",
+          "Note le nombre."
+        ]
+      },
+      "ancrage": "Résume le podcast en 5 lignes.",
+      "plus": [
+        "Soir : mélange mental avec un mot de 8 lettres."
+      ]
+    },
+    {
+      "n": 20,
+      "semaine": 4,
+      "titre": "La pleine conscience ouverte",
+      "flash": {
+        "titre": "Chimp Test",
+        "texte": [
+          "Sur Human Benchmark : retrouve l'ordre des nombres cachés. Sinon, refais les chiffres en paquets."
+        ],
+        "outil": "chiffres"
+      },
+      "focus": {
+        "titre": "La pleine conscience ouverte",
+        "theorie": [
+          "Après l'attention focalisée (un seul point), l'attention ouverte : on observe tout ce qui passe (sons, sensations, pensées) sans s'accrocher à rien."
+        ],
+        "pratique": [
+          "10 minutes assis : les sons, puis le corps, puis les pensées qui passent comme des nuages."
+        ]
+      },
+      "ancrage": "Note les 3 pensées qui revenaient le plus.",
+      "plus": [
+        "**Bilan de la semaine 4**."
+      ],
+      "liens": [
+        "humanbenchmark"
+      ]
+    },
+    {
+      "n": 21,
+      "semaine": 5,
+      "titre": "L'empilement d'habitudes",
+      "flash": {
+        "titre": "Schulte avec un bruit de fond",
+        "texte": [
+          "Lance un podcast à volume bas : reste sous 30 secondes malgré le bruit."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "L'empilement d'habitudes",
+        "theorie": [
+          "Une nouvelle habitude tient mieux si on l'accroche à une habitude solide : « Après le café, je fais mon booster. » L'ancienne habitude devient le déclencheur."
+        ],
+        "pratique": [
+          "Liste tes 5 habitudes les plus solides.",
+          "Accroche une technique du programme à chacune.",
+          "Écris ta chaîne d'habitudes complète."
+        ]
+      },
+      "ancrage": "Réécris ta chaîne d'habitudes de mémoire.",
+      "plus": [
+        "Sport : jonglerie 3 balles 5 min après le cardio."
+      ]
+    },
+    {
+      "n": 22,
+      "semaine": 5,
+      "titre": "Les plans si… alors",
+      "flash": {
+        "titre": "Stroop chronométré",
+        "texte": [
+          "Record à battre."
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Les plans « si… alors… »",
+        "theorie": [
+          "Préparer sa réponse à l'avance évite de décider sur le moment, quand la volonté est faible. C'est une des techniques les mieux prouvées en psychologie."
+        ],
+        "pratique": [
+          "Écris 5 réponses toutes prêtes à tes distractions.",
+          "« Si mon téléphone vibre, alors je finis ma phrase et je continue. »"
+        ]
+      },
+      "ancrage": "Récite-les de mémoire.",
+      "plus": [
+        "Alimentation : **dîner léger** 2 à 3 h avant le coucher."
+      ]
+    },
+    {
+      "n": 23,
+      "semaine": 5,
+      "titre": "L'énergie dans la journée",
+      "flash": {
+        "titre": "Coordination des mains, version rapide",
+        "texte": [
+          "Change de geste toutes les 10 secondes."
+        ]
+      },
+      "focus": {
+        "titre": "Micro-sieste et relaxation",
+        "theorie": [
+          "Une micro-sieste de 10 à 20 minutes avant 15 h recharge l'attention. Si tu ne dors pas, 10 minutes de relaxation allongé reposent aussi."
+        ],
+        "pratique": [
+          "Note ton énergie (1 à 5).",
+          "Micro-sieste de 15 min ou relaxation musculaire progressive.",
+          "Note ton énergie après."
+        ]
+      },
+      "ancrage": "Compare ton énergie avant et après.",
+      "plus": [
+        "Soir : apprends la **version courte du protocole** pour les soirs de fatigue."
+      ]
+    },
+    {
+      "n": 24,
+      "semaine": 5,
+      "titre": "La cohérence cardiaque",
+      "flash": {
+        "titre": "Soupir physiologique en situation réelle",
+        "texte": [
+          "Au prochain moment de stress de la journée, fais 3 soupirs."
+        ],
+        "respi": "soupir"
+      },
+      "focus": {
+        "titre": "La cohérence cardiaque",
+        "theorie": [
+          "6 respirations par minute (5 s inspire, 5 s expire), 5 minutes : le rythme où le cœur et la respiration se synchronisent."
+        ],
+        "pratique": [
+          "5 minutes de cohérence cardiaque guidée.",
+          "Note ton calme de 1 à 10 avant et après."
+        ],
+        "respi": "coherence"
+      },
+      "ancrage": "Note ton calme de 1 à 10 avant et après.",
+      "plus": [
+        "Défi cerveau : un nouveau défi de niveau 2 au choix."
+      ],
+      "liens": [
+        "respirelax"
+      ]
+    },
+    {
+      "n": 25,
+      "semaine": 5,
+      "titre": "Le sommeil en profondeur",
+      "flash": {
+        "titre": "N-back au niveau de la semaine 4",
+        "texte": [
+          "Vise une partie sans faute."
+        ],
+        "outil": "nback"
+      },
+      "focus": {
+        "titre": "Le sommeil en profondeur",
+        "theorie": [
+          "La dette de sommeil, la régularité, la lumière du matin : relis la porte Sommeil et construis ton plan de sommeil idéal."
+        ],
+        "pratique": [
+          "Calcule ton heure de coucher idéale.",
+          "Choisis tes 5 règles du sommeil."
+        ]
+      },
+      "ancrage": "Récite tes 5 règles du sommeil.",
+      "plus": [
+        "**Bilan de la semaine 5**."
+      ]
+    },
+    {
+      "n": 26,
+      "semaine": 6,
+      "titre": "La grande révision",
+      "flash": {
+        "titre": "Ton exercice flash préféré",
+        "texte": [
+          "Choisis celui qui te fait le plus de bien."
+        ]
+      },
+      "focus": {
+        "titre": "La grande révision",
+        "theorie": [
+          "Le moment de vérifier ce qui est vraiment resté."
+        ],
+        "pratique": [
+          "Révise **toutes** les fiches du programme (onglet Fiches, « Réviser tout »).",
+          "Marque honnêtement « Pas su » quand tu ne sais pas."
+        ]
+      },
+      "ancrage": "Revois uniquement les fiches ratées.",
+      "plus": [
+        "Alimentation : construis **ton menu type** de la semaine."
+      ]
+    },
+    {
+      "n": 27,
+      "semaine": 6,
+      "titre": "Ta routine idéale",
+      "flash": {
+        "titre": "Schulte 6 × 6",
+        "texte": [
+          "Compare avec la semaine 3."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "Ta routine idéale",
+        "theorie": [
+          "Tu ne peux pas tout faire tous les jours. Garde ce qui marche **pour toi**, d'après tes courbes."
+        ],
+        "pratique": [
+          "Regarde tes courbes dans « Mon suivi ».",
+          "Choisis tes 5 techniques les plus efficaces.",
+          "Écris ta routine du matin, de la séance et du soir."
+        ]
+      },
+      "ancrage": "Écris ta routine de mémoire.",
+      "plus": [
+        "Soir : ton protocole personnel, raccourci à l'essentiel."
+      ]
+    },
+    {
+      "n": 28,
+      "semaine": 6,
+      "titre": "Le double bloc",
+      "flash": {
+        "titre": "Point fixe 8 min",
+        "texte": [
+          "Le plus long de tout le programme."
+        ],
+        "outil": "pointfixe"
+      },
+      "focus": {
+        "titre": "Le double bloc",
+        "theorie": [
+          "2 blocs de 25 minutes avec 5 minutes de pause active entre les deux : le rythme des journées de travail en Flow."
+        ],
+        "pratique": [
+          "Bloc 1 : 25 min.",
+          "Pause active 5 min (marche, eau, étirements, pas d'écran).",
+          "Bloc 2 : 25 min."
+        ],
+        "outil": "bloc"
+      },
+      "ancrage": "Rappel à l'aveugle des deux blocs.",
+      "plus": [
+        "Sport : **test de 15 min**, compare avec la semaine 1."
+      ]
+    },
+    {
+      "n": 29,
+      "semaine": 6,
+      "titre": "Les tests finaux",
+      "flash": {
+        "titre": "Les tests finaux",
+        "texte": [
+          "Mêmes conditions qu'au jour 1."
+        ]
+      },
+      "focus": {
+        "titre": "Refaire tous les tests",
+        "theorie": [
+          "Mesurer, c'est la seule façon de savoir ce qui a changé."
+        ],
+        "pratique": [
+          "Refais les 6 tests du vendredi.",
+          "Compare avec tes premiers scores dans « Mon suivi »."
+        ],
+        "outil": "schulte"
+      },
+      "ancrage": "Compare avec tes premiers scores et note tes 3 plus gros progrès.",
+      "plus": [
+        "Défi cerveau : choisis ton **projet long** (instrument, langue, danse…)."
+      ]
+    },
+    {
+      "n": 30,
+      "semaine": 6,
+      "titre": "Le bilan final",
+      "flash": {
+        "titre": "Ton exercice flash préféré",
+        "texte": [
+          "Savoure."
+        ]
+      },
+      "focus": {
+        "titre": "Le bilan final",
+        "theorie": [
+          "Ce qui a changé, ce qui reste difficile, ton plan pour la suite."
+        ],
+        "pratique": [
+          "Écris 3 choses qui ont changé.",
+          "Écris 2 choses encore difficiles.",
+          "Choisis ton plan d'entretien (ci-dessous)."
+        ]
+      },
+      "ancrage": "Écris une lettre à toi-même dans 3 mois.",
+      "plus": [
+        "**Bilan final de la phase 1.** Demain : la **phase 2 « Approfondir »**, 30 séances un peu plus difficiles. Tu peux aussi faire une pause d'une semaine avant."
+      ]
+    },
+    {
+      "n": 31,
+      "semaine": 7,
+      "titre": "La lecture active",
+      "flash": {
+        "titre": "Schulte en moins de 25 s",
+        "texte": [
+          "Si tu y arrives, essaie en ne bougeant que les yeux, pas la tête."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "Lire pour retenir",
+        "theorie": [
+          "Lire sans but, c'est oublier 80 % en une semaine. La [lecture active](#technique/lecture-active) : on survole d'abord, on se pose des questions, on lit pour y répondre, puis on récite sans regarder."
+        ],
+        "pratique": [
+          "Prends un article de 2 pages.",
+          "1 min : survole (titres, gras, images).",
+          "Écris 3 questions.",
+          "Lis pour y répondre.",
+          "Ferme et récite à voix haute ce que tu as retenu."
+        ]
+      },
+      "ancrage": "Demain matin, réécris les 3 réponses sans regarder."
+    },
+    {
+      "n": 32,
+      "semaine": 7,
+      "titre": "La méthode Feynman",
+      "flash": {
+        "titre": "Stroop, 2 séries sans erreur",
+        "texte": [
+          "Va moins vite s'il le faut : zéro erreur d'abord."
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Expliquer à un enfant de 10 ans",
+        "theorie": [
+          "Si tu ne peux pas l'expliquer simplement, tu ne l'as pas compris. La [méthode Feynman](#technique/feynman) : expliquer avec des mots simples, repérer les trous, revenir à la source, simplifier encore."
+        ],
+        "pratique": [
+          "Choisis une notion du programme (le Flow, le sommeil…).",
+          "Explique-la à voix haute, comme à un enfant.",
+          "Note là où tu bloques.",
+          "Relis la fiche, recommence en 1 minute."
+        ]
+      },
+      "ancrage": "Explique la notion à quelqu'un aujourd'hui (ou enregistre-toi)."
+    },
+    {
+      "n": 33,
+      "semaine": 7,
+      "titre": "Les notes qui servent",
+      "flash": {
+        "titre": "N-back niveau 2",
+        "texte": [
+          "Niveau 2 : la lettre est-elle la même que celle d'il y a DEUX lettres ? C'est dur au début, c'est normal."
+        ],
+        "outil": "nback"
+      },
+      "focus": {
+        "titre": "Prendre des notes utiles",
+        "theorie": [
+          "Recopier ne sert à rien. Les bonnes notes : des mots-clés, des questions dans la marge, et un résumé de 3 lignes en bas, écrit sans regarder (méthode Cornell)."
+        ],
+        "pratique": [
+          "Divise une feuille : marge à gauche, notes à droite, résumé en bas.",
+          "Regarde une vidéo de 10 min et prends des notes.",
+          "Écris les questions dans la marge.",
+          "Cache les notes, réponds aux questions."
+        ]
+      },
+      "ancrage": "Résume la vidéo en 3 lignes, de mémoire."
+    },
+    {
+      "n": 34,
+      "semaine": 7,
+      "titre": "Mots et images ensemble",
+      "flash": {
+        "titre": "Mémoire en chaîne, 20 mots",
+        "texte": [
+          "5 mots de plus qu'en phase 1."
+        ],
+        "outil": "mots"
+      },
+      "focus": {
+        "titre": "Le double codage",
+        "theorie": [
+          "Le cerveau retient mieux ce qui est à la fois en mots ET en image. C'est le [double codage](#technique/double-codage) : chaque idée importante reçoit un petit dessin."
+        ],
+        "pratique": [
+          "Reprends tes notes d'hier.",
+          "Ajoute un petit dessin à chaque idée.",
+          "Fais une mini carte mentale de la page."
+        ]
+      },
+      "ancrage": "Redessine la carte de mémoire."
+    },
+    {
+      "n": 35,
+      "semaine": 7,
+      "titre": "Bilan : apprendre",
+      "flash": {
+        "titre": "Ton exercice flash le plus difficile",
+        "texte": [
+          "Note ton score."
+        ]
+      },
+      "focus": {
+        "titre": "Bilan de la semaine 7",
+        "theorie": [
+          "Qu'est-ce qui a le plus marché pour toi : survoler, se poser des questions, expliquer, dessiner ?"
+        ],
+        "pratique": [
+          "Passe les 6 tests du vendredi.",
+          "Écris ta méthode d'apprentissage en 4 étapes."
+        ]
+      },
+      "ancrage": "Colle ta méthode près de ton bureau.",
+      "plus": [
+        "**Bilan de la semaine** : les 6 tests du vendredi. Compare avec la semaine 6."
+      ]
+    },
+    {
+      "n": 36,
+      "semaine": 8,
+      "titre": "Le palais à 2 étages",
+      "flash": {
+        "titre": "Chiffres en paquets, 8 chiffres",
+        "texte": [
+          "Coupe en 4 paquets de 2."
+        ],
+        "outil": "chiffres"
+      },
+      "focus": {
+        "titre": "Un palais plus grand",
+        "theorie": [
+          "Ton [palais de mémoire](#technique/palais) a 10 places ? Ajoute un étage : une deuxième pièce ou un trajet dans ta rue. Avec 2 étages, tu peux ranger 40 choses."
+        ],
+        "pratique": [
+          "Choisis 20 nouvelles places sur un trajet que tu connais.",
+          "Place-y 20 courses d'une liste.",
+          "Refais le trajet dans ta tête."
+        ]
+      },
+      "ancrage": "Ce soir, récite la liste à l'envers."
+    },
+    {
+      "n": 37,
+      "semaine": 8,
+      "titre": "Les chiffres en images",
+      "flash": {
+        "titre": "Point fixe 6 min",
+        "texte": [
+          "2 minutes de plus qu'en phase 1."
+        ],
+        "outil": "pointfixe"
+      },
+      "focus": {
+        "titre": "Transformer les chiffres en images",
+        "theorie": [
+          "Les chiffres sont durs à retenir. On donne une image à chaque chiffre : 0 = un œuf, 1 = une bougie, 2 = un cygne, 3 = des menottes… ([chiffres-images](#technique/chiffres-images)). Un code PIN devient une petite histoire."
+        ],
+        "pratique": [
+          "Choisis une image pour chaque chiffre de 0 à 9.",
+          "Écris-les et dessine-les.",
+          "Transforme ton numéro de téléphone en histoire."
+        ]
+      },
+      "ancrage": "Retrouve ton histoire demain matin."
+    },
+    {
+      "n": 38,
+      "semaine": 8,
+      "titre": "Les noms et les visages",
+      "flash": {
+        "titre": "Schulte avec un bruit de fond",
+        "texte": [
+          "Lance le bruit brun pendant la grille."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "Retenir un prénom du premier coup",
+        "theorie": [
+          "On oublie un prénom parce qu'on ne l'écoute pas vraiment. 3 étapes : bien écouter, le répéter (« Enchanté, Karim »), le relier à une image ou à quelqu'un qu'on connaît du même prénom."
+        ],
+        "pratique": [
+          "Prends 10 photos de gens (magazine, internet).",
+          "Invente un prénom pour chacun.",
+          "Associe chaque prénom à un détail du visage.",
+          "Cache les prénoms, retrouve-les."
+        ]
+      },
+      "ancrage": "Retrouve les 10 prénoms ce soir."
+    },
+    {
+      "n": 39,
+      "semaine": 8,
+      "titre": "Réviser au bon moment",
+      "flash": {
+        "titre": "N-back niveau 2, plus rapide",
+        "texte": [
+          "Vise moins de 3 erreurs."
+        ],
+        "outil": "nback"
+      },
+      "focus": {
+        "titre": "La répétition espacée, version avancée",
+        "theorie": [
+          "Réviser juste avant d'oublier, c'est le plus efficace : 1 jour, 3 jours, 1 semaine, 2 semaines, 1 mois. Les [fiches de l'appli](#fiches) le font pour toi."
+        ],
+        "pratique": [
+          "Crée 10 fiches sur ce que tu as appris en semaine 7 et 8.",
+          "Fais ta révision du jour dans les fiches."
+        ]
+      },
+      "ancrage": "Révise tes fiches 5 minutes, chaque jour cette semaine."
+    },
+    {
+      "n": 40,
+      "semaine": 8,
+      "titre": "Bilan : mémoire",
+      "flash": {
+        "titre": "Mémoire en chaîne, 25 mots",
+        "texte": [
+          "Ton record ?"
+        ],
+        "outil": "mots"
+      },
+      "focus": {
+        "titre": "Bilan de la semaine 8",
+        "theorie": [
+          "Compare tes mots retenus avec la semaine 1."
+        ],
+        "pratique": [
+          "Passe les 6 tests du vendredi.",
+          "Choisis ta technique de mémoire préférée et note pourquoi."
+        ]
+      },
+      "ancrage": "Apprends un poème court avec ton palais.",
+      "plus": [
+        "**Bilan de la semaine** : les 6 tests du vendredi. Compare avec la semaine 6."
+      ]
+    },
+    {
+      "n": 41,
+      "semaine": 9,
+      "titre": "Le bloc de 50 minutes",
+      "flash": {
+        "titre": "Stroop chronométré",
+        "texte": [
+          "Bats ton temps de la semaine 7."
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Passer de 25 à 50 minutes",
+        "theorie": [
+          "Le [bloc de 25 min](#technique/bloc25) est devenu facile ? On passe à 50 min de travail + 10 min de vraie pause. Le Flow arrive souvent après 15 à 20 minutes : un bloc plus long en profite plus."
+        ],
+        "pratique": [
+          "Prépare UNE tâche importante.",
+          "Téléphone dans une autre pièce.",
+          "Lance un bloc de 50 min.",
+          "Pause de 10 min : bouge, bois, regarde au loin."
+        ],
+        "outil": "bloc"
+      },
+      "ancrage": "Note ce qui t'a interrompu."
+    },
+    {
+      "n": 42,
+      "semaine": 9,
+      "titre": "Passer la phase de lutte",
+      "flash": {
+        "titre": "Point fixe 6 min",
+        "texte": [
+          "Compte les évasions et compare."
+        ],
+        "outil": "pointfixe"
+      },
+      "focus": {
+        "titre": "Les 15 minutes difficiles",
+        "theorie": [
+          "Au début d'une tâche, le cerveau résiste : c'est la [phase de lutte](#technique/phase-lutte). Elle dure environ 15 minutes. Si tu tiens, le Flow arrive. Si tu fuis sur le téléphone, tu recommences à zéro."
+        ],
+        "pratique": [
+          "Commence une tâche qui t'ennuie un peu.",
+          "Mets un minuteur de 15 min : interdiction d'arrêter avant.",
+          "Note à quel moment c'est devenu plus facile."
+        ]
+      },
+      "ancrage": "Écris : « La lutte, c'est le signe que le Flow arrive. »"
+    },
+    {
+      "n": 43,
+      "semaine": 9,
+      "titre": "Ton heure de pointe",
+      "flash": {
+        "titre": "Schulte 2 grilles",
+        "texte": [
+          "Garde ton meilleur temps."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "Travailler avec ton horloge",
+        "theorie": [
+          "On n'a pas la même énergie toute la journée. Ton [chronotype](#technique/chronotype) : du matin, du soir, ou entre les deux. On met le travail difficile à son heure de pointe, et les petites tâches au creux."
+        ],
+        "pratique": [
+          "Note ton énergie de 1 à 5 toutes les 2 heures aujourd'hui.",
+          "Repère ton meilleur moment.",
+          "Place ton bloc de 50 min de demain à cette heure-là."
+        ]
+      },
+      "ancrage": "Écris ton heure de pointe dans l'appli (note du jour)."
+    },
+    {
+      "n": 44,
+      "semaine": 9,
+      "titre": "Les interruptions",
+      "flash": {
+        "titre": "N-back niveau 2",
+        "texte": [
+          "Essaie avec un fond sonore."
+        ],
+        "outil": "nback"
+      },
+      "focus": {
+        "titre": "Gérer ce qui te coupe",
+        "theorie": [
+          "Chaque interruption coûte plusieurs minutes pour se reconcentrer. Le [parking à idées](#technique/parking) : une feuille à côté de toi, tu notes l'idée qui arrive, et tu y reviens plus tard."
+        ],
+        "pratique": [
+          "Pendant ton bloc, garde une feuille « parking ».",
+          "Chaque idée ou envie de vérifier quelque chose : tu l'écris et tu continues.",
+          "À la pause, traite la liste."
+        ]
+      },
+      "ancrage": "Compte combien d'idées tu as « garées »."
+    },
+    {
+      "n": 45,
+      "semaine": 9,
+      "titre": "Bilan : travail profond",
+      "flash": {
+        "titre": "Ton exercice flash préféré",
+        "texte": [
+          "En mode difficile."
+        ]
+      },
+      "focus": {
+        "titre": "Bilan de la semaine 9",
+        "theorie": [
+          "Combien de blocs de 50 min as-tu réussis cette semaine ?"
+        ],
+        "pratique": [
+          "Passe les 6 tests du vendredi.",
+          "Écris ta journée idéale de travail (heures, blocs, pauses)."
+        ]
+      },
+      "ancrage": "Applique ta journée idéale lundi.",
+      "plus": [
+        "**Bilan de la semaine** : les 6 tests du vendredi. Compare avec la semaine 6."
+      ]
+    },
+    {
+      "n": 46,
+      "semaine": 10,
+      "titre": "Bouger pour penser",
+      "flash": {
+        "titre": "Coordination croisée 2 min",
+        "texte": [
+          "Main droite sur genou gauche, puis l'inverse, de plus en plus vite."
+        ]
+      },
+      "focus": {
+        "titre": "Le sport et le cerveau",
+        "theorie": [
+          "Le sport fait pousser de nouvelles connexions dans la zone de la mémoire. 20 min de marche rapide avant d'apprendre suffisent à mieux retenir."
+        ],
+        "pratique": [
+          "Marche vite 10 min.",
+          "Juste après, fais un exercice de mémoire (20 mots).",
+          "Compare avec un jour sans marche."
+        ]
+      },
+      "ancrage": "Note la différence."
+    },
+    {
+      "n": 47,
+      "semaine": 10,
+      "titre": "Les mains et le cerveau",
+      "flash": {
+        "titre": "Jonglerie 3 balles, 5 min",
+        "texte": [
+          "Ou 2 balles d'une main si c'est trop dur."
+        ]
+      },
+      "focus": {
+        "titre": "Apprendre un geste nouveau",
+        "theorie": [
+          "Apprendre un geste nouveau (jongler, dessiner de l'autre main, un instrument) oblige le cerveau à créer des liens. C'est la base de la [coordination](#technique/coordination)."
+        ],
+        "pratique": [
+          "Écris ton prénom de la main gauche (ou droite si tu es gaucher), 10 fois.",
+          "Brosse-toi les dents de l'autre main ce soir."
+        ]
+      },
+      "ancrage": "Refais-le demain : c'est déjà plus facile ?"
+    },
+    {
+      "n": 48,
+      "semaine": 10,
+      "titre": "La micro-sieste",
+      "flash": {
+        "titre": "Respiration : le soupir",
+        "texte": [
+          "2 inspirations par le nez, 1 longue expiration par la bouche, 5 fois."
+        ]
+      },
+      "focus": {
+        "titre": "Recharger en 20 minutes",
+        "theorie": [
+          "Une [micro-sieste](#technique/micro-sieste) de 10 à 20 minutes, entre 13 h et 15 h, recharge l'attention. Pas plus de 20 min, sinon on se réveille groggy."
+        ],
+        "pratique": [
+          "Mets un réveil sur 20 min.",
+          "Allonge-toi ou installe-toi bien, yeux fermés.",
+          "Même sans dormir, ça repose."
+        ]
+      },
+      "ancrage": "Note ton énergie avant et après."
+    },
+    {
+      "n": 49,
+      "semaine": 10,
+      "titre": "La nature",
+      "flash": {
+        "titre": "Point fixe 6 min, dehors",
+        "texte": [
+          "Fixe une feuille, un nuage, un arbre."
+        ],
+        "outil": "pointfixe"
+      },
+      "focus": {
+        "titre": "20 minutes de vert",
+        "theorie": [
+          "20 minutes dans un parc ou en forêt baissent le stress et reposent l'attention. Les arbres et le ciel attirent le regard sans fatigue ([nature](#technique/nature))."
+        ],
+        "pratique": [
+          "Va marcher 20 min dans un endroit vert, sans téléphone (ou en mode avion).",
+          "Remarque 5 choses que tu vois, 4 que tu entends, 3 que tu sens."
+        ]
+      },
+      "ancrage": "Écris ce que tu as remarqué."
+    },
+    {
+      "n": 50,
+      "semaine": 10,
+      "titre": "Bilan : le corps",
+      "flash": {
+        "titre": "Ton exercice flash préféré",
+        "texte": [
+          ""
+        ]
+      },
+      "focus": {
+        "titre": "Bilan de la semaine 10",
+        "theorie": [
+          "Quelle habitude du corps veux-tu garder ?"
+        ],
+        "pratique": [
+          "Passe les 6 tests du vendredi.",
+          "Choisis 2 habitudes du corps pour toujours."
+        ]
+      },
+      "ancrage": "Ajoute-les à ta chaîne d'habitudes.",
+      "plus": [
+        "**Bilan de la semaine** : les 6 tests du vendredi. Compare avec la semaine 6."
+      ]
+    },
+    {
+      "n": 51,
+      "semaine": 11,
+      "titre": "Le stress utile",
+      "flash": {
+        "titre": "Respiration Retour au calme",
+        "texte": [
+          "Inspiration ventrale, blocage court, expiration très lente."
+        ]
+      },
+      "focus": {
+        "titre": "Le stress n'est pas l'ennemi",
+        "theorie": [
+          "Un peu de stress aide à se concentrer. Trop, et le cerveau se bloque. Le truc : se dire « mon corps se prépare » au lieu de « je panique ». Ça change vraiment la performance."
+        ],
+        "pratique": [
+          "Repense à une situation stressante.",
+          "Note ce que ton corps fait (cœur, mains, souffle).",
+          "Réécris-le en « mon corps se prépare à… »."
+        ]
+      },
+      "ancrage": "Utilise cette phrase la prochaine fois."
+    },
+    {
+      "n": 52,
+      "semaine": 11,
+      "titre": "Les pensées qui tournent",
+      "flash": {
+        "titre": "Stroop",
+        "texte": [
+          ""
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Écrire pour vider sa tête",
+        "theorie": [
+          "Quand les soucis tournent, les écrire 10 minutes les sort de la tête. [L'écriture](#technique/ecriture) : tout ce qui vient, sans corriger, puis on choisit UNE petite action."
+        ],
+        "pratique": [
+          "Écris 10 min tout ce qui te préoccupe.",
+          "Entoure ce qui dépend de toi.",
+          "Choisis une petite action pour demain."
+        ]
+      },
+      "ancrage": "Fais l'action demain."
+    },
+    {
+      "n": 53,
+      "semaine": 11,
+      "titre": "Méditer 10 minutes",
+      "flash": {
+        "titre": "Point fixe 6 min",
+        "texte": [
+          ""
+        ],
+        "outil": "pointfixe"
+      },
+      "focus": {
+        "titre": "La méditation d'attention",
+        "theorie": [
+          "La [méditation](#technique/meditation-focalisee), c'est un entraînement : on pose l'attention sur le souffle, elle part, on la ramène. Chaque retour = une répétition, comme un muscle."
+        ],
+        "pratique": [
+          "Assis, dos droit, 10 min.",
+          "Compte les respirations de 1 à 10, puis recommence.",
+          "Si tu te perds, reviens à 1 sans te juger."
+        ]
+      },
+      "ancrage": "Fais-le 5 jours de suite."
+    },
+    {
+      "n": 54,
+      "semaine": 11,
+      "titre": "Être gentil avec soi",
+      "flash": {
+        "titre": "Mémoire en chaîne, 20 mots",
+        "texte": [
+          ""
+        ],
+        "outil": "mots"
+      },
+      "focus": {
+        "titre": "L'auto-bienveillance",
+        "theorie": [
+          "Se critiquer durement ne motive pas : ça décourage. Se parler comme à un ami aide à recommencer après un échec. Ce n'est pas être mou, c'est être efficace."
+        ],
+        "pratique": [
+          "Pense à un échec récent.",
+          "Écris ce que tu dirais à un ami dans ce cas.",
+          "Relis-le pour toi."
+        ]
+      },
+      "ancrage": "Garde cette phrase pour les mauvais jours."
+    },
+    {
+      "n": 55,
+      "semaine": 11,
+      "titre": "Bilan : le mental",
+      "flash": {
+        "titre": "Ton exercice flash préféré",
+        "texte": [
+          ""
+        ]
+      },
+      "focus": {
+        "titre": "Bilan de la semaine 11",
+        "theorie": [
+          "Quel outil t'aide le plus quand ça ne va pas ?"
+        ],
+        "pratique": [
+          "Passe les 6 tests du vendredi.",
+          "Fais ta « trousse de secours » : 3 outils pour les jours difficiles."
+        ]
+      },
+      "ancrage": "Mets ta trousse dans ta note du jour.",
+      "plus": [
+        "**Bilan de la semaine** : les 6 tests du vendredi. Compare avec la semaine 6."
+      ]
+    },
+    {
+      "n": 56,
+      "semaine": 12,
+      "titre": "Ton projet long",
+      "flash": {
+        "titre": "Schulte en moins de 20 s",
+        "texte": [
+          "Le vrai niveau expert."
+        ],
+        "outil": "schulte"
+      },
+      "focus": {
+        "titre": "Un projet pour des années",
+        "theorie": [
+          "Le cerveau reste jeune quand il apprend quelque chose de long et difficile : une langue, un instrument, la danse, un art martial ([projet long](#technique/projet-long))."
+        ],
+        "pratique": [
+          "Choisis ton projet long.",
+          "Trouve une ressource gratuite pour commencer.",
+          "Fais ta première séance de 15 min."
+        ]
+      },
+      "ancrage": "Note la date : dans 1 an, regarde le chemin."
+    },
+    {
+      "n": 57,
+      "semaine": 12,
+      "titre": "La revue de la semaine",
+      "flash": {
+        "titre": "N-back niveau 2 ou 3",
+        "texte": [
+          "Essaie le niveau 3 si le 2 est facile."
+        ],
+        "outil": "nback"
+      },
+      "focus": {
+        "titre": "15 minutes le dimanche",
+        "theorie": [
+          "Une fois par semaine : ce qui a marché, ce qui a coincé, et les 3 priorités de la semaine suivante. C'est ce qui fait tenir les habitudes sur des années."
+        ],
+        "pratique": [
+          "Réponds : qu'est-ce qui a marché ?",
+          "Qu'est-ce qui a coincé ?",
+          "Quelles sont mes 3 priorités ?"
+        ]
+      },
+      "ancrage": "Mets un rappel chaque dimanche."
+    },
+    {
+      "n": 58,
+      "semaine": 12,
+      "titre": "Les rechutes",
+      "flash": {
+        "titre": "Stroop",
+        "texte": [
+          ""
+        ],
+        "outil": "stroop"
+      },
+      "focus": {
+        "titre": "Quand on arrête tout",
+        "theorie": [
+          "Tout le monde arrête un jour (vacances, maladie). Ce n'est pas un échec. La règle : ne jamais rater 2 fois de suite. On reprend petit : 2 minutes ([règle des 2 minutes](#technique/deux-minutes))."
+        ],
+        "pratique": [
+          "Écris ton plan « si j'arrête » : quelle est la plus petite chose que je reprends en premier ?"
+        ]
+      },
+      "ancrage": "Garde ce plan dans ta note du jour."
+    },
+    {
+      "n": 59,
+      "semaine": 12,
+      "titre": "Ta routine à vie",
+      "flash": {
+        "titre": "Chiffres en paquets, record",
+        "texte": [
+          ""
+        ],
+        "outil": "chiffres"
+      },
+      "focus": {
+        "titre": "Ta routine définitive",
+        "theorie": [
+          "Tu gardes seulement ce qui marche pour toi. Moins, mais tous les jours, c'est mieux que beaucoup de temps en temps."
+        ],
+        "pratique": [
+          "Écris ta routine du matin (5 min).",
+          "Écris ta routine de travail.",
+          "Écris ta routine du soir."
+        ]
+      },
+      "ancrage": "Lis-la chaque matin cette semaine."
+    },
+    {
+      "n": 60,
+      "semaine": 12,
+      "titre": "Le grand bilan",
+      "flash": {
+        "titre": "Ton exercice flash préféré",
+        "texte": [
+          "Savoure le chemin parcouru."
+        ]
+      },
+      "focus": {
+        "titre": "Le bilan des 60 séances",
+        "theorie": [
+          "Compare tes tests de la semaine 1, 6 et 12."
+        ],
+        "pratique": [
+          "Passe les 6 tests du vendredi.",
+          "Écris 5 choses qui ont changé depuis le début.",
+          "Passe en mode Entretien : l'appli te propose une petite séance chaque jour."
+        ]
+      },
+      "ancrage": "Écris une lettre à toi-même dans 1 an.",
+      "plus": [
+        "**Bravo !** Tu passes maintenant en **mode Entretien**."
+      ]
+    }
+  ],
+  "tests": [
+    "Chaque vendredi (jours 5, 10, 15… jusqu'au jour 60), passe les mêmes 6 tests, dans les mêmes conditions. C'est ta courbe qui te dit ce qui marche, pas les impressions.",
+    {
+      "table": {
+        "head": [
+          "Test",
+          "Comment",
+          "Ce que ça mesure",
+          "Sens du progrès"
+        ],
+        "rows": [
+          [
+            "[Table de Schulte 5 × 5](#outil/schulte)",
+            "2 grilles, meilleur temps",
+            "Attention visuelle",
+            "Le temps baisse"
+          ],
+          [
+            "[Point fixe 4 min](#outil/pointfixe)",
+            "Compter les évasions",
+            "Garder son attention",
+            "Moins d'évasions"
+          ],
+          [
+            "[Mémoire des chiffres](#outil/chiffres)",
+            "Meilleure série",
+            "Mémoire de travail",
+            "Plus de chiffres"
+          ],
+          [
+            "[Mots retenus](#outil/mots)",
+            "15 mots, rappel après 5 min",
+            "Mémoire et images",
+            "Le score monte"
+          ],
+          [
+            "[Endormissement](#outil/endormi)",
+            "Moyenne de la semaine",
+            "Le protocole du soir",
+            "Moins de minutes"
+          ],
+          [
+            "Sport",
+            "Total de la semaine",
+            "Régularité",
+            "Objectif : 75 min intenses ou 150 min tranquilles"
+          ]
+        ]
+      }
+    }
+  ],
+  "entretien": [
+    "Un cerveau entraîné perd ses acquis si on arrête tout. Après les 60 séances, l'appli passe en **mode Entretien** : chaque jour, une petite séance de 15 à 20 minutes, différente.",
+    {
+      "ul": [
+        "**Au moins 3 séances d'entretien par semaine.**",
+        "Chaque jour, sans y penser : rituel avant de travailler, protocole du soir, sport 5 jours sur 7.",
+        "Ton **projet long** (langue, instrument, danse…).",
+        "**Un test par mois** (les 6 tests du vendredi) pour vérifier que tu ne régresses pas.",
+        "Tous les 3 mois, tu peux refaire la phase 2 pour te relancer."
+      ]
+    }
+  ],
+  "preuves": [
+    {
+      "table": {
+        "head": [
+          "Niveau de preuve",
+          "Techniques"
+        ],
+        "rows": [
+          [
+            "**Très solide**",
+            "Sport régulier, sommeil régulier, rappel actif (se tester), répétition espacée, palais de mémoire, éloigner le téléphone, plans si… alors, hydratation"
+          ],
+          [
+            "**Solide**",
+            "Respiration à expiration longue et soupir physiologique, méditation d'attention, techniques d'endormissement (scan du corps, se lever après 20 min), écrire la liste du lendemain, micro-sieste"
+          ],
+          [
+            "**Prometteur mais discuté**",
+            "Bruit brun ou blanc, mélange mental, cohérence cardiaque, respirations d'activation, auto-hypnose, aliments « pour le cerveau » pris isolément"
+          ],
+          [
+            "**Surtout un échauffement**",
+            "Table de Schulte, Stroop, N-back, jeux cérébraux : on devient très fort à ces jeux, mais l'effet sur la concentration en général est faible. On les garde comme échauffement et comme mesure."
+          ]
+        ]
+      }
+    }
+  ],
+  "rituel_guide": [
+    {
+      "em": "📵",
+      "titre": "Éloigne ton téléphone",
+      "texte": [
+        "Mets ton téléphone en **mode avion** (ou en silencieux), puis pose-le **dans une autre pièce**.",
+        "*Pourquoi ?* Même posé face cachée, il attire une partie de ton attention. Loin des yeux, loin du cerveau."
+      ]
+    },
+    {
+      "em": "💧",
+      "titre": "Bois un verre d'eau",
+      "texte": [
+        "Bois un grand verre d'eau maintenant, et garde une bouteille à côté de toi.",
+        "*Pourquoi ?* Il suffit de manquer un tout petit peu d'eau pour que l'attention baisse."
+      ]
+    },
+    {
+      "em": "🎯",
+      "titre": "Choisis UN but précis",
+      "texte": [
+        "Écris **une seule chose** que tu vas faire. Pas « travailler », mais quelque chose qu'on peut cocher.",
+        "*Exemples :* « Lire 10 pages du chapitre 2 », « Faire les 20 fiches du paquet Sommeil », « Ranger mon bureau ».",
+        "Le but doit être **un peu difficile**, mais possible : ni trop facile (on s'ennuie), ni trop dur (on panique). C'est le **D** du [DÉFI](#technique/defi-flow)."
+      ],
+      "but": true
+    },
+    {
+      "em": "⚡",
+      "titre": "Réveille ton corps (2 minutes)",
+      "exos": [
+        [
+          "jumping-jacks",
+          "**20 jumping jacks** (ou 20 montées de genoux)"
+        ],
+        [
+          "squat",
+          "**10 squats** (ou 10 levers de chaise)"
+        ],
+        [
+          "rotations-bras",
+          "**10 rotations des bras** dans chaque sens"
+        ]
+      ],
+      "texte": [
+        "Tu dois avoir un peu chaud, sans être essoufflé. Mal aux genoux ou au dos ? Remplace tout par 2 minutes de [marche rapide sur place](#exo/montees-genoux)."
+      ],
+      "chrono": 120
+    },
+    {
+      "em": "😮‍💨",
+      "titre": "3 soupirs pour te poser",
+      "texte": [
+        {
+          "steps": [
+            "Inspire par le **nez**.",
+            "Sans souffler, ajoute une **2e petite inspiration** pour remplir à fond.",
+            "Souffle **très lentement par la bouche**, jusqu'au bout.",
+            "Recommence **3 fois**."
+          ]
+        },
+        {
+          "respi": "soupir",
+          "label": "Me faire guider par la bulle"
+        }
+      ]
+    },
+    {
+      "em": "🔑",
+      "titre": "Dis ta phrase clé",
+      "texte": [
+        "Dans ta tête ou à voix haute : « **Ports ouverts, je me connecte.** »",
+        "Tu peux choisir ta propre phrase, mais garde **toujours la même**. Au bout de 2 à 3 semaines, ton cerveau saura : « c'est l'heure de se concentrer »."
+      ]
+    },
+    {
+      "em": "⏳",
+      "titre": "Lance ton minuteur et commence",
+      "texte": [
+        "Touche « C'est parti » : le minuteur Flow s'ouvre avec ton but. Les **10 premières minutes** sont souvent les plus dures : c'est normal, ça s'appelle la phase de lutte. Tiens bon, ça devient facile ensuite.",
+        "Une idée te traverse la tête ? Note-la dans la **liste parking** et reviens à ta tâche."
+      ],
+      "ensuite": "#outil/bloc"
+    }
+  ],
+  "phases": [
+    {
+      "n": 1,
+      "titre": "Phase 1 : Les bases",
+      "d": "Semaines 1 à 6 · 30 séances"
+    },
+    {
+      "n": 2,
+      "titre": "Phase 2 : Approfondir",
+      "d": "Semaines 7 à 12 · 30 séances, un peu plus difficiles"
+    }
+  ],
+  "entretien_seances": [
+    {
+      "titre": "Vitesse",
+      "flash": {
+        "titre": "Table de Schulte",
+        "texte": [
+          "2 grilles, garde ton meilleur temps."
+        ],
+        "outil": "schulte"
+      },
+      "exo": {
+        "titre": "Point fixe 3 min",
+        "texte": "Respire lentement, compte les évasions."
+      }
+    },
+    {
+      "titre": "Attention",
+      "flash": {
+        "titre": "Point fixe 6 min",
+        "texte": [
+          "Compte les évasions."
+        ],
+        "outil": "pointfixe"
+      },
+      "exo": {
+        "titre": "Lecture active",
+        "texte": "Lis 1 page, ferme, récite 3 idées."
+      }
+    },
+    {
+      "titre": "Mémoire",
+      "flash": {
+        "titre": "Mémoire en chaîne, 20 mots",
+        "texte": [
+          "Images bizarres entre chaque mot."
+        ],
+        "outil": "mots"
+      },
+      "exo": {
+        "titre": "Palais de mémoire",
+        "texte": "Range ta liste de courses dans ton palais."
+      }
+    },
+    {
+      "titre": "Mémoire de travail",
+      "flash": {
+        "titre": "N-back niveau 2",
+        "texte": [
+          "Moins de 3 erreurs."
+        ],
+        "outil": "nback"
+      },
+      "exo": {
+        "titre": "Chiffres-images",
+        "texte": "Transforme une date importante en histoire."
+      }
+    },
+    {
+      "titre": "Contrôle",
+      "flash": {
+        "titre": "Stroop",
+        "texte": [
+          "2 séries sans erreur."
+        ],
+        "outil": "stroop"
+      },
+      "exo": {
+        "titre": "Méditation 10 min",
+        "texte": "Compte tes respirations de 1 à 10."
+      }
+    },
+    {
+      "titre": "Nombres",
+      "flash": {
+        "titre": "Chiffres en paquets",
+        "texte": [
+          "Ton record + 1."
+        ],
+        "outil": "chiffres"
+      },
+      "exo": {
+        "titre": "Feynman",
+        "texte": "Explique une chose apprise cette semaine, en 1 minute."
+      }
+    },
+    {
+      "titre": "Flow",
+      "flash": {
+        "titre": "Un bloc de 50 min",
+        "texte": [
+          "Une seule tâche, téléphone ailleurs."
+        ],
+        "outil": "bloc"
+      },
+      "exo": {
+        "titre": "Parking à idées",
+        "texte": "Note chaque idée qui arrive, continue."
+      }
+    },
+    {
+      "titre": "Corps",
+      "flash": {
+        "titre": "Coordination croisée 3 min",
+        "texte": [
+          "Main droite sur genou gauche, de plus en plus vite."
+        ]
+      },
+      "exo": {
+        "titre": "Marche + mémoire",
+        "texte": "10 min de marche rapide, puis 20 mots."
+      }
+    },
+    {
+      "titre": "Calme",
+      "flash": {
+        "titre": "Respiration Retour au calme",
+        "texte": [
+          "5 cycles lents."
+        ]
+      },
+      "exo": {
+        "titre": "Écriture",
+        "texte": "10 min pour vider ta tête, puis 1 petite action."
+      }
+    },
+    {
+      "titre": "Révision",
+      "flash": {
+        "titre": "Tes fiches du jour",
+        "texte": [
+          "Fais ta révision espacée."
+        ]
+      },
+      "exo": {
+        "titre": "Carte mentale",
+        "texte": "Résume ta semaine en une carte."
+      }
+    },
+    {
+      "titre": "Nature",
+      "flash": {
+        "titre": "Point fixe dehors",
+        "texte": [
+          "Fixe un arbre ou un nuage."
+        ],
+        "outil": "pointfixe"
+      },
+      "exo": {
+        "titre": "5-4-3",
+        "texte": "5 choses vues, 4 entendues, 3 ressenties."
+      }
+    },
+    {
+      "titre": "Geste nouveau",
+      "flash": {
+        "titre": "Jonglerie ou main non dominante",
+        "texte": [
+          "5 min."
+        ]
+      },
+      "exo": {
+        "titre": "Projet long",
+        "texte": "15 min de ton projet (langue, instrument…)."
+      }
+    }
+  ]
+}

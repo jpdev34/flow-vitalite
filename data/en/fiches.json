@@ -1,0 +1,445 @@
+{
+ "intro": [
+  "The cards work like **Anki**: a question, you think, you flip the card, and you say honestly whether you knew. The app shows you each card again **just before you forget it**: the next day, then 3 days, 1 week, 2 weeks, 1 month, 2 months.",
+  {
+   "note": "5 to 10 minutes a day is enough. Do it at a set time (after coffee, on the bus…). A missed card comes back in the same session: that's normal, it's how we learn.",
+   "titre": "The right rhythm"
+  }
+ ],
+ "anki": [
+  "**Anki** is free flashcard software widely used by students. The cards in the app are enough, but if you want Anki:",
+  {
+   "h3": "1. Install Anki"
+  },
+  {
+   "ul": [
+    "**Computer (Windows, Mac, Linux)**: free on the official website apps.ankiweb.net (\"Download\" button).",
+    "**Android**: AnkiDroid, free on the Play Store.",
+    "**iPhone**: AnkiMobile is paid; otherwise use AnkiWeb (free) in Safari.",
+    "To sync between your devices: create a free account on ankiweb.net."
+   ]
+  },
+  {
+   "h3": "2. Import the app's cards"
+  },
+  {
+   "steps": [
+    "Tap the **\"Download all cards for Anki\"** button below: a .txt file is created.",
+    "Open Anki on the computer, then **File → Import**.",
+    "Choose the file. Check that the separator is \"Tab\" and the note type is \"Basic\".",
+    "Choose the deck (or create one: \"Flow Vitalité\"), then **Import**."
+   ]
+  },
+  {
+   "h3": "3. Create a card in Anki"
+  },
+  {
+   "steps": [
+    "Click **Add**.",
+    "Type: **Basic** (or \"Basic and reversed card\" to review both ways).",
+    "**Front**: the question. **Back**: the answer.",
+    "Click **Add** (or Ctrl + Enter)."
+   ]
+  },
+  {
+   "h3": "4. Writing good cards"
+  },
+  {
+   "ul": [
+    "**One idea per card**: \"How long does caffeine stay in the body after 2 pm?\" rather than \"Everything about caffeine\".",
+    "**Questions**, not headings: it forces you to search your memory.",
+    "In your **own words** and with an example.",
+    "Add a picture or drawing when possible.",
+    "No list of 10 items on one card: split it into several."
+   ]
+  }
+ ],
+ "liens": [
+  "anki",
+  "ankidroid",
+  "ankiweb"
+ ],
+ "paquets": [
+  {
+   "id": "flow",
+   "em": "🌊",
+   "nom": "Flow",
+   "cartes": [
+    [
+     "What does FACE mean (the 4 Flow conditions)?",
+     "**F**it the difficulty, **A**way with distractions, **C**lear, precise goal, **E**arly feedback."
+    ],
+    [
+     "Who studied and named Flow?",
+     "The psychologist Mihaly Csikszentmihalyi."
+    ],
+    [
+     "What happens if the task is too easy? Too hard?",
+     "Too easy: boredom. Too hard: anxiety. Flow is in between."
+    ],
+    [
+     "What are the first 10 unpleasant minutes of a task called?",
+     "The struggle phase. It's normal, it's the entrance to Flow."
+    ],
+    [
+     "What are the 4 steps of the start-up ritual?",
+     "Phone in another room, glass of water, timer, key phrase (\"Ports open, I'm connecting\")."
+    ],
+    [
+     "What is the parking list for?",
+     "To note distracting ideas so you don't follow them: the idea is saved, and so is your focus."
+    ],
+    [
+     "Why is multitasking tiring?",
+     "The brain jumps from one task to another, and each jump costs time and leaves \"attention residue\"."
+    ],
+    [
+     "What is a Flow anchor?",
+     "An always-identical trigger (sound, drink, place) linked only to focus."
+    ],
+    [
+     "What should you do during the break of a 25-min block?",
+     "An active break: walk, stretch, drink. No phone."
+    ],
+    [
+     "How do you find your peak time?",
+     "Note your energy from 1 to 5 every 2 h for 3 days, and spot the 2 best time slots."
+    ],
+    [
+     "Give an example of an \"if… then…\" plan.",
+     "If my phone buzzes, then I finish my sentence and carry on."
+    ],
+    [
+     "What is habit stacking?",
+     "Attaching a new habit just after a solid habit: \"After my coffee, I do my booster.\""
+    ]
+   ]
+  },
+  {
+   "id": "memoire",
+   "em": "🏛️",
+   "nom": "Memory and learning",
+   "cartes": [
+    [
+     "What is the memory palace?",
+     "Placing each thing to remember in a spot on a familiar route (your home), with an exaggerated scene."
+    ],
+    [
+     "How do you make an image memorable?",
+     "Exaggerated, funny, colourful, moving, with emotions."
+    ],
+    [
+     "About how many items does working memory hold?",
+     "About 4 \"chunks\" of information."
+    ],
+    [
+     "What is \"chunking\"?",
+     "Grouping information into chunks that mean something (06 12 45 88 31)."
+    ],
+    [
+     "Digits as images: 0, 1, 2?",
+     "0 = ball, 1 = candle, 2 = swan."
+    ],
+    [
+     "Digits as images: 3, 4, 5, 6?",
+     "3 = heart on its side, 4 = sailing boat, 5 = hook, 6 = cherry."
+    ],
+    [
+     "Digits as images: 7, 8, 9?",
+     "7 = boomerang, 8 = snowman, 9 = balloon on a string."
+    ],
+    [
+     "Who discovered the forgetting curve?",
+     "Hermann Ebbinghaus, in the 19th century."
+    ],
+    [
+     "What intervals for spaced repetition?",
+     "1 day, 3 days, 1 week, 2 weeks, 1 month, 2 months."
+    ],
+    [
+     "Why is testing yourself better than rereading?",
+     "Retrieving information from memory strengthens it (testing effect). Rereading gives a false impression of knowing."
+    ],
+    [
+     "What is the Feynman technique?",
+     "Explaining a topic simply, as if to a 10-year-old, to spot your gaps."
+    ],
+    [
+     "What are the 5 steps of active reading?",
+     "Skim, ask 3 questions, read, recite, review."
+    ],
+    [
+     "Why alternate types of exercise?",
+     "It forces the brain to choose the right method each time: you remember better in the long term."
+    ],
+    [
+     "What is blind recall?",
+     "Rewriting from memory, on a blank page, what you've just learned, then comparing."
+    ]
+   ]
+  },
+  {
+   "id": "cerveau",
+   "em": "🧠",
+   "nom": "The brain",
+   "cartes": [
+    [
+     "What is neuroplasticity?",
+     "The brain's ability to change and create new connections throughout life."
+    ],
+    [
+     "What did the juggling study (2004) show?",
+     "Learning to juggle for 3 months makes certain brain areas grow, and they shrink when you stop."
+    ],
+    [
+     "What is BDNF?",
+     "A molecule produced especially during exercise, like a \"fertiliser\" for neurons."
+    ],
+    [
+     "What is the hippocampus for?",
+     "It's the brain's \"librarian\": it records new memories."
+    ],
+    [
+     "What does the Stroop effect train?",
+     "Inhibitory control: the ability to ignore what isn't important."
+    ],
+    [
+     "What does the Schulte table measure?",
+     "Visual attention and peripheral vision (it's mostly a warm-up and a measurement)."
+    ],
+    [
+     "What does N-back train?",
+     "Working memory: holding, comparing and updating information."
+    ],
+    [
+     "What is cognitive reserve?",
+     "The \"reserve\" the brain builds by learning new and complex things throughout life, which protects it with age."
+    ],
+    [
+     "Why does a nature break recharge attention?",
+     "Nature attracts attention without effort, which lets voluntary attention rest."
+    ],
+    [
+     "What happens in the brain during anger?",
+     "The alarm (amygdala) races and the thinking part (prefrontal cortex) goes on standby for a few minutes."
+    ]
+   ]
+  },
+  {
+   "id": "sommeil",
+   "em": "🌙",
+   "nom": "Sleep",
+   "cartes": [
+    [
+     "The most powerful sleep tip?",
+     "Getting up at the same time 7 days a week (1 h difference maximum at weekends)."
+    ],
+    [
+     "Until what time can you drink caffeine?",
+     "2 pm. Half the caffeine is still in the body 5 to 6 h later."
+    ],
+    [
+     "What temperature for the bedroom?",
+     "18 to 19 °C."
+    ],
+    [
+     "What should you do if you're not asleep after 20 min?",
+     "Get up, dim light, a calm activity on paper, and come back when your eyelids are heavy."
+    ],
+    [
+     "Why not look at the time at night?",
+     "It triggers the \"only X hours left\" stress."
+    ],
+    [
+     "What is \"closing the ports\"?",
+     "Writing the 3 things to do tomorrow and 1 thing learned, putting the paper away from the bed, and saying \"Ports closed\"."
+    ],
+    [
+     "How long and when for a nap?",
+     "10 to 20 minutes, before 3 pm."
+    ],
+    [
+     "How many hours of sleep for an adult?",
+     "7 to 9 hours."
+    ],
+    [
+     "Why a lukewarm shower 1 h before sleeping?",
+     "Body temperature rises then drops, and that drop helps you fall asleep."
+    ],
+    [
+     "What makes screens disturb sleep?",
+     "The light and the content when you look at them. Sound alone (white noise, calm podcast) doesn't disturb."
+    ],
+    [
+     "What is the mental shuffle?",
+     "Imagining unrelated objects starting with each letter of a neutral word, 5 to 10 s each."
+    ],
+    [
+     "How does alcohol affect sleep?",
+     "It makes you sleepy, but breaks up the 2nd half of the night (waking up, light sleep)."
+    ]
+   ]
+  },
+  {
+   "id": "respiration",
+   "em": "🌬️",
+   "nom": "Breathing",
+   "cartes": [
+    [
+     "The golden rule: how do you speed up or slow down with breathing?",
+     "Breathing in harder or longer = speeding up. Breathing out longer = braking (calm)."
+    ],
+    [
+     "How do you do Ignition breathing?",
+     "Sitting: breathe in for 2 s through the nose, then 2 powerful breaths out through the mouth. 6 times maximum. Then 2 times: breathe in through the nose (belly), hold 30 s, breathe out slowly through the mouth."
+    ],
+    [
+     "Where should you never do Ignition?",
+     "Standing, in water (bath, pool), while driving. Always sitting."
+    ],
+    [
+     "How do you do Back to calm?",
+     "Big belly breath in through the nose, hold (10 to 30 s), then breathe out in a thin stream through the mouth until empty, using your abs."
+    ],
+    [
+     "What is the physiological sigh?",
+     "2 breaths in through the nose (one big + one small), then a very long breath out through the mouth."
+    ],
+    [
+     "What rhythm for box breathing?",
+     "4 s in, 4 s hold, 4 s out, 4 s hold."
+    ],
+    [
+     "What does \"365\" mean in cardiac coherence?",
+     "3 times a day, 6 breaths a minute, 5 minutes."
+    ],
+    [
+     "What rhythm for 4-7-8?",
+     "In 4 s, hold 7 s, out 8 s."
+    ],
+    [
+     "What does STOP mean for anger?",
+     "Stop (do nothing), Take a breath (2 sighs), Observe (relax and name the emotion), Proceed (answer calmly)."
+    ],
+    [
+     "Which breathing after effort, when you're out of breath?",
+     "Pursed lips: breathe in through the nose, breathe out twice as long through pursed lips."
+    ],
+    [
+     "Which nerve is activated by a long breath out?",
+     "The vagus nerve, the heart's \"brake\"."
+    ]
+   ]
+  },
+  {
+   "id": "nutrition",
+   "em": "🥗",
+   "nom": "Gentle eating",
+   "cartes": [
+    [
+     "What's in the 3-part plate?",
+     "Half vegetables, a quarter protein, a quarter starch."
+    ],
+    [
+     "What portion of cooked meat?",
+     "100 to 150 g, the size of your palm."
+    ],
+    [
+     "What portion of cooked starch?",
+     "1 to 2 closed fists."
+    ],
+    [
+     "What rate of weight loss should you aim for?",
+     "0.5 to 2 kg a month."
+    ],
+    [
+     "What are the 3 rules of the treat meal?",
+     "Nothing to make up for, enjoy it (sitting, slowly, no screen), one meal and not a whole weekend."
+    ],
+    [
+     "How do you calculate BMI?",
+     "Weight (kg) divided by height (m) × height (m)."
+    ],
+    [
+     "From what BMI do we talk about overweight? Obesity?",
+     "Overweight: 25. Obesity: 30."
+    ],
+    [
+     "What waist size is a warning sign?",
+     "Over 80 cm for a woman, 94 cm for a man (high risk: 88 and 102 cm)."
+    ],
+    [
+     "Gout: which drink causes the most trouble?",
+     "Beer (even alcohol-free), then sugary fizzy drinks."
+    ],
+    [
+     "Gout: what are the allies?",
+     "Water, dairy, eggs, vegetables, whole fruit."
+    ],
+    [
+     "Diabetes: why walk after a meal?",
+     "Muscles use up sugar: blood sugar rises less."
+    ],
+    [
+     "Vegan: which supplement is essential?",
+     "Vitamin B12."
+    ],
+    [
+     "Gluten-free: which cereals contain gluten?",
+     "Wheat (and spelt, kamut), barley and rye. Oats only if not certified gluten-free."
+    ],
+    [
+     "The cheapest omega-3?",
+     "Rapeseed (canola) oil (or walnut oil), 1 to 2 tablespoons a day in dressing."
+    ],
+    [
+     "Hunger or craving: how do you tell the difference?",
+     "Hunger rises gently and any food will do. A craving comes suddenly and targets a specific food."
+    ],
+    [
+     "How long does the brain take to feel full?",
+     "About 20 minutes."
+    ]
+   ]
+  },
+  {
+   "id": "sport",
+   "em": "🏃",
+   "nom": "Move",
+   "cartes": [
+    [
+     "WHO guidelines for adult activity?",
+     "150 to 300 min moderate or 75 to 150 min intense per week, plus 2 strength sessions."
+    ],
+    [
+     "How do you know if effort is \"moderate\"?",
+     "You can talk but not sing."
+    ],
+    [
+     "How do you know if effort is \"intense\"?",
+     "You can only say a few words."
+    ],
+    [
+     "The beginner fast / slow session?",
+     "30 s fast, 1 min 30 slow, 5 rounds, with a warm-up and cool-down: 15 min."
+    ],
+    [
+     "Signs to stop immediately and call emergency services (15 / 112)?",
+     "Chest pain, feeling faint, unusual breathlessness, palpitations."
+    ],
+    [
+     "How long should you hold a stretch?",
+     "20 to 30 seconds, gently, without jerking."
+    ],
+    [
+     "What should you do every 30 to 45 min sitting?",
+     "Get up and take a few steps or stretch."
+    ],
+    [
+     "What is Tabata?",
+     "8 × (20 s flat out, 10 s rest). Very intense, for advanced levels."
+    ]
+   ]
+  }
+ ]
+}

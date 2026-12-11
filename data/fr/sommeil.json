@@ -1,0 +1,375 @@
+{
+ "intro": [
+  "Pendant le sommeil, le cerveau **range la mémoire** de la journée, **fait le ménage** et **recharge l'attention**. Bien dormir, c'est un peu comme recharger la batterie d'un téléphone : on peut tenir sans, mais on tourne moins bien.",
+  {
+   "box": [
+    {
+     "h3": "😌 Pas de panique : chacun son sommeil"
+    },
+    "Il n'y a **pas de chiffre magique**. La plupart des adultes ont besoin de 7 à 9 heures, mais **certaines personnes vont très bien avec 6 heures**, d'autres ont besoin de 9 heures. Une mauvaise nuit de temps en temps, ce n'est pas grave du tout : le corps rattrape.",
+    {
+     "note": "**Si tu te sens en forme dans la journée**, sans avoir besoin de café pour tenir et sans t'endormir devant la télé, **ton sommeil te suffit**, même s'il est court. Les conseils de cette page servent surtout à ceux qui se sentent fatigués.",
+     "titre": "Le seul vrai repère"
+    }
+   ]
+  },
+  {
+   "h3": "Ce qu'un bon sommeil apporte"
+  },
+  {
+   "ul": [
+    "🧠 Une meilleure **mémoire** : ce que tu as appris aujourd'hui se range cette nuit.",
+    "🎯 Plus de **concentration** et moins d'erreurs.",
+    "🍽️ Moins de **fringales** : le manque de sommeil donne envie de sucré et de gras.",
+    "😊 Une meilleure **humeur** et plus de patience.",
+    "💪 De meilleurs **progrès en sport** : les muscles se réparent la nuit."
+   ]
+  },
+  {
+   "box": [
+    {
+     "h3": "⚡ La micro-sieste : 10 à 20 minutes"
+    },
+    {
+     "steps": [
+      "**Avant 15 h**, après le repas de midi idéalement.",
+      {
+       "t": "Mets un minuteur de **10 à 20 minutes**, pas plus.",
+       "x": "Au-delà de 20 minutes, on tombe dans le sommeil profond, et on se réveille dans le brouillard, plus fatigué qu'avant.",
+       "outil": "minuteur"
+      },
+      "Allonge-toi ou installe-toi bien dans un fauteuil, yeux fermés. **Même si tu ne dors pas**, se reposer les yeux fermés recharge déjà.",
+      "**Astuce de pro** : bois un café juste avant. La caféine agit au bout de 20 minutes, pile au réveil. (Pas après 14 h !)"
+     ]
+    },
+    {
+     "p": "Si tu dors mal la nuit, supprime la sieste quelques jours : elle peut voler du sommeil à la nuit."
+    }
+   ]
+  },
+  {
+   "note": "Ce protocole se fait **tous les soirs**, environ 15 minutes, plus l'heure sans regarder d'écran. Chaque semaine, tu ajoutes **une seule** amélioration (tableau plus bas).",
+   "titre": "Le principe du soir"
+  }
+ ],
+ "protocole": [
+  {
+   "titre": "1 h avant : écran regardé coupé, son autorisé",
+   "duree": "1 h",
+   "texte": [
+    "Ce qui gêne le sommeil, c'est de **regarder** l'écran : la lumière et le contenu réveillent le cerveau. Le son seul, non : ton bruit blanc ou brun, un podcast calme ou une musique douce sont autorisés.",
+    {
+     "ul": [
+      "Mode « Ne pas déranger » activé (aucune notification n'allume l'écran).",
+      "Lecture automatique coupée sur YouTube, son lancé directement.",
+      "Luminosité au minimum, téléphone face cachée, un peu loin de la main.",
+      "Lumière de la pièce tamisée (lampe basse, lumière chaude).",
+      "Tisane, 2 kiwis ou lait chaud. Pas de caféine, pas d'alcool."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le petit bilan du soir",
+   "duree": "3 min",
+   "texte": [
+    "Dans l'onglet **Aujourd'hui** : coche ce que tu as fait, note ton énergie et une ligne « ce qui a marché, ce que je change ». Puis touche « J'ai fini ma journée »."
+   ]
+  },
+  {
+   "titre": "La fermeture des ports",
+   "duree": "2 min",
+   "texte": [
+    {
+     "steps": [
+      "Assis au bord du lit, écris sur un papier **les 3 choses à faire demain**.",
+      "Écris **1 chose apprise** aujourd'hui (et récite-la dans ta tête).",
+      "Pose le papier **loin du lit**.",
+      "Dis dans ta tête : « **Ports fermés.** »"
+     ]
+    },
+    "Écrire vide la mémoire de travail : la tête n'a plus besoin de retenir, elle peut lâcher."
+   ]
+  },
+  {
+   "titre": "Respiration descendante",
+   "duree": "3 min",
+   "respi": "descendante",
+   "texte": [
+    "Allongé, une main sur le ventre : 10 respirations 4-6, puis 5 respirations 4-8. Avec le guidage sonore, tu peux garder les yeux fermés."
+   ]
+  },
+  {
+   "titre": "Scan du corps",
+   "duree": "7 à 10 min",
+   "outil": "scan",
+   "texte": [
+    "Des orteils au sommet du crâne : 3 respirations par zone, et à chaque expiration, « relâche, lourd et chaud ». Lance le guidage, puis l'écran noir."
+   ]
+  },
+  {
+   "titre": "Mélange mental, jusqu'au sommeil",
+   "duree": "jusqu'au sommeil",
+   "outil": "melange",
+   "texte": [
+    "Prends un mot neutre (BATEAU). Pour chaque lettre, imagine des objets un par un, 5 à 10 secondes chacun : ballon, banane, bougie… Ces images décousues imitent les pensées d'avant le sommeil et coupent les ruminations."
+   ]
+  },
+  {
+   "titre": "Plan B : pas endormi après environ 20 min",
+   "duree": "",
+   "texte": [
+    "**Ne regarde pas l'heure.** Lève-toi, va dans une autre pièce avec une lumière faible, fais quelque chose de calme sur papier (lecture, coloriage, mots fléchés), et reviens quand tes paupières sont lourdes.",
+    "Rester des heures à tourner apprend au cerveau que « lit = stress ». Une mauvaise nuit n'est pas une catastrophe : **garde ton heure de lever** le lendemain."
+   ]
+  }
+ ],
+ "semaines": {
+  "head": [
+   "Semaine",
+   "L'amélioration de la semaine",
+   "Pourquoi"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Une heure de lever fixe**, 7 jours sur 7 (1 h d'écart maximum le week-end). Chaque matin, note ton temps d'endormissement estimé.",
+    "La régularité du lever règle ton horloge interne mieux que tout le reste."
+   ],
+   [
+    "2",
+    "**La chambre** : 18 à 19 °C, noire (masque de nuit si besoin), calme. Teste le bruit brun 3 nuits, puis le bruit blanc 3 nuits.",
+    "Le corps doit baisser sa température pour s'endormir, et la lumière bloque la mélatonine."
+   ],
+   [
+    "3",
+    "**La lumière** : 10 min dehors le matin, lumière tamisée dès le dîner. Caféine seulement le matin, plus rien après 14 h.",
+    "La lumière du matin avance l'heure à laquelle tu as sommeil le soir."
+   ],
+   [
+    "4",
+    "**Le soir du corps** : dîner léger 2 à 3 h avant, douche tiède 1 h avant, pas de sport intense dans les 2 h.",
+    "La baisse de température après la douche aide à s'endormir."
+   ],
+   [
+    "5",
+    "**Les réveils la nuit** : ne pas regarder l'heure, respiration 4-8, mélange mental, plan B après 20 min. Plus une version courte du protocole pour les soirs de grosse fatigue.",
+    "Regarder l'heure déclenche le stress « il me reste X heures »."
+   ],
+   [
+    "6",
+    "**Ton protocole définitif** et ton heure de coucher idéale : heure de lever moins ton besoin de sommeil.",
+    "Dormir assez et à heures fixes, c'est ce qui range le mieux la mémoire."
+   ]
+  ]
+ },
+ "astuces": [
+  {
+   "titre": "⏰ Combien d'heures dormir ?",
+   "texte": [
+    {
+     "table": {
+      "head": [
+       "Âge",
+       "Besoin habituel"
+      ],
+      "rows": [
+       [
+        "Ados (14-17 ans)",
+        "8 à 10 h"
+       ],
+       [
+        "Adultes (18-64 ans)",
+        "7 à 9 h"
+       ],
+       [
+        "Plus de 65 ans",
+        "7 à 8 h"
+       ]
+      ]
+     }
+    },
+    "Calcul de ton heure de coucher : **heure de lever − besoin de sommeil − 15 min** pour t'endormir. Lever à 7 h, besoin de 8 h → au lit vers 22 h 45.",
+    "Le bon repère : tu te réveilles sans réveil (ou presque) le week-end, et tu n'as pas sommeil le matin vers 10 h.",
+    "Les **petits dormeurs** existent (certaines personnes sont en pleine forme avec 6 heures). Ils sont plutôt rares, alors si tu dors peu **et** que tu es fatigué, essaie d'ajouter 30 minutes pendant 2 semaines, pour voir."
+   ]
+  },
+  {
+   "titre": "☕ La caféine et le sommeil",
+   "texte": [
+    "**Plus de caféine après 14 h** : café, thé, cola, boissons énergisantes, et même certains chocolats noirs. La moitié de la caféine est encore dans ton corps 5 à 6 h après. Même si tu « t'endors quand même », ton sommeil profond est plus léger."
+   ]
+  },
+  {
+   "titre": "🍷 Alcool, tabac et sommeil",
+   "texte": [
+    "L'alcool fait tomber de sommeil, mais il **casse la deuxième partie de la nuit** : réveils, sommeil léger, ronflements. La nicotine est un excitant : éviter la cigarette dans l'heure avant le coucher."
+   ]
+  },
+  {
+   "titre": "🍽️ Manger pour bien dormir",
+   "texte": [
+    {
+     "ul": [
+      "Dîner **2 à 3 h avant le coucher**, plutôt léger.",
+      "Des féculents le soir (riz, pâtes, pommes de terre) aident souvent à s'endormir.",
+      "Les kiwis (2 le soir), le lait chaud, une tisane (camomille, verveine, tilleul) : de petits coups de pouce.",
+      "Éviter les plats très gras, très épicés ou très sucrés le soir.",
+      "Pas trop boire juste avant de dormir (pour éviter de se lever la nuit)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🛏️ Le lit, c'est pour dormir",
+   "texte": [
+    "Garde le lit pour **dormir** (et l'intimité). Pas de travail, de séries ou de téléphone au lit. Le cerveau doit associer « lit = sommeil »."
+   ]
+  },
+  {
+   "titre": "🌡️ La chambre idéale",
+   "texte": [
+    {
+     "ul": [
+      "**Fraîche** : 18 à 19 °C. Les pieds froids empêchent de dormir : des chaussettes, ça aide !",
+      "**Noire** : rideaux occultants ou masque de nuit.",
+      "**Calme** : bouchons d'oreilles ou bruit blanc/brun.",
+      "**Aérée** 10 minutes chaque jour."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🚿 La douche tiède du soir",
+   "texte": [
+    "Une douche ou un bain **tiède 1 à 2 h avant le coucher** : la température du corps monte, puis redescend après. Cette descente aide à s'endormir."
+   ]
+  },
+  {
+   "titre": "🌞 Lumière : le matin oui, le soir non",
+   "texte": [
+    "La lumière du jour le matin (10 minutes dehors) règle l'horloge. Le soir, lumière tamisée et chaude, mode nuit sur les écrans. La lumière forte le soir retarde la mélatonine, l'hormone du sommeil."
+   ]
+  },
+  {
+   "titre": "🙆 Au réveil : s'étirer",
+   "texte": [
+    "Le matin, **étire-toi dès le réveil, même si tu n'en as pas envie**. Force-toi un peu au début : l'envie vient toute seule une fois que tu as commencé.",
+    "Dans le lit ou debout : bras vers le plafond, grandis-toi, bâille, tourne doucement la tête et les épaules. **30 secondes à 2 minutes** suffisent.",
+    "Ça réveille les muscles, fait circuler le sang et aide le cerveau à passer en mode « jour »."
+   ]
+  },
+  {
+   "titre": "😴 La micro-sieste (10 à 20 min)",
+   "texte": [
+    "**10 à 20 minutes, avant 15 h.** Plus longue ou plus tard, elle vole du sommeil à la nuit. Tout est expliqué en haut de cette page.",
+    {
+     "tool": "minuteur",
+     "label": "Minuteur de sieste"
+    }
+   ]
+  },
+  {
+   "titre": "🌙 Les réveils la nuit",
+   "texte": [
+    "Se réveiller 1 à 3 fois par nuit est **normal**. Ne regarde pas l'heure, reste allongé, respiration 4-8 et mélange mental. Pas rendormi après 20 min environ : plan B (te lever, lumière faible, activité calme)."
+   ]
+  },
+  {
+   "titre": "🧠 La dette de sommeil",
+   "texte": [
+    "Chaque nuit trop courte crée une « dette ». On ne la rembourse pas en une grasse matinée : ça décale l'horloge. Mieux vaut **ajouter 20 à 30 minutes** de sommeil plusieurs soirs de suite et garder la même heure de lever."
+   ]
+  },
+  {
+   "titre": "🌀 Les pensées qui tournent",
+   "texte": [
+    "Fais ta « fermeture des ports » plus tôt dans la soirée (5 min d'écriture), puis la respiration abeille ou 4-7-8, et le mélange mental. Si les ruminations durent plusieurs semaines, parles-en à un médecin ou un psychologue."
+   ]
+  },
+  {
+   "titre": "😮‍💨 La version courte (soirs de grosse fatigue)",
+   "texte": [
+    {
+     "steps": [
+      "Écran face cachée.",
+      "3 choses à faire demain sur un papier.",
+      "5 respirations 4-8.",
+      "Mélange mental."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🩺 Quand consulter ?",
+   "texte": [
+    "Si tu dors mal **plus de 3 nuits par semaine depuis plus de 3 mois**, si tu ronfles fort avec des pauses de respiration, si tu t'endors au volant ou en journée sans le vouloir : parles-en à ton médecin. L'insomnie chronique se soigne très bien, souvent **sans médicament** (thérapie cognitive et comportementale, TCC-I)."
+   ]
+  },
+  {
+   "titre": "🧘 L'auto-hypnose du sommeil (bonus)",
+   "texte": [
+    "Allongé, yeux fermés : imagine un escalier de 10 marches qui descend vers un endroit calme. À chaque expiration, descends une marche en te sentant « 10 % plus lourd ». En bas, décris ton endroit avec les 5 sens. À tester 3 soirs à la place du scan du corps."
+   ]
+  }
+ ],
+ "zones": [
+  "Orteils",
+  "Plantes des pieds",
+  "Chevilles",
+  "Mollets",
+  "Genoux",
+  "Cuisses",
+  "Fesses",
+  "Bas du dos",
+  "Ventre",
+  "Poitrine",
+  "Haut du dos",
+  "Mains",
+  "Avant-bras",
+  "Bras",
+  "Épaules",
+  "Nuque",
+  "Mâchoire",
+  "Langue",
+  "Joues",
+  "Yeux",
+  "Front",
+  "Cuir chevelu",
+  "Tout le corps, lourd et chaud"
+ ],
+ "mots_melange": [
+  "BATEAU",
+  "CAILLOU",
+  "PRAIRIE",
+  "LANTERNE",
+  "FORÊT",
+  "PLUME",
+  "MONTAGNE",
+  "JARDIN",
+  "COQUILLAGE",
+  "NUAGE",
+  "PINCEAU",
+  "VALISE",
+  "CABANE",
+  "TAMBOUR",
+  "PAPILLON",
+  "RIVIÈRE"
+ ],
+ "fin": [
+  {
+   "go": "#outil/endormi",
+   "label": "🛏️ Noter mon endormissement de cette nuit"
+  },
+  {
+   "links": [
+    "ted-sommeil",
+    "inserm-sommeil",
+    "insv",
+    "morphee",
+    "mynoise",
+    "insighttimer"
+   ]
+  }
+ ]
+}

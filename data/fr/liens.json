@@ -1,0 +1,482 @@
+{
+ "intro": [
+  "Les liens sont classés **du 100 % gratuit au payant**. Tu n'as besoin de rien acheter : tout ce qu'il faut est déjà dans l'appli. Les liens ouvrent des sites extérieurs (il faut internet).",
+  {
+   "note": "Je ne mets **aucune salle de sport, aucune célébrité, aucun produit à vendre**. Si tu as une vidéo précise qui t'a vraiment aidé, envoie-la au créateur : elle pourra être ajoutée.",
+   "titre": "Des liens choisis avec soin"
+  }
+ ],
+ "categories": [
+  {
+   "em": "🧩",
+   "nom": "Les autres applis de JPdev34",
+   "liens": [
+    {
+     "id": "analyse-comportementale",
+     "type": "site",
+     "nom": "Analyse comportementale",
+     "url": "https://jpdev34.github.io/analyse-comportementale/",
+     "texte": "Comprendre les comportements, les émotions, la manipulation et les arnaques. Gratuite, sans pub, sans compte.",
+     "cout": 0
+    }
+   ]
+  },
+  {
+   "em": "🎤",
+   "nom": "Conférences TED (sous-titres en français)",
+   "liens": [
+    {
+     "id": "ted-flow",
+     "type": "video",
+     "nom": "Mihaly Csikszentmihalyi : Flow, le secret du bonheur",
+     "url": "https://www.ted.com/talks/mihaly_csikszentmihalyi_flow_the_secret_to_happiness",
+     "texte": "Le chercheur qui a découvert le Flow l'explique lui-même.",
+     "cout": 0
+    },
+    {
+     "id": "ted-sport",
+     "type": "video",
+     "nom": "Wendy Suzuki : les bienfaits du sport sur le cerveau",
+     "url": "https://www.ted.com/talks/wendy_suzuki_the_brain_changing_benefits_of_exercise",
+     "texte": "Une neuroscientifique montre comment le sport change le cerveau.",
+     "cout": 0
+    },
+    {
+     "id": "ted-sommeil",
+     "type": "video",
+     "nom": "Matt Walker : le sommeil est votre super-pouvoir",
+     "url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower",
+     "texte": "Un spécialiste du sommeil explique pourquoi dormir est vital pour la mémoire.",
+     "cout": 0
+    }
+   ]
+  },
+  {
+   "em": "🎬",
+   "nom": "Vidéos choisies",
+   "liens": [
+    {
+     "id": "yt-flow",
+     "type": "video",
+     "nom": "Le Flow expliqué simplement",
+     "url": "https://www.youtube.com/results?search_query=%C3%A9tat+de+flow+concentration+explication",
+     "texte": "Comprendre l'état de Flow en vidéo.",
+     "cout": 0
+    },
+    {
+     "id": "yt-schulte-fr",
+     "type": "video",
+     "nom": "Schulte en 1 minute",
+     "url": "https://youtu.be/lTzsz7lGAQo",
+     "texte": "Comment s'en servir pour la vision périphérique.",
+     "cout": 0
+    },
+    {
+     "id": "yt-schulte",
+     "type": "video",
+     "nom": "Schulte : démonstration",
+     "url": "https://youtu.be/4R1kycHqsqM",
+     "texte": "Une démonstration de l'exercice.",
+     "cout": 0
+    },
+    {
+     "id": "mymooc-coherence",
+     "type": "video",
+     "nom": "Cohérence cardiaque guidée (5 min)",
+     "url": "https://www.my-mooc.com/fr/video/coherence-cardiaque-exercice-5-min-849437a1-5180-4842-aa0e-838ef4581a84",
+     "texte": "Suis la vidéo pendant 5 minutes, sans rien faire d'autre.",
+     "cout": 0
+    },
+    {
+     "id": "yt-478",
+     "type": "video",
+     "nom": "4-7-8 guidée",
+     "url": "https://youtu.be/wfSQl8-TFzc",
+     "texte": "Pour suivre le rythme pas à pas.",
+     "cout": 0
+    },
+    {
+     "id": "yt-palais",
+     "type": "video",
+     "nom": "Le palais de mémoire",
+     "url": "https://youtu.be/EOFquQnQxfw",
+     "texte": "Une vidéo claire avec un exemple.",
+     "cout": 0
+    },
+    {
+     "id": "yt-feynman",
+     "type": "video",
+     "nom": "Feynman en 1 minute",
+     "url": "https://youtu.be/PHQ-yNROoQE",
+     "texte": "Le principe en moins d'une minute.",
+     "cout": 0
+    },
+    {
+     "id": "carte-mentale-guide",
+     "type": "site",
+     "nom": "Faire une carte mentale",
+     "url": "https://www.mescartesmentales.fr/unecartementale/comment-realiser-une-carte-mentale/",
+     "texte": "Un guide clair, étape par étape, avec des exemples. L'article est gratuit (le site vend aussi des livres, pas besoin de les acheter).",
+     "cout": 0
+    },
+    {
+     "id": "yt-bruit-brun",
+     "type": "video",
+     "nom": "Bruit brun à écouter",
+     "url": "https://youtu.be/WJkI6Gw04eY",
+     "texte": "Pour tester pendant le travail ou la lecture. L'appli en fabrique aussi un, sans internet.",
+     "cout": 0
+    }
+   ]
+  },
+  {
+   "em": "🧠",
+   "nom": "Cerveau et concentration",
+   "liens": [
+    {
+     "id": "humanbenchmark",
+     "type": "site",
+     "nom": "Human Benchmark",
+     "url": "https://humanbenchmark.com",
+     "texte": "Tests gratuits : mémoire des chiffres, Chimp Test, réflexes (en anglais).",
+     "cout": 0
+    },
+    {
+     "id": "brainworkshop",
+     "type": "appli",
+     "nom": "Brain Workshop",
+     "url": "https://brainworkshop.sourceforge.net",
+     "texte": "Logiciel libre et gratuit de N-back pour ordinateur.",
+     "cout": 0
+    },
+    {
+     "id": "pomofocus",
+     "type": "site",
+     "nom": "Pomofocus",
+     "url": "https://pomofocus.io",
+     "texte": "Un minuteur Pomodoro en ligne, gratuit. Options payantes inutiles pour commencer.",
+     "cout": 2
+    },
+    {
+     "id": "mynoise",
+     "type": "site",
+     "nom": "myNoise",
+     "url": "https://mynoise.net",
+     "texte": "Des sons de fond réglables (pluie, bruit brun, café…). Gratuit, financé par les dons.",
+     "cout": 1
+    }
+   ]
+  },
+  {
+   "em": "🧘",
+   "nom": "Respiration et méditation",
+   "liens": [
+    {
+     "id": "respirelax",
+     "type": "appli",
+     "nom": "RespiRelax+",
+     "url": "https://play.google.com/store/search?q=RespiRelax%2B&c=apps",
+     "texte": "Appli gratuite de cohérence cardiaque, en français (aussi sur iPhone).",
+     "cout": 0
+    },
+    {
+     "id": "petitbambou",
+     "type": "appli",
+     "nom": "Petit Bambou",
+     "url": "https://www.petitbambou.com",
+     "texte": "Méditations guidées en français. **La version gratuite est limitée** (un programme découverte et quelques séances) ; le reste demande un abonnement.",
+     "cout": 2
+    },
+    {
+     "id": "insighttimer",
+     "type": "appli",
+     "nom": "Insight Timer",
+     "url": "https://insighttimer.com/fr",
+     "texte": "Des milliers de méditations gratuites, en français aussi. Abonnement en option, pas nécessaire.",
+     "cout": 2
+    }
+   ]
+  },
+  {
+   "em": "🌙",
+   "nom": "Sommeil",
+   "liens": [
+    {
+     "id": "inserm-sommeil",
+     "type": "site",
+     "nom": "Inserm : le sommeil",
+     "url": "https://www.inserm.fr/dossier/sommeil/",
+     "texte": "Le dossier de l'institut national de la recherche médicale.",
+     "cout": 0
+    },
+    {
+     "id": "insv",
+     "type": "site",
+     "nom": "Institut National du Sommeil et de la Vigilance",
+     "url": "https://institut-sommeil-vigilance.org",
+     "texte": "Conseils, tests et fiches pratiques.",
+     "cout": 0
+    },
+    {
+     "id": "morphee",
+     "type": "site",
+     "nom": "Réseau Morphée",
+     "url": "https://reseau-morphee.fr",
+     "texte": "Réseau de santé sur les troubles du sommeil, avec questionnaires.",
+     "cout": 0
+    }
+   ]
+  },
+  {
+   "em": "🥗",
+   "nom": "Nutrition et diététiciens",
+   "liens": [
+    {
+     "id": "mangerbouger",
+     "type": "site",
+     "nom": "Manger Bouger",
+     "url": "https://www.mangerbouger.fr",
+     "texte": "Le site officiel de Santé publique France : repères, recettes, idées.",
+     "cout": 0
+    },
+    {
+     "id": "afdn",
+     "type": "site",
+     "nom": "AFDN : trouver un diététicien",
+     "url": "https://www.afdn.org",
+     "texte": "Association française des diététiciens nutritionnistes (annuaire des diététiciens diplômés).",
+     "cout": 0
+    },
+    {
+     "id": "annuaire-sante",
+     "type": "site",
+     "nom": "Annuaire santé de l'Assurance maladie",
+     "url": "https://annuairesante.ameli.fr",
+     "texte": "Trouver un médecin (dont les médecins nutritionnistes) près de chez toi.",
+     "cout": 0
+    },
+    {
+     "id": "ciqual",
+     "type": "site",
+     "nom": "Table Ciqual",
+     "url": "https://ciqual.anses.fr",
+     "texte": "La composition nutritionnelle de plus de 3 000 aliments (Anses).",
+     "cout": 0
+    },
+    {
+     "id": "anses",
+     "type": "site",
+     "nom": "Anses",
+     "url": "https://www.anses.fr",
+     "texte": "L'agence nationale de sécurité sanitaire de l'alimentation : avis et repères.",
+     "cout": 0
+    }
+   ]
+  },
+  {
+   "em": "🩺",
+   "nom": "Régimes et maladies",
+   "liens": [
+    {
+     "id": "ameli-goutte",
+     "type": "site",
+     "nom": "Ameli : la goutte",
+     "url": "https://www.ameli.fr/assure/sante/themes/goutte",
+     "texte": "Comprendre la goutte et son traitement.",
+     "cout": 0
+    },
+    {
+     "id": "ameli-diabete",
+     "type": "site",
+     "nom": "Ameli : le diabète",
+     "url": "https://www.ameli.fr/assure/sante/themes/diabete",
+     "texte": "Comprendre le diabète, l'alimentation et le suivi.",
+     "cout": 0
+    },
+    {
+     "id": "federation-diabetiques",
+     "type": "site",
+     "nom": "Fédération Française des Diabétiques",
+     "url": "https://www.federationdesdiabetiques.org",
+     "texte": "Association de patients : infos, recettes, soutien.",
+     "cout": 1
+    },
+    {
+     "id": "afdiag",
+     "type": "site",
+     "nom": "AFDIAG (sans gluten)",
+     "url": "https://www.afdiag.fr",
+     "texte": "Association française des intolérants au gluten : maladie cœliaque, produits, recettes.",
+     "cout": 1
+    },
+    {
+     "id": "vegetarisme",
+     "type": "site",
+     "nom": "Association Végétarienne de France",
+     "url": "https://www.vegetarisme.fr",
+     "texte": "Repères pour une alimentation végétarienne et vegan équilibrée.",
+     "cout": 1
+    }
+   ]
+  },
+  {
+   "em": "🏃",
+   "nom": "Sport",
+   "liens": [
+    {
+     "id": "oms-activite",
+     "type": "site",
+     "nom": "OMS : l'activité physique",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity",
+     "texte": "Les recommandations officielles par âge.",
+     "cout": 0
+    },
+    {
+     "id": "nike-ntc",
+     "type": "appli",
+     "nom": "Nike Training Club",
+     "url": "https://www.nike.com/fr/ntc-app",
+     "texte": "Des séances guidées en vidéo. Gratuite, mais pensée pour des sportifs déjà à l'aise : commence plutôt par les exercices dessinés de l'appli.",
+     "cout": 0,
+     "rang": 9
+    },
+    {
+     "id": "geocaching",
+     "type": "appli",
+     "nom": "Geocaching",
+     "url": "https://www.geocaching.com",
+     "texte": "Une chasse au trésor en marchant. Gratuit pour commencer, abonnement en option.",
+     "cout": 2
+    }
+   ]
+  },
+  {
+   "em": "🃏",
+   "nom": "Fiches de révision",
+   "liens": [
+    {
+     "id": "anki",
+     "type": "site",
+     "nom": "Anki (ordinateur)",
+     "url": "https://apps.ankiweb.net",
+     "texte": "Le site officiel pour télécharger Anki gratuitement.",
+     "cout": 1
+    },
+    {
+     "id": "ankidroid",
+     "type": "appli",
+     "nom": "AnkiDroid (Android)",
+     "url": "https://play.google.com/store/apps/details?id=com.ichi2.anki",
+     "texte": "Anki gratuit sur Android.",
+     "cout": 1
+    },
+    {
+     "id": "ankiweb",
+     "type": "site",
+     "nom": "AnkiWeb",
+     "url": "https://ankiweb.net",
+     "texte": "Synchroniser tes fiches et réviser dans le navigateur.",
+     "cout": 0
+    }
+   ]
+  },
+  {
+   "em": "🆘",
+   "nom": "Besoin d'aide",
+   "liens": [
+    {
+     "id": "3114",
+     "type": "site",
+     "nom": "3114 : prévention du suicide",
+     "url": "https://3114.fr",
+     "texte": "Numéro national gratuit, 24 h/24, si tu as des idées noires ou pour un proche.",
+     "cout": 0
+    },
+    {
+     "id": "jpdev",
+     "type": "site",
+     "nom": "Les autres applis gratuites de JPdev34",
+     "url": "https://jpdev34.github.io/",
+     "texte": "Anglais pratique, Atlas du technicien, Analyse comportementale…",
+     "cout": 1
+    }
+   ]
+  },
+  {
+   "em": "🛒",
+   "nom": "Bien choisir ses courses",
+   "liens": [
+    {
+     "id": "openfoodfacts",
+     "type": "appli",
+     "nom": "Open Food Facts",
+     "url": "https://fr.openfoodfacts.org",
+     "texte": "Scanne le code-barres d'un produit : Nutri-Score, additifs, degré de transformation. Associatif, **100 % gratuit**.",
+     "cout": 0
+    },
+    {
+     "id": "yuka",
+     "type": "appli",
+     "nom": "Yuka",
+     "url": "https://yuka.io",
+     "texte": "Scanne un produit et vois sa note (alimentation et cosmétiques). Gratuite, avec une version payante en option. La note est un repère : un produit mal noté de temps en temps, ce n'est pas grave.",
+     "cout": 2
+    }
+   ]
+  },
+  {
+   "em": "📞",
+   "nom": "Aide gratuite et anonyme",
+   "liens": [
+    {
+     "id": "drogues-info",
+     "type": "site",
+     "nom": "Drogues Info Service : 0 800 23 13 13",
+     "url": "https://www.drogues-info-service.fr",
+     "texte": "Drogues, alcool, cannabis : écoute, conseils et adresses près de chez toi. Gratuit, anonyme, 7 j/7 de 8 h à 2 h.",
+     "cout": 0
+    },
+    {
+     "id": "alcool-info",
+     "type": "site",
+     "nom": "Alcool Info Service : 0 980 980 930",
+     "url": "https://www.alcool-info-service.fr",
+     "texte": "Pour toi ou un proche. Anonyme, 7 j/7 de 8 h à 2 h (appel non surtaxé).",
+     "cout": 0
+    },
+    {
+     "id": "filsantejeunes",
+     "type": "site",
+     "nom": "Fil Santé Jeunes : 0 800 235 236",
+     "url": "https://www.filsantejeunes.com",
+     "texte": "Pour les 12-25 ans : santé, moral, sexualité, drogues, harcèlement. Gratuit, anonyme, 7 j/7 de 9 h à 23 h.",
+     "cout": 0
+    },
+    {
+     "id": "3018",
+     "type": "site",
+     "nom": "3018 : harcèlement à l'école et sur internet",
+     "url": "https://e-enfance.org/numero-3018/",
+     "texte": "Moqueries sur le physique, insultes, rumeurs, photos partagées… Gratuit, anonyme, 7 j/7 de 9 h à 23 h, aussi en appli.",
+     "cout": 0
+    },
+    {
+     "id": "ffab",
+     "type": "site",
+     "nom": "Anorexie Boulimie Info Écoute : 09 69 325 900",
+     "url": "https://www.ffab.fr",
+     "texte": "Troubles du comportement alimentaire, pour toi ou un proche.",
+     "cout": 0
+    },
+    {
+     "id": "tabac-info",
+     "type": "site",
+     "nom": "Tabac Info Service : 39 89",
+     "url": "https://www.tabac-info-service.fr",
+     "texte": "Un tabacologue gratuit pour t'aider à arrêter, avec une appli de coaching.",
+     "cout": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1343 @@
+{
+ "intro": [
+  "Aquí, **ni dietas brutales, ni alimentos prohibidos, ni culpa**. Comemos variado, mantenemos nuestros placeres y cambiamos **un pequeño hábito cada 2 semanas**. Al principio es más lento, pero es lo que funciona a largo plazo: las dietas estrictas casi siempre hacen recuperar el peso perdido (el efecto «yoyó»).",
+  {
+   "note": "Perder **de 0,5 a 2 kg al mes** es el buen ritmo. Más rápido, el cuerpo se defiende: cansancio, hambre, pérdida de músculo, recuperación del peso.",
+   "titre": "El buen ritmo"
+  },
+  {
+   "warn": "En caso de **enfermedad** (diabetes, gota, enfermedad renal, cardíaca, celiaquía…), de **tratamiento**, de **embarazo**, de antecedentes de **trastornos de la conducta alimentaria**, o si tienes **menos de 18 años**: pide consejo a tu médico o a un dietista antes de cambiar tu alimentación. Esta app da consejos generales.",
+   "titre": "Antes de empezar"
+  }
+ ],
+ "rubriques": [
+  {
+   "id": "goutte",
+   "em": "🦶",
+   "nom": "Gota",
+   "court": "Gota",
+   "resume": "Comer con normalidad, cuidando el ácido úrico.",
+   "texte": [
+    "La gota es un exceso de **ácido úrico** en la sangre, que forma cristales en una articulación (a menudo el dedo gordo del pie) y provoca crisis muy dolorosas. La alimentación **ayuda**, pero no sustituye al tratamiento si tu médico te lo ha recetado.",
+    {
+     "h3": "✅ Tus aliados"
+    },
+    {
+     "ul": [
+      "**El agua**: de 1,5 a 2 L al día, es lo más importante (ayuda a los riñones a eliminar el ácido úrico).",
+      "**Los lácteos** (leche, yogur, queso fresco batido): ayudan a bajar el ácido úrico.",
+      "**Los huevos**, las verduras, la fruta entera, los cereales integrales.",
+      "**Las legumbres** (lentejas, garbanzos, alubias): pese a sus purinas, no favorecen la gota.",
+      "**El café** (con moderación) y las **cerezas** se asocian a veces con menos crisis."
+     ]
+    },
+    {
+     "h3": "🟡 En ración normal"
+    },
+    {
+     "ul": [
+      "Carne y aves: **una ración al día** (de 100 a 150 g cocinados). La otra comida se hace con huevos, lácteos o legumbres.",
+      "Pescado y marisco: en ración normal, no todos los días."
+     ]
+    },
+    {
+     "h3": "🔴 Solo de vez en cuando"
+    },
+    {
+     "ul": [
+      "**Vísceras** (hígado, riñones, mollejas) y caza.",
+      "**Pescado azul pequeño** (sardinas, anchoas, arenques) y marisco en gran cantidad.",
+      "**La cerveza** (incluso sin alcohol) y los licores: son las bebidas que más molestan.",
+      "**Los refrescos y zumos azucarados** (la fructosa aumenta el ácido úrico)."
+     ]
+    },
+    {
+     "note": "Durante una crisis: **no ayunes** (el ayuno sube el ácido úrico), sigue comiendo con normalidad, bebe mucha agua y ve a tu médico. Perder peso poco a poco también ayuda a reducir las crisis.",
+     "titre": "Durante una crisis"
+    }
+   ],
+   "attention": "En caso de crisis o de tratamiento (alopurinol, colchicina…), sigue los consejos de tu médico: estos consejos generales no los sustituyen.",
+   "menu": [
+    [
+     "Lunes",
+     "[Pollo asado](#recette/poulet-citron) (120 g) + patatas al vapor + pimientos y calabacines",
+     "[Chakchuka](#recette/chakchouka) + 1 rebanada de pan"
+    ],
+    [
+     "Martes",
+     "Ensalada completa: sobras de pollo + patatas + tomates + lechuga",
+     "[Dal de lentejas](#recette/dahl) + arroz + 1 yogur"
+    ],
+    [
+     "Miércoles",
+     "Sobras de dal + zanahoria rallada con limón + queso fresco batido",
+     "[Papillote de pescado blanco](#recette/papillote) + patatas + ensalada"
+    ],
+    [
+     "Jueves",
+     "[Tortilla de patatas](#recette/tortilla) + ensalada de tomate",
+     "[Crema de calabaza](#recette/potimarron) + 2 tostadas con queso de cabra"
+    ],
+    [
+     "Viernes",
+     "[Pollo tandoori](#recette/tandoori) + arroz + zanahorias",
+     "Sobras de tortilla + crudités + queso fresco batido"
+    ],
+    [
+     "Sábado",
+     "[Tortilla de espinacas y queso de cabra](#recette/omelette-epinards) + patatas + ensalada",
+     "Comida de placer (ver «Comida de placer»)"
+    ],
+    [
+     "Domingo",
+     "[Gratinado de coliflor](#recette/gratin-choufleur) + 2 lonchas de jamón",
+     "Plato de mezze: [hummus](#recette/houmous) + crudités + 1 huevo duro + pan de pita"
+    ]
+   ],
+   "petitdej": [
+    "200 g de queso fresco batido + 4 cucharadas de copos de avena + 1 fruta + canela.",
+    "Pan integral + 2 huevos o 30 g de queso + 1 fruta.",
+    "[Porridge del día anterior](#recette/porridge)."
+   ],
+   "liens": [
+    "ameli-goutte",
+    "afdn"
+   ]
+  },
+  {
+   "id": "diabete",
+   "em": "🩸",
+   "nom": "Diabetes tipo 2",
+   "court": "Diabetes",
+   "resume": "Mantener el azúcar estable con comidas regulares, fibra y raciones inteligentes.",
+   "texte": [
+    "En la diabetes tipo 2, el azúcar (glucosa) se queda demasiado tiempo en la sangre. La alimentación y la actividad física son la **base del tratamiento**, y perder aunque sea un 5 a 10 % del peso suele mejorar mucho la glucemia.",
+    {
+     "h3": "✅ Los buenos reflejos"
+    },
+    {
+     "ul": [
+      "**3 comidas regulares**, a horas más o menos fijas. No saltarse comidas.",
+      "**La mitad del plato con verduras** en cada comida: la fibra frena la llegada del azúcar.",
+      "**Hidratos en cada comida, en ración medida** (1 o 2 puños cocinados), mejor integrales: pan integral, arroz integral, pasta integral, legumbres, quinoa.",
+      "**Proteínas** en cada comida (huevos, pescado, aves, legumbres, lácteos).",
+      "**La fruta entera** mejor que el zumo, de postre mejor que en ayunas.",
+      "**El orden de la comida**: primero verduras, luego proteínas y luego hidratos. Ayuda a suavizar el pico de azúcar.",
+      "**Caminar de 10 a 15 minutos después de comer**: los músculos consumen el azúcar."
+     ]
+    },
+    {
+     "h3": "🔴 A limitar"
+    },
+    {
+     "ul": [
+      "Refrescos, zumos, siropes, bebidas energéticas (incluso «sin azúcares añadidos» en el caso de los zumos).",
+      "Bollería, pasteles y chucherías a diario.",
+      "Pan blanco y arroz blanco en gran cantidad.",
+      "Alcohol (y nunca en ayunas si tomas un tratamiento que baja el azúcar)."
+     ]
+    },
+    {
+     "note": "Un hidrato cocinado y luego enfriado (arroz, pasta, patatas en ensalada) sube menos el azúcar: es el almidón resistente. La pasta «al dente» también.",
+     "titre": "Truco de experto"
+    }
+   ],
+   "attention": [
+    "**¿Tienes tratamiento** (insulina, sulfonilureas, glinidas…)? Cambiar tu alimentación puede bajar **demasiado** tu azúcar (hipoglucemia: sudores, temblores, hambre repentina). Háblalo con tu médico **antes**.",
+    "Estos consejos son para la diabetes **tipo 2**. La diabetes tipo 1 requiere un seguimiento especializado (cálculo de hidratos e insulina)."
+   ],
+   "menu": [
+    [
+     "Lunes",
+     "[Pollo al limón](#recette/poulet-citron) + verduras asadas + 1 puño de arroz integral",
+     "[Minestrone](#recette/minestrone) + 1 huevo duro + queso fresco batido"
+    ],
+    [
+     "Martes",
+     "[Ensalada de lentejas](#recette/salade-lentilles) + crudités + 1 yogur",
+     "[Papillote de pescado](#recette/papillote) + judías verdes + 1 patata"
+    ],
+    [
+     "Miércoles",
+     "[Chili sin carne](#recette/chili) + ensalada verde",
+     "[Tortilla de espinacas y queso de cabra](#recette/omelette-epinards) + pisto + 1 rebanada de pan integral"
+    ],
+    [
+     "Jueves",
+     "[Buddha bowl](#recette/buddha-bowl)",
+     "[Crema de calabaza](#recette/potimarron) + 30 g de queso + pan integral"
+    ],
+    [
+     "Viernes",
+     "[Pollo tandoori](#recette/tandoori) + coliflor asada + 1 puño de arroz",
+     "[Tabulé de quinoa](#recette/taboule-quinoa) + 1 huevo"
+    ],
+    [
+     "Sábado",
+     "[Arroz salteado con verduras](#recette/riz-saute) (arroz del día anterior)",
+     "Comida de placer, en ración normal, con una ensalada de entrante"
+    ],
+    [
+     "Domingo",
+     "[Gratinado de coliflor](#recette/gratin-choufleur) + ensalada",
+     "[Dal](#recette/dahl) + verduras + 1 yogur natural"
+    ]
+   ],
+   "petitdej": [
+    "Pan integral + 2 huevos + tomate.",
+    "Queso fresco batido + semillas (chía, lino) + frutos rojos.",
+    "[Porridge](#recette/porridge) con una fruta pequeña, sin azúcar añadido.",
+    "[Pudin de chía](#recette/chia-pudding)."
+   ],
+   "liens": [
+    "ameli-diabete",
+    "federation-diabetiques",
+    "afdn"
+   ]
+  },
+  {
+   "id": "vegan",
+   "em": "🌱",
+   "nom": "Vegano",
+   "court": "Vegano",
+   "resume": "Ningún producto animal: combinar bien para que no falte nada.",
+   "texte": [
+    "Una alimentación vegana excluye carne, pescado, huevos, lácteos y miel. Puede ser muy sana, **siempre que esté bien planteada**.",
+    {
+     "h3": "✅ Proteínas en cada comida"
+    },
+    {
+     "ul": [
+      "**Legumbres**: lentejas, garbanzos, alubias, guisantes secos.",
+      "**Soja**: tofu, tempeh, bebida y yogur de soja enriquecidos en calcio.",
+      "**Cereales + legumbres** a lo largo del día (arroz + lentejas, cuscús + garbanzos): las proteínas se complementan.",
+      "Frutos secos y semillas: nueces, almendras, pipas de calabaza, chía, lino."
+     ]
+    },
+    {
+     "h3": "⚠️ Los nutrientes a vigilar"
+    },
+    {
+     "ul": [
+      "**Vitamina B12: un suplemento es OBLIGATORIO.** No existe en los vegetales. Su carencia daña los nervios y la sangre. Pregunta a tu farmacéutico o a tu médico.",
+      "**Hierro**: legumbres, tofu, espinacas, semillas. Con un alimento rico en vitamina C (cítricos, pimiento, kiwi) para absorberlo mejor, y sin té ni café durante la comida.",
+      "**Calcio**: bebidas vegetales enriquecidas, tofu con calcio, aguas minerales ricas en calcio, almendras, coles.",
+      "**Omega-3**: 1 cucharada de aceite de colza o de lino al día, nueces, semillas de chía.",
+      "**Yodo**: sal yodada, algas (con moderación).",
+      "**Vitamina D**: como todo el mundo en invierno, háblalo con tu médico."
+     ]
+    }
+   ],
+   "attention": "Niños, adolescentes, embarazadas o mujeres que dan el pecho, personas mayores: una alimentación vegana debe tener seguimiento de un profesional de la salud.",
+   "menu": [
+    [
+     "Lunes",
+     "[Dal de lentejas](#recette/dahl) + arroz + zanahoria rallada",
+     "[Pisto](#recette/ratatouille) + garbanzos + cuscús"
+    ],
+    [
+     "Martes",
+     "[Buddha bowl de quinoa](#recette/buddha-bowl)",
+     "[Crema de calabaza](#recette/potimarron) + pan + [hummus](#recette/houmous)"
+    ],
+    [
+     "Miércoles",
+     "[Chili sin carne](#recette/chili) + arroz",
+     "[Tofu salteado con verduras](#recette/tofu-saute) + fideos de arroz"
+    ],
+    [
+     "Jueves",
+     "Sobras de chili en una tortilla de maíz + ensalada",
+     "[Minestrone](#recette/minestrone)"
+    ],
+    [
+     "Viernes",
+     "[Curry de garbanzos y espinacas](#recette/curry-pois-chiches) + arroz",
+     "[Tabulé de quinoa](#recette/taboule-quinoa) + hummus"
+    ],
+    [
+     "Sábado",
+     "[Boloñesa de lentejas](#recette/bolo-lentilles) + pasta",
+     "Comida de placer (pizza vegetal, hamburguesa de verduras…)"
+    ],
+    [
+     "Domingo",
+     "[Ensalada de lentejas](#recette/salade-lentilles) + crudités",
+     "[Gazpacho](#recette/gaspacho) o sopa + pan + hummus"
+    ]
+   ],
+   "petitdej": [
+    "[Porridge](#recette/porridge) con bebida de soja.",
+    "[Pudin de chía](#recette/chia-pudding).",
+    "Pan integral + crema de almendra o de cacahuete + 1 fruta + yogur de soja."
+   ],
+   "liens": [
+    "vegetarisme",
+    "anses",
+    "afdn"
+   ]
+  },
+  {
+   "id": "sansgluten",
+   "em": "🌾",
+   "nom": "Sin gluten",
+   "court": "Sin gluten",
+   "resume": "Para la celiaquía o una intolerancia: sin trigo, cebada ni centeno.",
+   "texte": [
+    "El gluten es una proteína del **trigo** (y de la espelta y el kamut), de la **cebada** y del **centeno**. Para las personas con **celiaquía**, incluso una miga daña el intestino: la dieta debe ser estricta y de por vida.",
+    {
+     "h3": "✅ Sin gluten por naturaleza"
+    },
+    {
+     "ul": [
+      "Arroz, maíz, patatas, boniatos, quinoa, trigo sarraceno, mijo, polenta.",
+      "Todas las verduras, frutas, legumbres, huevos, carnes y pescados al natural, lácteos naturales.",
+      "Avena: solo si está **certificada sin gluten** (si no, suele estar contaminada)."
+     ]
+    },
+    {
+     "h3": "🔍 Las trampas"
+    },
+    {
+     "ul": [
+      "Salsas, pastillas de caldo, platos preparados, embutidos, salsa de soja (mejor **tamari**), cerveza.",
+      "Lee siempre la lista de ingredientes: el logo de la **espiga barrada** es una referencia fiable.",
+      "En casa: tostadora, tabla y colador aparte si alguien come con gluten."
+     ]
+    },
+    {
+     "note": "No empieces una dieta sin gluten **antes** de hacerte las pruebas (análisis de sangre, a veces biopsia): si no, el diagnóstico de celiaquía se vuelve imposible. Sin enfermedad ni intolerancia, comer sin gluten no tiene ningún beneficio probado para adelgazar.",
+     "titre": "Importante"
+    }
+   ],
+   "attention": "Dolor de barriga, diarreas, cansancio, anemia: háblalo con tu médico antes de quitar el gluten.",
+   "menu": [
+    [
+     "Lunes",
+     "[Chakchuka](#recette/chakchouka) + arroz",
+     "[Crema de calabaza](#recette/potimarron) + [crep de trigo sarraceno](#recette/galettes-sarrasin) con queso"
+    ],
+    [
+     "Martes",
+     "[Pollo al limón](#recette/poulet-citron) + patatas",
+     "[Dal](#recette/dahl) + arroz + yogur"
+    ],
+    [
+     "Miércoles",
+     "[Buddha bowl de quinoa](#recette/buddha-bowl)",
+     "[Papillote de pescado](#recette/papillote) + polenta + verduras"
+    ],
+    [
+     "Jueves",
+     "[Tortilla de patatas](#recette/tortilla) + ensalada",
+     "[Curry de garbanzos y espinacas](#recette/curry-pois-chiches) + arroz"
+    ],
+    [
+     "Viernes",
+     "[Pollo tandoori](#recette/tandoori) + arroz + zanahorias",
+     "[Tabulé de quinoa](#recette/taboule-quinoa) + 1 huevo"
+    ],
+    [
+     "Sábado",
+     "[Chili sin carne](#recette/chili) + arroz",
+     "Comida de placer (pizza o hamburguesa sin gluten)"
+    ],
+    [
+     "Domingo",
+     "[Tortilla de espinacas y queso de cabra](#recette/omelette-epinards) + patatas",
+     "[Ensalada de lentejas](#recette/salade-lentilles) + [hummus](#recette/houmous) + crudités"
+    ]
+   ],
+   "petitdej": [
+    "Tortitas de arroz o pan sin gluten + 2 huevos + 1 fruta.",
+    "Queso fresco batido + copos de avena certificados sin gluten (o de quinoa) + fruta.",
+    "[Pudin de chía](#recette/chia-pudding)."
+   ],
+   "liens": [
+    "afdiag",
+    "afdn"
+   ]
+  },
+  {
+   "id": "vege",
+   "em": "🥚",
+   "nom": "Vegetariano",
+   "court": "Vegetariano",
+   "resume": "Sin carne ni pescado, con huevos y lácteos.",
+   "texte": [
+    "La persona vegetariana no come carne ni pescado, pero mantiene los **huevos** y los **lácteos**. Es una de las formas más sencillas y baratas de comer bien.",
+    {
+     "h3": "✅ Proteínas en cada comida"
+    },
+    {
+     "ul": [
+      "Huevos (hasta 1 al día, o más según tu médico).",
+      "Lácteos: yogur, queso fresco batido, queso.",
+      "Legumbres, tofu.",
+      "Cereales + legumbres a lo largo del día."
+     ]
+    },
+    {
+     "h3": "⚠️ A vigilar"
+    },
+    {
+     "ul": [
+      "**Hierro**: legumbres, huevos, espinacas, con vitamina C (cítricos, kiwi, pimiento).",
+      "**Omega-3**: aceite de colza o de nuez, nueces, semillas de lino y de chía.",
+      "**B12**: los huevos y los lácteos la aportan; si comes pocos, compruébalo con un análisis de sangre."
+     ]
+    }
+   ],
+   "menu": [
+    [
+     "Lunes",
+     "[Chakchuka](#recette/chakchouka) + pan",
+     "[Dal](#recette/dahl) + arroz + yogur"
+    ],
+    [
+     "Martes",
+     "[Ensalada de patata y mozzarella](#recette/salade-mozza) + ensalada verde",
+     "[Pisto](#recette/ratatouille) + 1 huevo frito + cuscús"
+    ],
+    [
+     "Miércoles",
+     "[Tortilla de patatas](#recette/tortilla) + crudités",
+     "[Crema de calabaza](#recette/potimarron) + 2 tostadas con queso de cabra"
+    ],
+    [
+     "Jueves",
+     "[Curry de garbanzos y espinacas](#recette/curry-pois-chiches) + arroz",
+     "[Creps de trigo sarraceno](#recette/galettes-sarrasin) con huevo y queso + ensalada"
+    ],
+    [
+     "Viernes",
+     "[Arroz salteado con verduras y huevo](#recette/riz-saute)",
+     "[Okonomiyaki](#recette/okonomiyaki) sin gambas + queso fresco batido"
+    ],
+    [
+     "Sábado",
+     "[Boloñesa de lentejas](#recette/bolo-lentilles) + pasta + parmesano",
+     "Comida de placer"
+    ],
+    [
+     "Domingo",
+     "[Gratinado de coliflor](#recette/gratin-choufleur) + ensalada",
+     "Plato de mezze: [hummus](#recette/houmous) + crudités + huevo duro + pan de pita"
+    ]
+   ],
+   "petitdej": [
+    "Queso fresco batido + avena + fruta.",
+    "Pan integral + 2 huevos + 1 fruta.",
+    "[Tortitas de plátano y avena](#recette/pancakes-avoine)."
+   ],
+   "liens": [
+    "vegetarisme",
+    "afdn"
+   ]
+  }
+ ],
+ "menu_base": [
+  [
+   "Lunes",
+   "Pollo asado + patatas + verduras salteadas",
+   "Chakchuka + 1 rebanada de pan"
+  ],
+  [
+   "Martes",
+   "Ensalada completa (sobras de pollo, patatas, tomates)",
+   "Dal de lentejas + arroz + yogur"
+  ],
+  [
+   "Miércoles",
+   "Sobras de dal + zanahoria rallada + queso fresco batido",
+   "Papillote de pescado + patatas + ensalada"
+  ],
+  [
+   "Jueves",
+   "Tortilla de patatas + ensalada de tomate",
+   "Crema de calabaza + 2 tostadas con queso de cabra"
+  ],
+  [
+   "Viernes",
+   "Pollo tandoori + arroz + zanahorias",
+   "Sobras de tortilla + crudités + queso fresco batido"
+  ],
+  [
+   "Sábado",
+   "Okonomiyaki + crudités",
+   "Comida de placer"
+  ],
+  [
+   "Domingo",
+   "Gratinado de coliflor + 2 lonchas de jamón",
+   "Hummus + crudités + huevo duro + pan de pita"
+  ]
+ ],
+ "sections": [
+  {
+   "em": "🍽️",
+   "titre": "El plato en 3 partes (la base de todo)",
+   "texte": [
+    {
+     "table": {
+      "head": [
+       "Parte del plato",
+       "Qué",
+       "Referencia de ración"
+      ],
+      "rows": [
+       [
+        "**La mitad**",
+        "Verduras (frescas, congeladas, en sopa, en ensalada)",
+        "A voluntad"
+       ],
+       [
+        "**Un cuarto**",
+        "Proteínas: carne, pescado, huevos, queso fresco batido, tofu, legumbres",
+        "De 100 a 150 g de carne cocinada (el tamaño de tu palma), o 2 a 3 huevos"
+       ],
+       [
+        "**Un cuarto**",
+        "Hidratos: patatas, arroz, pasta, pan, cuscús, quinoa",
+        "1 o 2 puños cerrados de hidratos cocinados"
+       ],
+       [
+        "Además",
+        "Grasa",
+        "1 cucharada de aceite por comida (oliva, colza)"
+       ],
+       [
+        "Además",
+        "Queso",
+        "Unos 30 g (2 dedos de grosor)"
+       ]
+      ]
+     }
+    },
+    "No hace falta pesar ni contar calorías: tu mano es tu báscula."
+   ]
+  },
+  {
+   "em": "🪄",
+   "titre": "25 trucos para perder peso con suavidad",
+   "texte": [
+    "Ninguno de estos trucos es una privación. Elige **2 o 3** y añade uno nuevo cada 2 semanas.",
+    {
+     "h3": "En la mesa"
+    },
+    {
+     "ul": [
+      "**Empieza por las verduras** (crudités, sopa): calman el hambre.",
+      "**Come despacio**: el cerebro tarda unos 20 minutos en notar que ya no tenemos hambre. Deja el tenedor entre bocado y bocado.",
+      "**Un plato más pequeño**: el mismo plato lleno, pero menos comida.",
+      "**Sin pantallas en la mesa**: delante de una pantalla, comemos más sin darnos cuenta.",
+      "**Un vaso grande de agua** antes de comer.",
+      "**No repitas enseguida**: espera 10 minutos. A menudo, las ganas se pasan.",
+      "**Proteínas en cada comida** (huevos, lácteos, legumbres, carne, pescado): sacian.",
+      "**Pan, arroz y pasta integrales**: sacian durante más tiempo."
+     ]
+    },
+    {
+     "h3": "Durante el día"
+    },
+    {
+     "ul": [
+      "**No te saltes la comida del mediodía**: es la mejor manera de picotear por la tarde.",
+      "**Una merienda prevista** hacia las 16 h (fruta, yogur) mejor que un paquete de galletas por sorpresa.",
+      "**¿Hambre o antojo?** Espera 10 minutos con un vaso de agua. El hambre de verdad se queda, el antojo se va.",
+      "**Lávate los dientes** después de cenar: la señal de «cocina cerrada».",
+      "**Camina 10 minutos después de comer**: excelente para el azúcar en sangre.",
+      "**Duerme lo suficiente**: el cansancio da hambre de dulce."
+     ]
+    },
+    {
+     "h3": "En la compra y en casa"
+    },
+    {
+     "ul": [
+      "**Nunca vayas a la compra con el estómago vacío.**",
+      "**Una lista**, y te ciñes a ella.",
+      "**Lo que no está en el armario no se picotea.** Las galletas, cómpralas en poca cantidad.",
+      "**La fruta bien a la vista** en la mesa, las galletas guardadas arriba del armario.",
+      "**Cocina por adelantado** el domingo: por la noche, ya no hace falta pedir comida.",
+      "**Escanea los productos** con una app gratuita como Open Food Facts (o Yuka) para comparar."
+     ]
+    },
+    {
+     "h3": "En la cabeza"
+    },
+    {
+     "ul": [
+      "**Ningún alimento prohibido**: lo prohibido da ganas. Mantenemos nuestros placeres, en menor cantidad.",
+      "**Un desliz no es un fracaso**: la siguiente comida es normal, y ya está.",
+      "**Pésate una vez por semana**, no todos los días: el peso varía con el agua.",
+      "**Mira tus esfuerzos**, no solo la báscula: tu cintura, tu energía, tu aliento.",
+      "**Desconfía de las dietas milagro**: lo que se va rápido vuelve rápido. [Las estafas que evitar](#theme/arnaques)."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "📏",
+   "titre": "Las 6 reglas de la dieta suave",
+   "texte": [
+    {
+     "steps": [
+      "**El plato en 3 partes**, a mediodía y por la noche.",
+      "**Una ración de carne o pescado al día.** La otra comida: huevos, queso, lácteos o legumbres. Mejor para la salud y para el bolsillo.",
+      "**No saltarse la comida del mediodía.** Es al saltarse una comida cuando se picotea. Ten siempre un «mediodía de emergencia» listo en 5 minutos.",
+      "**Cuidar lo que se bebe**: agua a voluntad, zumo 1 vaso pequeño cada dos días (una fruta entera los otros días), refrescos rara vez, alcohol de vez en cuando.",
+      "**Una comida de placer por semana**, sin culpa.",
+      "**Ir poco a poco**: ni ayunos ni dietas brutales. De 0,5 a 2 kg al mes."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🥤",
+   "titre": "Lo que bebemos",
+   "texte": [
+    {
+     "ul": [
+      "**El agua**: la única bebida imprescindible. La del grifo está controlada y es barata. Las aguas con gas muy saladas: para alternar.",
+      "**Café y té**: sin azúcar o con edulcorante, y nada después de las 14 h (por el sueño).",
+      "**Zumos**: incluso «100 % exprimido», es azúcar sin la fibra. Un vaso pequeño de vez en cuando; si no, una fruta entera.",
+      "**Refrescos**: un vaso de refresco = unos 7 terrones de azúcar. Versión zero para la transición, y luego agua con gas con limón.",
+      "**Alcohol**: como máximo 2 copas al día y no todos los días (referencia de las autoridades sanitarias francesas; cuanto menos, mejor). Aporta muchas calorías y estropea el sueño."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🎉",
+   "titre": "Comida de placer y dulces, sin culpa",
+   "texte": [
+    "Una comida de placer por semana **forma parte del programa**: no es «hacer trampa». Pizza, hamburguesa, restaurante, plato de fiesta: tú eliges.",
+    {
+     "steps": [
+      "**Nada que compensar**: no te saltas comidas antes ni después, no haces más deporte para «recuperar».",
+      "**Saborearla**: sentado, despacio, sin pantallas. Se disfruta más y uno se sacia antes.",
+      "**Una comida, no un fin de semana**: luego retomamos el ritmo normal sin pensarlo."
+     ]
+    },
+    {
+     "h3": "Tu capricho dulce diario: la transición suave"
+    },
+    "¿Un helado, un chocolate, un pastel cada día? No hace falta dejarlo. Ejemplo para un helado al día:",
+    {
+     "table": {
+      "head": [
+       "Período",
+       "Tu dulce favorito",
+       "Los otros días"
+      ],
+      "rows": [
+       [
+        "Semanas 1-2",
+        "4 por semana",
+        "Sorbete o fruta"
+       ],
+       [
+        "Semanas 3-4",
+        "3 por semana",
+        "Sorbete, [helado casero de plátano](#recette/glace-banane), queso fresco batido con fruta"
+       ],
+       [
+        "Después",
+        "3 como máximo, cuando de verdad te apetezca",
+        "Lo que más te guste de las opciones"
+       ]
+      ]
+     }
+    },
+    "Trucos: las versiones «mini» dan el mismo sabor en una ración más pequeña. No guardes más de 2 o 3 en reserva: es más fácil elegir cuando la caja no está llena.",
+    {
+     "note": "Si un día comes más de lo previsto, **no es un fracaso**. Al día siguiente, simplemente retomas el plan.",
+     "titre": "Recuérdalo"
+    }
+   ]
+  },
+  {
+   "em": "⚡",
+   "titre": "5 «mediodías de emergencia» en 5 minutos",
+   "texte": [
+    {
+     "ul": [
+      "Queso fresco batido + avena + fruta.",
+      "2 huevos revueltos + sobras de verduras + 1 rebanada de pan.",
+      "Una ración de sopa y una de dal sacadas de la nevera.",
+      "[Ensalada de patata, tomate y mozzarella](#recette/salade-mozza).",
+      "Tortitas o pan + [hummus](#recette/houmous) + crudités + 1 yogur."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🍎",
+   "titre": "Meriendas que no hunden la atención",
+   "texte": [
+    "Si tienes hambre hacia las 16-17 h, una merienda evita llegar hambriento a la cena:",
+    {
+     "ul": [
+      "1 fruta + un puñado de almendras o nueces (unas 15).",
+      "1 yogur o queso fresco batido.",
+      "1 vaso de leche (o de soja).",
+      "1 rebanada de pan integral + un poco de queso.",
+      "Palitos de zanahoria + hummus."
+     ]
+    },
+    "A evitar cuando tienes que concentrarte: galletas, barritas de chocolate, refrescos. El azúcar rápido da un subidón… y luego una bajada de energía y de atención 1 hora después."
+   ]
+  },
+  {
+   "em": "🧠",
+   "titre": "Comer para el cerebro (omega-3 baratos)",
+   "texte": [
+    "El cerebro está hecho en gran parte de grasas, entre ellas los **omega-3**. Se encuentran en:",
+    {
+     "ul": [
+      "**Aceite de colza o de nuez**: 1 o 2 cucharadas al día, en aliño (no para cocinar a fuego fuerte). ¡Lo más barato!",
+      "**Nueces**: un puñadito.",
+      "**Semillas de lino molidas o de chía**: 1 cucharada en un yogur.",
+      "**Pescado azul** (salmón, caballa, sardinas, arenque): 1 vez por semana, en lata es perfecto. (Gota: solo de vez en cuando.)",
+      "**Huevos** enriquecidos en omega-3 (gallinas alimentadas con lino)."
+     ]
+    },
+    "Los otros amigos del cerebro: las verduras de hoja verde, los frutos rojos, las legumbres, los cereales integrales. Ningún alimento hace milagros solo: lo que cuenta es el conjunto del plato (como en la dieta mediterránea, la más estudiada)."
+   ]
+  },
+  {
+   "em": "☕",
+   "titre": "La cafeína bien usada",
+   "texte": [
+    {
+     "ul": [
+      "Solo **por la mañana**, y **nada después de las 14 h**.",
+      "Si puedes, el 1.er café de 60 a 90 minutos después de despertarte.",
+      "Como máximo de 3 a 4 cafés al día (400 mg de cafeína para un adulto sano), menos si eres ansioso o sensible.",
+      "El té verde tiene menos cafeína y L-teanina, que suaviza el efecto."
+     ]
+    },
+    {
+     "go": "#technique/cafeine",
+     "label": "Saber más"
+    }
+   ]
+  },
+  {
+   "em": "🌙",
+   "titre": "La cena y el sueño",
+   "texte": [
+    {
+     "ul": [
+      "Cenar **de 2 a 3 h antes de acostarse**, más bien ligero.",
+      "Los hidratos por la noche a menudo ayudan a dormirse.",
+      "Kiwis, leche caliente, infusión: pequeñas ayudas.",
+      "Nada de alcohol para «dormir mejor»: estropea la 2.ª parte de la noche."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "😋",
+   "titre": "¿Hambre o antojo? Comer con atención plena",
+   "texte": [
+    "Antes de comer fuera de las comidas, hazte una pregunta: **«¿Tengo hambre en la barriga o ganas en la cabeza?»**",
+    {
+     "ul": [
+      "**Hambre de verdad**: sube poco a poco, la barriga hace ruido, cualquier alimento valdría.",
+      "**Antojo** (aburrimiento, estrés, cansancio, tristeza): llega de golpe, y queremos un alimento concreto (a menudo dulce o graso)."
+     ]
+    },
+    "Para un antojo: espera 10 minutos, bebe un vaso de agua, haz la respiración [Suspiro fisiológico](#respiration/soupir) o camina 5 minutos. Si el antojo sigue ahí, come una **ración pequeña**, sentado, despacio, saboreando, sin culpa.",
+    {
+     "steps": [
+      "Come sentado, sin pantallas.",
+      "Deja el tenedor entre bocado y bocado.",
+      "Mastica bien: el cerebro tarda unos 20 minutos en notar que estamos saciados.",
+      "Para cuando ya no tengas hambre, no cuando el plato esté vacío."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🛒",
+   "titre": "Lista de la compra para la semana (1 persona)",
+   "texte": [
+    "Coge las marcas del súper o las más baratas: en estos productos básicos, la diferencia de sabor es pequeña.",
+    {
+     "h3": "Fresco"
+    },
+    {
+     "ul": [
+      "Huevos: 1 caja de 18",
+      "Queso fresco batido: 2 tarrinas de 1 kg",
+      "Yogures naturales: 1 pack de 8",
+      "Feta, queso de cabra, mozzarella: 1 de cada",
+      "Jamón cocido: 2 lonchas",
+      "Pollo: unos 900 g (o tofu si eres vegetariano)"
+     ]
+    },
+    {
+     "h3": "Congelados"
+    },
+    {
+     "ul": [
+      "Pescado blanco: 1 bolsa",
+      "Salteado de verduras o pimientos: 1 kg",
+      "Espinacas: 1 bolsa",
+      "Frutos rojos: 1 bolsa"
+     ]
+    },
+    {
+     "h3": "Frutas y verduras"
+    },
+    {
+     "ul": [
+      "Patatas: 2,5 kg",
+      "Cebollas, ajos, zanahorias",
+      "Calabacines, tomates, lechuga, coliflor, calabaza, col",
+      "Limones, kiwis, naranjas, manzanas, plátanos"
+     ]
+    },
+    {
+     "h3": "Despensa"
+    },
+    {
+     "ul": [
+      "Lentejas rojas y pardinas, garbanzos y alubias rojas en bote",
+      "Tomate triturado: 3 latas",
+      "Arroz, quinoa, pasta integral, copos de avena",
+      "Pan integral",
+      "Aceite de colza y de oliva, caldo de verduras",
+      "Especias: comino, pimentón, curry, cúrcuma, canela"
+     ]
+    }
+   ]
+  },
+  {
+   "em": "🔄",
+   "titre": "Sustituciones (si no tienes…)",
+   "texte": [
+    {
+     "table": {
+      "head": [
+       "Si no tienes…",
+       "Usa…"
+      ],
+      "rows": [
+       [
+        "Verduras frescas (caras en invierno)",
+        "Salteado de verduras congelado"
+       ],
+       [
+        "Pollo",
+        "2 huevos, 2 lonchas de jamón, tofu o dal"
+       ],
+       [
+        "Gambas o calamares",
+        "Pollo, huevos o tofu"
+       ],
+       [
+        "Feta",
+        "Queso de cabra o mozzarella"
+       ],
+       [
+        "Lentejas rojas",
+        "Garbanzos en bote"
+       ],
+       [
+        "Calabaza",
+        "Zanahorias o calabaza violín"
+       ],
+       [
+        "Arroz",
+        "Patatas, cuscús, quinoa o pasta"
+       ],
+       [
+        "Pan de pita",
+        "Pan integral, tortitas de arroz"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "em": "💶",
+   "titre": "Trucos para poco presupuesto",
+   "texte": [
+    {
+     "ul": [
+      "Las verduras congeladas al natural suelen costar menos que las frescas en invierno, y se conservan mucho tiempo.",
+      "Los huevos, las lentejas y los garbanzos son las proteínas más baratas.",
+      "Cocinar 3 o 4 raciones de una vez evita el desperdicio cuando se vive solo (y se pueden congelar).",
+      "El domingo, 1 hora de cocina (una sopa, un dal, un pollo, unas patatas) = la semana medio preparada.",
+      "El agua del grifo es casi gratis."
+     ]
+    }
+   ]
+  },
+  {
+   "em": "📊",
+   "titre": "Seguir tus progresos y ajustar",
+   "texte": [
+    "⚖️ **Necesitas una báscula** (una sencilla basta). **Pésate una vez por semana, o cada 15 días**: el mismo día, por la mañana, después de ir al baño, antes de comer, con la misma báscula. No todos los días: el peso varía de 1 a 2 kg de un día a otro. El **perímetro de cintura** (a la altura del ombligo) una vez al mes.",
+    {
+     "table": {
+      "head": [
+       "Lo que observas en 4 semanas",
+       "Lo que cambiamos (una sola cosa a la vez)"
+      ],
+      "rows": [
+       [
+        "Menos de 1 kg perdido",
+        "UNA cosa: un dulce menos por semana, O un hidrato un poco más pequeño por la noche, O 10 min más de caminar."
+       ],
+       [
+        "Entre 1 y 3 kg perdidos",
+        "Perfecto, no cambiamos nada."
+       ],
+       [
+        "Más de 1 kg perdido cada semana, 3 semanas seguidas",
+        "Demasiado rápido: añade un poco de hidratos o una merienda."
+       ],
+       [
+        "Mucha hambre, cansancio, ganas de picotear",
+        "Más verduras y proteínas en las comidas, no te saltes el mediodía, añade la merienda de las 16 h."
+       ],
+       [
+        "El peso no se mueve durante 3 semanas",
+        "Es normal de vez en cuando (una «meseta»). Mira tu cintura: a menudo baja igualmente."
+       ]
+      ]
+     }
+    },
+    {
+     "go": "#suivi/imc",
+     "label": "⚖️ Anotar mi peso y ver mi IMC"
+    }
+   ]
+  },
+  {
+   "em": "🏷️",
+   "titre": "Leer una etiqueta en 30 segundos",
+   "texte": [
+    {
+     "steps": [
+      "Mira el **Nutri-Score** (A verde = mejor opción, E rojo = a limitar).",
+      "Lee los **3 primeros ingredientes**: son los que más hay. Si el azúcar es uno de ellos, es un producto azucarado.",
+      "Cuanto más corta la lista, menos procesado está el producto, en general.",
+      "Compara **por 100 g**, no «por ración»."
+     ]
+    }
+   ]
+  }
+ ],
+ "fin": [
+  {
+   "note": "Los **dietistas-nutricionistas** (titulación oficial) y los **médicos especialistas en nutrición** son los expertos en alimentación. Comprueba siempre la titulación: hay muchos «coaches» sin formación. Tu médico de cabecera puede orientarte.",
+   "titre": "Que te acompañen"
+  }
+ ],
+ "liens": [
+  "mangerbouger",
+  "afdn",
+  "annuaire-sante",
+  "ciqual",
+  "anses",
+  "openfoodfacts",
+  "yuka"
+ ],
+ "ajout_aide": [
+  {
+   "note": "Tu receta se guarda **en su país** y en las secciones adecuadas (vegano, sin gluten…). Se queda **en tu dispositivo**. Después, un botón te permite **enviarla al creador**: tras revisarla, se añadirá para **todo el mundo** en la próxima actualización.",
+   "titre": "Cómo funciona"
+  }
+ ],
+ "dictons": [
+  {
+   "t": "Poco a poco se va lejos.",
+   "o": "España"
+  },
+  {
+   "t": "Gota a gota se llena la bota.",
+   "o": "España"
+  },
+  {
+   "t": "Solo vas más rápido, acompañado llegas más lejos.",
+   "o": "África"
+  },
+  {
+   "t": "Despacito, despacito, se atrapa al mono.",
+   "o": "África occidental"
+  },
+  {
+   "t": "Después de comer, camina cien pasos.",
+   "o": "China"
+  },
+  {
+   "t": "A buen hambre no hay pan duro.",
+   "o": "España"
+  },
+  {
+   "t": "Barriga llena no escucha consejos.",
+   "o": "La Fontaine"
+  },
+  {
+   "t": "Hay que comer para vivir, y no vivir para comer.",
+   "o": "Molière"
+  },
+  {
+   "t": "Desayuna como un rey, come como un príncipe y cena como un mendigo.",
+   "o": "España"
+  },
+  {
+   "t": "Mente sana en cuerpo sano.",
+   "o": "Juvenal"
+  },
+  {
+   "t": "Consúltalo con la almohada.",
+   "o": "España"
+  },
+  {
+   "t": "Lo cortés no quita lo valiente.",
+   "o": "España"
+  }
+ ],
+ "astuces_cuisine": [
+  {
+   "em": "⏱️",
+   "titre": "Ganar tiempo",
+   "liste": [
+    "Cuece el doble de arroz, pasta o lentejas: la mitad sirve para el día siguiente (arroz salteado, ensalada).",
+    "El domingo, lava y corta tus verduras para 3 días: en un táper cerrado, en la nevera.",
+    "Congelados al natural (espinacas, judías, guisantes) = tan buenos como frescos, y ya listos.",
+    "Una bandeja al horno para todo: verduras + pollo o garbanzos, 30 min, un solo cacharro.",
+    "Ten siempre: huevos, botes de garbanzos, tomate triturado, atún, copos de avena. Con eso, siempre hay una comida posible."
+   ]
+  },
+  {
+   "em": "🥗",
+   "titre": "Menos grasa, menos azúcar, menos sal",
+   "liste": [
+    "Mide el aceite con la cuchara en vez de echarlo de la botella.",
+    "Sustituye la mitad de la nata por queso fresco batido o yogur (fuera del fuego, si no se corta).",
+    "¿Menos sal? Más limón, hierbas, ajo, especias: el sabor se mantiene.",
+    "En un bizcocho, puedes quitar un tercio del azúcar sin que nadie lo note.",
+    "Plátano muy maduro o compota = azúcar natural para los bizcochos.",
+    "Horno o sartén antiadherente mejor que freidora: patatas, rollitos, falafel quedan muy bien al horno."
+   ]
+  },
+  {
+   "em": "🧊",
+   "titre": "Conservar bien",
+   "liste": [
+    "Sobras: a la nevera en menos de 2 horas, y a comer en 2 o 3 días.",
+    "Hierbas frescas: en un vaso de agua como un ramo, o picadas y congeladas en aceite en una cubitera.",
+    "Plátanos muy maduros: pelados y congelados, para batidos y helado al momento.",
+    "Pan duro: pan rallado, picatostes, torrijas. No se tira.",
+    "Jengibre: en el congelador, se ralla todavía mejor.",
+    "Apunta la fecha en lo que congelas (basta un trozo de cinta adhesiva)."
+   ]
+  },
+  {
+   "em": "🛟",
+   "titre": "Arreglar un desastre",
+   "liste": [
+    "¿Demasiado salado? Añade una patata cruda en trozos 10 min, o alarga con agua, tomate o nata ligera.",
+    "¿Demasiado picante? Yogur, leche de coco o un poco de azúcar apagan el fuego.",
+    "¿Salsa demasiado líquida? 1 cucharadita de maicena disuelta en un poco de agua fría, y 1 min de hervor.",
+    "¿Salsa demasiado espesa? Un poco de agua caliente o caldo.",
+    "¿Mayonesa cortada? Empieza de nuevo con una yema nueva y añade la antigua poco a poco.",
+    "¿Pasta pegada? Pásala por agua caliente y añade un chorrito de aceite."
+   ]
+  },
+  {
+   "em": "🧼",
+   "titre": "Higiene y seguridad",
+   "liste": [
+    "Una tabla para la carne cruda y otra para las verduras.",
+    "El pollo debe estar bien hecho por dentro: nada rosa, el jugo sale claro.",
+    "Lávate las manos después de tocar carne, pescado o huevos crudos.",
+    "No descongeles a temperatura ambiente: en la nevera la víspera, o en el microondas.",
+    "Sartén que arde: tapa encima y apaga el fuego. Nunca agua sobre aceite ardiendo."
+   ]
+  },
+  {
+   "em": "💶",
+   "titre": "Poco presupuesto",
+   "liste": [
+    "Las verduras de temporada son más baratas y más sabrosas.",
+    "Legumbres (lentejas, garbanzos, alubias) = las proteínas más baratas.",
+    "Compra a granel o en paquete grande lo que se conserva (arroz, pasta, copos, legumbres).",
+    "Las frutas y verduras «feas» en oferta son perfectas para sopas y compotas.",
+    "Una gallina o un pollo entero: 1 asado, luego sobras para una ensalada, y luego un caldo con la carcasa."
+   ]
+  },
+  {
+   "em": "👩‍🍳",
+   "titre": "Los gestos básicos",
+   "liste": [
+    "Cuchillo bien afilado = menos riesgo de cortarse (no resbala).",
+    "Dedos doblados en «garra» al cortar: la hoja roza los nudillos, no las yemas.",
+    "Las cebollas hacen llorar menos si salen de la nevera.",
+    "La pasta: 1 litro de agua por 100 g, sal cuando hierve, y pruébala 1 minuto antes del tiempo indicado.",
+    "Carne: sácala 20 min antes de cocinarla y déjala reposar 5 min después.",
+    "Lee toda la receta antes de empezar y saca todos los ingredientes: es el secreto de los chefs."
+   ]
+  }
+ ],
+ "grand_mere": {
+  "intro": "Los trucos de nuestras abuelas, ordenados con honestidad: lo que funciona, lo que puede ayudar y lo que es un mito. **Un remedio de la abuela nunca sustituye a un médico.** Si dura más de unos días, empeora, o hay fiebre alta, dolor intenso o se trata de un bebé: consulta.",
+  "astuces": [
+   {
+    "em": "🏠",
+    "titre": "En la cocina",
+    "liste": [
+     "¿Huevo fresco o no? Mételo en agua: se hunde tumbado = fresco; se pone de pie = a comer pronto; flota = a la basura.",
+     "Ajo más digestivo: quita el germen verde del centro.",
+     "Pan duro: pásalo por agua y 5 min al horno, vuelve a quedar crujiente.",
+     "Lechuga mustia: 15 min en agua muy fría, y se recupera.",
+     "Olor a cebolla en los dedos: frótalos en acero inoxidable (grifo, cuchara) bajo agua fría.",
+     "Arroz que no se pega: acláralo antes de cocerlo.",
+     "Limón más jugoso: hazlo rodar por la mesa apretando antes de exprimirlo.",
+     "Leche que no se sale: una cuchara de madera atravesada sobre el cazo."
+    ]
+   },
+   {
+    "em": "🧽",
+    "titre": "En casa",
+    "liste": [
+     "Bicarbonato + vinagre blanco: desatascar suavemente un fregadero (y luego agua caliente).",
+     "Vinagre blanco diluido: quitar la cal del hervidor y la cafetera (aclara bien).",
+     "Bicarbonato en un platito: quita los olores de la nevera.",
+     "Limón cortado + agua 2 min en el microondas: la suciedad se despega sola.",
+     "Atención: NUNCA mezcles vinagre o ácido con lejía (gas tóxico)."
+    ]
+   }
+  ],
+  "remedes": [
+   {
+    "nom": "Miel para la tos",
+    "pour": "Tos seca, garganta que pica",
+    "comment": "1 cucharadita de miel, sola o en una bebida tibia, por la noche.",
+    "preuve": "Probado (tos en niños y adultos, algo mejor que nada)",
+    "attention": "NUNCA antes de 1 año (riesgo de botulismo). Diabetes: cuéntala como azúcar."
+   },
+   {
+    "nom": "Jengibre contra las náuseas",
+    "pour": "Mareo en el transporte, náuseas",
+    "comment": "Infusión de jengibre fresco (3 rodajas 10 min en agua caliente) o un trozo para masticar.",
+    "preuve": "Probado (efecto moderado)",
+    "attention": "Con anticoagulantes o durante el embarazo: pregunta antes a tu médico o farmacéutico."
+   },
+   {
+    "nom": "Gárgaras con agua y sal",
+    "pour": "Dolor de garganta",
+    "comment": "1/2 cucharadita de sal en un vaso de agua tibia, gárgaras 30 s, escupe. 3 veces al día.",
+    "preuve": "Puede ayudar (alivia un poco)",
+    "attention": "No para niños pequeños (se lo tragan)."
+   },
+   {
+    "nom": "Caldo de gallina",
+    "pour": "Resfriado, gripe",
+    "comment": "Un tazón de caldo caliente de verduras o de pollo.",
+    "preuve": "Puede ayudar (hidrata, calienta, reconforta)",
+    "attention": "Gota: caldo ligero, nada de caldo de carne muy concentrado."
+   },
+   {
+    "nom": "Menta piperita",
+    "pour": "Barriga hinchada, digestión",
+    "comment": "Una infusión de menta después de comer.",
+    "preuve": "Puede ayudar (colon irritable: pruebas en cápsulas)",
+    "attention": "Puede empeorar el ardor de estómago (reflujo)."
+   },
+   {
+    "nom": "Manzanilla o hierbaluisa por la noche",
+    "pour": "Relajarse antes de dormir",
+    "comment": "Una taza 1 h antes de acostarse.",
+    "preuve": "Poco probado, pero sin peligro y el ritual ayuda",
+    "attention": "Alergia a las asteráceas (ambrosía, margarita): evita la manzanilla."
+   },
+   {
+    "nom": "Frío en un chichón o un esguince",
+    "pour": "Golpe, torcedura",
+    "comment": "Hielo envuelto en un paño (nunca directamente sobre la piel), de 15 a 20 min.",
+    "preuve": "Probado para el dolor",
+    "attention": "Esguince que se hincha mucho o no aguanta el peso: consulta."
+   },
+   {
+    "nom": "Agua fría en una quemadura",
+    "pour": "Quemadura pequeña",
+    "comment": "Agua fría (no helada) de 15 a 20 min, enseguida.",
+    "preuve": "Probado",
+    "attention": "NADA de mantequilla, aceite ni pasta de dientes. Quemadura grande, en la cara o en un niño: 112."
+   },
+   {
+    "nom": "Inhalación de vapor",
+    "pour": "Nariz tapada",
+    "comment": "Una ducha caliente o un bol de agua caliente (no hirviendo) con una toalla.",
+    "preuve": "Puede ayudar un poco",
+    "attention": "Riesgo de quemadura, sobre todo en niños: nunca agua hirviendo. Nada de aceites esenciales en niños."
+   },
+   {
+    "nom": "Ciruelas pasas y agua",
+    "pour": "Estreñimiento",
+    "comment": "De 4 a 6 ciruelas pasas al día + mucha agua + caminar.",
+    "preuve": "Probado (más que la fibra sola)",
+    "attention": "Estreñimiento que dura o con sangre: consulta."
+   },
+   {
+    "nom": "Clavo de olor",
+    "pour": "Dolor de muelas (mientras esperas al dentista)",
+    "comment": "Un clavo de olor colocado cerca de la muela unos minutos.",
+    "preuve": "Puede ayudar un poco (anestésico suave)",
+    "attention": "No cura: pide cita con el dentista."
+   },
+   {
+    "nom": "Arándano rojo",
+    "pour": "Evitar las infecciones de orina que se repiten",
+    "comment": "Zumo sin azúcar añadido o cápsulas.",
+    "preuve": "Pruebas débiles y discutidas",
+    "attention": "Escozor al orinar con fiebre o dolor en la espalda: al médico enseguida. Con anticoagulantes: pregunta al farmacéutico."
+   }
+  ],
+  "mythes": [
+   "«El limón caliente por la mañana desintoxica»: no, de eso se encargan tu hígado y tus riñones. Pero un vaso de agua al despertar está bien.",
+   "«Hay que alimentar un resfriado y matar de hambre la fiebre»: no, come según tu hambre y bebe mucho.",
+   "«Mantequilla en una quemadura»: NO, guarda el calor. Agua fría.",
+   "«Echar la cabeza hacia atrás cuando sangra la nariz»: ¡no! Cabeza inclinada hacia delante, aprieta la nariz 10 min.",
+   "«El alcohol calienta»: no, da sensación de calor pero hace perder calor.",
+   "«El vinagre de manzana adelgaza»: no está probado, y daña el esmalte de los dientes.",
+   "«Las espinacas están llenas de hierro»: ¡un error de coma! Tienen, pero menos que las lentejas.",
+   "«El azúcar pone nerviosos a los niños»: no está probado. Pero demasiado azúcar sigue siendo malo para los dientes y el peso."
+  ],
+  "alicaments": [
+   {
+    "id": "goutte",
+    "em": "🦶",
+    "nom": "Gota (ácido úrico)",
+    "bon": [
+     "Agua: 2 litros al día, para ayudar a los riñones.",
+     "Café, con o sin cafeína.",
+     "Lácteos desnatados: leche, yogur natural, queso fresco batido (2 al día). Ayudan a eliminar el ácido úrico.",
+     "Huevos: proteínas sin purinas.",
+     "Todas las verduras, incluso espinacas, champiñones y espárragos. Lentejas y garbanzos también.",
+     "Cerezas y frutos rojos: menos crisis en varios estudios.",
+     "Vitamina C en el plato: pimiento, kiwi, fresas, cítricos, brócoli.",
+     "Antiinflamatorios suaves: aceite de oliva, colza, nueces, lino, cúrcuma con pimienta, jengibre, ajo.",
+     "Cereales integrales: arroz integral, avena, pan integral."
+    ],
+    "mauvais": [
+     "Cerveza (incluso sin alcohol) y licores.",
+     "Refrescos, zumos azucarados y productos con «jarabe de glucosa-fructosa».",
+     "Vísceras (hígado, riñones, mollejas), caza, embutidos.",
+     "Sardinas, anchoas, arenque, caballa, huevas de pescado.",
+     "El ayuno y las dietas muy estrictas: desencadenan crisis. Pierde peso poco a poco."
+    ],
+    "note": "Comer bien baja el ácido úrico entre un 10 y un 18 % aproximadamente. Es una ayuda real, pero no sustituye al tratamiento de tu médico.",
+    "quoi": "Demasiado ácido úrico en la sangre forma cristales en una articulación. La crisis suele llegar de noche, en el dedo gordo del pie: dolor fuerte, rojez, hinchazón, calor.",
+    "limiter": [
+     "Carne roja y aves: unos 150 g al día.",
+     "Gambas, cangrejo, mejillones y pescado blanco: con moderación.",
+     "Vino: una copita de vez en cuando, nunca durante una crisis.",
+     "Fruta desecada y frutas muy dulces.",
+     "Quesos muy grasos y muy salados.",
+     "Aguas con gas ricas en bicarbonato: pueden ayudar, pero son saladas. Pregunta a tu médico si tienes la tensión alta."
+    ],
+    "crise": [
+     "Reposo, con la pierna en alto.",
+     "Hielo en un paño, de 15 a 20 min.",
+     "Bebe agua.",
+     "Llama a tu médico: puede recetarte un tratamiento para calmar la crisis.",
+     "Si las crisis vuelven, existe un tratamiento de fondo (por ejemplo el alopurinol). Solo lo receta el médico."
+    ]
+   },
+   {
+    "id": "diabete",
+    "em": "🩸",
+    "nom": "Diabetes tipo 2",
+    "bon": [
+     "Verduras en cada comida (la mitad del plato).",
+     "Legumbres (lentejas, garbanzos, alubias): el azúcar sube despacio.",
+     "Cereales integrales en ración pequeña (1 puño).",
+     "Proteínas en cada comida (huevos, pescado, pollo, tofu, yogur).",
+     "Nueces, almendras (1 puñadito).",
+     "Fruta entera mejor que zumo.",
+     "Caminar de 10 a 15 min después de comer."
+    ],
+    "mauvais": [
+     "Bebidas azucaradas, zumos, refrescos (incluso «100 % fruta»).",
+     "Pan blanco, arroz blanco, pasta muy cocida en gran cantidad.",
+     "Galletas, bollería, chucherías.",
+     "Saltarse comidas y luego picotear.",
+     "Alcohol en ayunas (riesgo de hipoglucemia con algunos tratamientos)."
+    ],
+    "note": "La canela o el vinagre no sustituyen a un tratamiento: las pruebas son débiles. Con insulina o sulfonilureas, pregunta a tu médico antes de cambiar tu alimentación."
+   },
+   {
+    "id": "cholesterol",
+    "em": "🫀",
+    "nom": "Colesterol",
+    "bon": [
+     "Copos de avena y cebada (betaglucanos): 3 g al día = unos 60 g de avena.",
+     "Legumbres, de 3 a 4 veces por semana.",
+     "Nueces, almendras: un puñadito al día.",
+     "Aceite de oliva y de colza en lugar de mantequilla.",
+     "Pescado azul (salmón, caballa, sardina) 1 o 2 veces por semana.",
+     "Frutas y verduras, soja."
+    ],
+    "mauvais": [
+     "Embutidos, carnes grasas, mantequilla, nata en exceso.",
+     "Galletas, bollería, platos industriales (grasas ocultas).",
+     "Fritos.",
+     "Los huevos ya no están prohibidos: hasta 1 al día para la mayoría de la gente."
+    ],
+    "note": "Si te han recetado un tratamiento, no lo dejes sin hablar con tu médico."
+   },
+   {
+    "id": "tension",
+    "em": "💓",
+    "nom": "Tensión arterial",
+    "bon": [
+     "Frutas y verduras ricas en potasio (plátano, verduras verdes, tomates, legumbres).",
+     "Lácteos desnatados.",
+     "Hierbas, especias, limón para sustituir la sal.",
+     "Caminar todos los días.",
+     "Dormir bien."
+    ],
+    "mauvais": [
+     "Sal: menos de 5 g al día (1 cucharadita en total). Cuidado con el pan, los embutidos, los quesos, los platos preparados.",
+     "Regaliz (caramelos, bebidas, algunas infusiones): sube la tensión.",
+     "Alcohol.",
+     "Café en gran cantidad si eres sensible."
+    ],
+    "note": "Las sales «dietéticas» de potasio son peligrosas con algunos medicamentos y en caso de enfermedad renal: pregunta antes."
+   },
+   {
+    "id": "medicaments",
+    "em": "💊",
+    "nom": "Atención: alimentos y medicamentos",
+    "bon": [
+     "Di siempre a tu farmacéutico lo que tomas (incluso infusiones y suplementos)."
+    ],
+    "mauvais": [
+     "Pomelo: modifica el efecto de muchos medicamentos (algunos para el colesterol, el corazón, la tensión). Mira el prospecto.",
+     "Anticoagulantes tipo antivitamina K (Sintrom): mantén cantidades regulares de verduras verdes (vitamina K), sin quitarlas.",
+     "Hipérico (infusión «antidepresiva»): interfiere con la píldora, los antidepresivos y muchos otros medicamentos.",
+     "Regaliz con medicamentos para la tensión o el corazón.",
+     "Alcohol con somníferos, ansiolíticos, analgésicos."
+    ],
+    "note": "En caso de duda, el farmacéutico responde gratis, sin cita."
+   }
+  ],
+  "liens": [
+   "[AESAN: alimentación saludable (España)](https://www.aesan.gob.es)",
+   "[Ameli: enfermedades y alimentación (Francia, en francés)](https://www.ameli.fr)",
+   "[Fundación para la Diabetes](https://www.fundaciondiabetes.org)",
+   "[Fundación Española del Corazón](https://fundaciondelcorazon.com)",
+   "[Gota: ficha de la Sociedad Suiza de Nutrición (PDF, en francés)](https://www.sge-ssn.ch/media/Feille_d_info_Alimentation_en_cas_d_hyperuricemie_et_de_goutte-2021-nD.pdf)"
+  ]
+ }
+}

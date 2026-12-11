@@ -1,0 +1,1343 @@
+{
+  "intro": [
+    "Ici, **pas de régime brutal, pas d'aliment interdit, pas de culpabilité**. On mange varié, on garde ses plaisirs, et on change **une petite habitude toutes les 2 semaines**. C'est plus lent au début, mais c'est ce qui marche sur la durée : les régimes stricts font presque toujours reprendre le poids perdu (l'effet « yo-yo »).",
+    {
+      "note": "Perdre **0,5 à 2 kg par mois**, c'est le bon rythme. Plus vite, le corps se défend : fatigue, faim, perte de muscle, reprise de poids.",
+      "titre": "Le bon rythme"
+    },
+    {
+      "warn": "En cas de **maladie** (diabète, goutte, maladie des reins, du cœur, maladie cœliaque…), de **traitement**, de **grossesse**, d'antécédent de **troubles du comportement alimentaire**, ou si tu as **moins de 18 ans** : demande l'avis de ton médecin ou d'un diététicien avant de changer ton alimentation. Cette appli donne des conseils généraux.",
+      "titre": "Avant de commencer"
+    }
+  ],
+  "rubriques": [
+    {
+      "id": "goutte",
+      "em": "🦶",
+      "nom": "Goutte",
+      "court": "Goutte",
+      "resume": "Manger normalement, en ménageant l'acide urique.",
+      "texte": [
+        "La goutte, c'est un excès d'**acide urique** dans le sang, qui forme des cristaux dans une articulation (souvent le gros orteil) et provoque des crises très douloureuses. L'alimentation **aide**, mais ne remplace pas le traitement si ton médecin en a prescrit un.",
+        {
+          "h3": "✅ Tes alliés"
+        },
+        {
+          "ul": [
+            "**L'eau** : 1,5 à 2 L par jour, c'est le plus important (elle aide les reins à évacuer l'acide urique).",
+            "**Les laitages** (lait, yaourt, fromage blanc) : ils aident à baisser l'acide urique.",
+            "**Les œufs**, les légumes, les fruits entiers, les céréales complètes.",
+            "**Les légumes secs** (lentilles, pois chiches, haricots) : malgré leurs purines, ils ne favorisent pas la goutte.",
+            "**Le café** (avec modération) et les **cerises** sont parfois associés à moins de crises."
+          ]
+        },
+        {
+          "h3": "🟡 En portion normale"
+        },
+        {
+          "ul": [
+            "Viande et volaille : **une portion par jour** (100 à 150 g cuits). L'autre repas se fait avec des œufs, des laitages ou des légumes secs.",
+            "Poissons et fruits de mer : en portion normale, pas tous les jours."
+          ]
+        },
+        {
+          "h3": "🔴 Pour de temps en temps seulement"
+        },
+        {
+          "ul": [
+            "**Abats** (foie, rognons, ris de veau) et gibier.",
+            "**Petits poissons gras** (sardines, anchois, harengs) et crustacés en grande quantité.",
+            "**La bière** (même sans alcool) et les alcools forts : ce sont les boissons qui gênent le plus.",
+            "**Les sodas et jus sucrés** (le fructose augmente l'acide urique)."
+          ]
+        },
+        {
+          "note": "Pendant une crise : **ne jeûne pas** (le jeûne fait monter l'acide urique), continue à manger normalement, bois beaucoup d'eau, et vois ton médecin. Perdre du poids doucement aide aussi à réduire les crises.",
+          "titre": "Pendant une crise"
+        }
+      ],
+      "attention": "En cas de crise ou de traitement (allopurinol, colchicine…), suis les conseils de ton médecin : ces conseils généraux ne les remplacent pas.",
+      "menu": [
+        [
+          "Lundi",
+          "[Poulet rôti](#recette/poulet-citron) (120 g) + pommes de terre vapeur + poivrons et courgettes",
+          "[Chakchouka](#recette/chakchouka) + 1 tranche de pain"
+        ],
+        [
+          "Mardi",
+          "Salade complète : reste de poulet + pommes de terre + tomates + salade",
+          "[Dahl de lentilles](#recette/dahl) + riz + 1 yaourt"
+        ],
+        [
+          "Mercredi",
+          "Reste de dahl + carottes râpées au citron + fromage blanc",
+          "[Papillote de poisson blanc](#recette/papillote) + pommes de terre + salade"
+        ],
+        [
+          "Jeudi",
+          "[Tortilla espagnole](#recette/tortilla) + salade de tomates",
+          "[Soupe de potimarron](#recette/potimarron) + 2 tartines de chèvre"
+        ],
+        [
+          "Vendredi",
+          "[Poulet tandoori](#recette/tandoori) + riz + carottes",
+          "Reste de tortilla + crudités + fromage blanc"
+        ],
+        [
+          "Samedi",
+          "[Omelette épinards-chèvre](#recette/omelette-epinards) + pommes de terre + salade",
+          "Repas plaisir (voir « Repas plaisir »)"
+        ],
+        [
+          "Dimanche",
+          "[Gratin de chou-fleur](#recette/gratin-choufleur) + 2 tranches de jambon",
+          "Assiette mezzé : [houmous](#recette/houmous) + crudités + 1 œuf dur + pain pita"
+        ]
+      ],
+      "petitdej": [
+        "200 g de fromage blanc + 4 c. à soupe de flocons d'avoine + 1 fruit + cannelle.",
+        "Pain complet + 2 œufs ou 30 g de fromage + 1 fruit.",
+        "[Porridge de la veille](#recette/porridge)."
+      ],
+      "liens": [
+        "ameli-goutte",
+        "afdn"
+      ]
+    },
+    {
+      "id": "diabete",
+      "em": "🩸",
+      "nom": "Diabète de type 2",
+      "court": "Diabète",
+      "resume": "Garder un sucre stable avec des repas réguliers, des fibres et des portions malines.",
+      "texte": [
+        "Dans le diabète de type 2, le sucre (glucose) reste trop longtemps dans le sang. L'alimentation et l'activité physique sont la **base du traitement**, et perdre même 5 à 10 % de son poids améliore souvent beaucoup la glycémie.",
+        {
+          "h3": "✅ Les bons réflexes"
+        },
+        {
+          "ul": [
+            "**3 repas réguliers**, à heures à peu près fixes. Ne pas sauter de repas.",
+            "**La moitié de l'assiette en légumes** à chaque repas : les fibres ralentissent l'arrivée du sucre.",
+            "**Des féculents à chaque repas, en portion mesurée** (1 à 2 poings cuits), de préférence complets : pain complet, riz complet, pâtes complètes, légumes secs, quinoa.",
+            "**Des protéines** à chaque repas (œufs, poisson, volaille, légumes secs, laitages).",
+            "**Le fruit entier** plutôt que le jus, au dessert plutôt qu'à jeun.",
+            "**L'ordre du repas** : légumes d'abord, puis protéines, puis féculents. Ça aide à lisser le pic de sucre.",
+            "**Marcher 10 à 15 minutes après le repas** : les muscles consomment le sucre."
+          ]
+        },
+        {
+          "h3": "🔴 À limiter"
+        },
+        {
+          "ul": [
+            "Sodas, jus de fruits, sirops, boissons énergisantes (même « sans sucres ajoutés » pour les jus).",
+            "Viennoiseries, gâteaux, bonbons au quotidien.",
+            "Pain blanc et riz blanc en grosse quantité.",
+            "Alcool (et jamais à jeun si tu prends un traitement qui fait baisser le sucre)."
+          ]
+        },
+        {
+          "note": "Un féculent cuit puis refroidi (riz, pâtes, pommes de terre en salade) fait moins monter le sucre : c'est l'amidon résistant. Les pâtes « al dente » aussi.",
+          "titre": "Astuce de pro"
+        }
+      ],
+      "attention": [
+        "**Tu as un traitement** (insuline, sulfamides, glinides…) ? Changer ton alimentation peut faire **trop baisser** ton sucre (hypoglycémie : sueurs, tremblements, faim brutale). Parles-en à ton médecin **avant**.",
+        "Ces conseils concernent le diabète de **type 2**. Le diabète de type 1 demande un suivi spécialisé (calcul des glucides et de l'insuline)."
+      ],
+      "menu": [
+        [
+          "Lundi",
+          "[Poulet au citron](#recette/poulet-citron) + légumes rôtis + 1 poing de riz complet",
+          "[Minestrone](#recette/minestrone) + 1 œuf dur + fromage blanc"
+        ],
+        [
+          "Mardi",
+          "[Salade de lentilles](#recette/salade-lentilles) + crudités + 1 yaourt",
+          "[Papillote de poisson](#recette/papillote) + haricots verts + 1 pomme de terre"
+        ],
+        [
+          "Mercredi",
+          "[Chili sin carne](#recette/chili) + salade verte",
+          "[Omelette épinards-chèvre](#recette/omelette-epinards) + ratatouille + 1 tranche de pain complet"
+        ],
+        [
+          "Jeudi",
+          "[Buddha bowl](#recette/buddha-bowl)",
+          "[Soupe de potimarron](#recette/potimarron) + 30 g de fromage + pain complet"
+        ],
+        [
+          "Vendredi",
+          "[Poulet tandoori](#recette/tandoori) + chou-fleur rôti + 1 poing de riz",
+          "[Taboulé de quinoa](#recette/taboule-quinoa) + 1 œuf"
+        ],
+        [
+          "Samedi",
+          "[Riz sauté aux légumes](#recette/riz-saute) (riz de la veille)",
+          "Repas plaisir, en portion normale, avec une salade en entrée"
+        ],
+        [
+          "Dimanche",
+          "[Gratin de chou-fleur](#recette/gratin-choufleur) + salade",
+          "[Dahl](#recette/dahl) + légumes + 1 yaourt nature"
+        ]
+      ],
+      "petitdej": [
+        "Pain complet + 2 œufs + tomate.",
+        "Fromage blanc + graines (chia, lin) + fruits rouges.",
+        "[Porridge](#recette/porridge) avec un petit fruit, sans sucre ajouté.",
+        "[Pudding de chia](#recette/chia-pudding)."
+      ],
+      "liens": [
+        "ameli-diabete",
+        "federation-diabetiques",
+        "afdn"
+      ]
+    },
+    {
+      "id": "vegan",
+      "em": "🌱",
+      "nom": "Vegan (végétalien)",
+      "court": "Vegan",
+      "resume": "Aucun produit animal : bien combiner pour ne manquer de rien.",
+      "texte": [
+        "Une alimentation vegan exclut viande, poisson, œufs, laitages et miel. Elle peut être très saine, **à condition de bien la construire**.",
+        {
+          "h3": "✅ Les protéines à chaque repas"
+        },
+        {
+          "ul": [
+            "**Légumes secs** : lentilles, pois chiches, haricots, pois cassés.",
+            "**Soja** : tofu, tempeh, lait et yaourt de soja enrichis en calcium.",
+            "**Céréales + légumineuses** dans la journée (riz + lentilles, semoule + pois chiches) : les protéines se complètent.",
+            "Oléagineux et graines : noix, amandes, graines de courge, de chia, de lin."
+          ]
+        },
+        {
+          "h3": "⚠️ Les nutriments à surveiller"
+        },
+        {
+          "ul": [
+            "**Vitamine B12 : un complément est OBLIGATOIRE.** Elle n'existe pas dans les végétaux. Une carence abîme les nerfs et le sang. Demande à ton pharmacien ou ton médecin.",
+            "**Fer** : légumes secs, tofu, épinards, graines. Avec un aliment riche en vitamine C (agrumes, poivron, kiwi) pour mieux l'absorber, et pas de thé ou café pendant le repas.",
+            "**Calcium** : boissons végétales enrichies, tofu au calcium, eaux minérales riches en calcium, amandes, choux.",
+            "**Oméga-3** : 1 c. à soupe d'huile de colza ou de lin par jour, noix, graines de chia.",
+            "**Iode** : sel iodé, algues (avec modération).",
+            "**Vitamine D** : comme tout le monde en hiver, parles-en à ton médecin."
+          ]
+        }
+      ],
+      "attention": "Enfants, ados, femmes enceintes ou qui allaitent, personnes âgées : une alimentation vegan doit être suivie par un professionnel de santé.",
+      "menu": [
+        [
+          "Lundi",
+          "[Dahl de lentilles](#recette/dahl) + riz + carottes râpées",
+          "[Ratatouille](#recette/ratatouille) + pois chiches + semoule"
+        ],
+        [
+          "Mardi",
+          "[Buddha bowl au quinoa](#recette/buddha-bowl)",
+          "[Soupe de potimarron](#recette/potimarron) + pain + [houmous](#recette/houmous)"
+        ],
+        [
+          "Mercredi",
+          "[Chili sin carne](#recette/chili) + riz",
+          "[Tofu sauté aux légumes](#recette/tofu-saute) + nouilles de riz"
+        ],
+        [
+          "Jeudi",
+          "Reste de chili dans une galette de maïs + salade",
+          "[Minestrone](#recette/minestrone)"
+        ],
+        [
+          "Vendredi",
+          "[Curry pois chiches-épinards](#recette/curry-pois-chiches) + riz",
+          "[Taboulé de quinoa](#recette/taboule-quinoa) + houmous"
+        ],
+        [
+          "Samedi",
+          "[Bolognaise de lentilles](#recette/bolo-lentilles) + pâtes",
+          "Repas plaisir (pizza végétale, burger de légumes…)"
+        ],
+        [
+          "Dimanche",
+          "[Salade de lentilles](#recette/salade-lentilles) + crudités",
+          "[Gaspacho](#recette/gaspacho) ou soupe + pain + houmous"
+        ]
+      ],
+      "petitdej": [
+        "[Porridge](#recette/porridge) au lait de soja.",
+        "[Pudding de chia](#recette/chia-pudding).",
+        "Pain complet + purée d'amande ou de cacahuète + 1 fruit + yaourt de soja."
+      ],
+      "liens": [
+        "vegetarisme",
+        "anses",
+        "afdn"
+      ]
+    },
+    {
+      "id": "sansgluten",
+      "em": "🌾",
+      "nom": "Sans gluten",
+      "court": "Sans gluten",
+      "resume": "Pour la maladie cœliaque ou une intolérance : sans blé, orge ni seigle.",
+      "texte": [
+        "Le gluten est une protéine du **blé** (et de l'épeautre, du kamut), de l'**orge** et du **seigle**. Pour les personnes atteintes de **maladie cœliaque**, même une miette abîme l'intestin : le régime doit être strict et à vie.",
+        {
+          "h3": "✅ Naturellement sans gluten"
+        },
+        {
+          "ul": [
+            "Riz, maïs, pommes de terre, patates douces, quinoa, sarrasin, millet, polenta.",
+            "Tous les légumes, fruits, légumes secs, œufs, viandes et poissons nature, laitages nature.",
+            "Avoine : seulement si elle est **certifiée sans gluten** (sinon elle est souvent contaminée)."
+          ]
+        },
+        {
+          "h3": "🔍 Les pièges"
+        },
+        {
+          "ul": [
+            "Sauces, bouillons cubes, plats préparés, charcuteries, sauce soja (préfère le **tamari**), bière.",
+            "Lis toujours la liste des ingrédients : le logo de l'**épi barré** est un repère fiable.",
+            "À la maison : grille-pain, planche et passoire à part si quelqu'un mange avec du gluten."
+          ]
+        },
+        {
+          "note": "Ne commence pas un régime sans gluten **avant** d'avoir fait les tests (prise de sang, parfois biopsie) : sinon le diagnostic de maladie cœliaque devient impossible. Sans maladie ni intolérance, manger sans gluten n'apporte aucun bénéfice prouvé pour maigrir.",
+          "titre": "Important"
+        }
+      ],
+      "attention": "Douleurs de ventre, diarrhées, fatigue, anémie : parles-en à ton médecin avant de supprimer le gluten.",
+      "menu": [
+        [
+          "Lundi",
+          "[Chakchouka](#recette/chakchouka) + riz",
+          "[Soupe de potimarron](#recette/potimarron) + [galette de sarrasin](#recette/galettes-sarrasin) au fromage"
+        ],
+        [
+          "Mardi",
+          "[Poulet au citron](#recette/poulet-citron) + pommes de terre",
+          "[Dahl](#recette/dahl) + riz + yaourt"
+        ],
+        [
+          "Mercredi",
+          "[Buddha bowl au quinoa](#recette/buddha-bowl)",
+          "[Papillote de poisson](#recette/papillote) + polenta + légumes"
+        ],
+        [
+          "Jeudi",
+          "[Tortilla espagnole](#recette/tortilla) + salade",
+          "[Curry pois chiches-épinards](#recette/curry-pois-chiches) + riz"
+        ],
+        [
+          "Vendredi",
+          "[Poulet tandoori](#recette/tandoori) + riz + carottes",
+          "[Taboulé de quinoa](#recette/taboule-quinoa) + 1 œuf"
+        ],
+        [
+          "Samedi",
+          "[Chili sin carne](#recette/chili) + riz",
+          "Repas plaisir (pizza ou burger sans gluten)"
+        ],
+        [
+          "Dimanche",
+          "[Omelette épinards-chèvre](#recette/omelette-epinards) + pommes de terre",
+          "[Salade de lentilles](#recette/salade-lentilles) + [houmous](#recette/houmous) + crudités"
+        ]
+      ],
+      "petitdej": [
+        "Galettes de riz ou pain sans gluten + 2 œufs + 1 fruit.",
+        "Fromage blanc + flocons d'avoine certifiés sans gluten (ou de quinoa) + fruit.",
+        "[Pudding de chia](#recette/chia-pudding)."
+      ],
+      "liens": [
+        "afdiag",
+        "afdn"
+      ]
+    },
+    {
+      "id": "vege",
+      "em": "🥚",
+      "nom": "Végétarien",
+      "court": "Végétarien",
+      "resume": "Sans viande ni poisson, avec œufs et laitages.",
+      "texte": [
+        "Le végétarien ne mange ni viande ni poisson, mais garde les **œufs** et les **laitages**. C'est l'une des façons les plus simples et les moins chères de bien manger.",
+        {
+          "h3": "✅ Les protéines à chaque repas"
+        },
+        {
+          "ul": [
+            "Œufs (jusqu'à 1 par jour, ou plus selon ton médecin).",
+            "Laitages : yaourt, fromage blanc, fromage.",
+            "Légumes secs, tofu.",
+            "Céréales + légumineuses dans la journée."
+          ]
+        },
+        {
+          "h3": "⚠️ À surveiller"
+        },
+        {
+          "ul": [
+            "**Fer** : légumes secs, œufs, épinards, avec de la vitamine C (agrumes, kiwi, poivron).",
+            "**Oméga-3** : huile de colza ou de noix, noix, graines de lin et de chia.",
+            "**B12** : les œufs et les laitages en apportent ; si tu en manges peu, fais vérifier par une prise de sang."
+          ]
+        }
+      ],
+      "menu": [
+        [
+          "Lundi",
+          "[Chakchouka](#recette/chakchouka) + pain",
+          "[Dahl](#recette/dahl) + riz + yaourt"
+        ],
+        [
+          "Mardi",
+          "[Salade pommes de terre-mozzarella](#recette/salade-mozza) + salade verte",
+          "[Ratatouille](#recette/ratatouille) + 1 œuf au plat + semoule"
+        ],
+        [
+          "Mercredi",
+          "[Tortilla espagnole](#recette/tortilla) + crudités",
+          "[Soupe de potimarron](#recette/potimarron) + 2 tartines de chèvre"
+        ],
+        [
+          "Jeudi",
+          "[Curry pois chiches-épinards](#recette/curry-pois-chiches) + riz",
+          "[Galettes de sarrasin](#recette/galettes-sarrasin) œuf-fromage + salade"
+        ],
+        [
+          "Vendredi",
+          "[Riz sauté légumes-œuf](#recette/riz-saute)",
+          "[Okonomiyaki](#recette/okonomiyaki) sans crevettes + fromage blanc"
+        ],
+        [
+          "Samedi",
+          "[Bolognaise de lentilles](#recette/bolo-lentilles) + pâtes + parmesan",
+          "Repas plaisir"
+        ],
+        [
+          "Dimanche",
+          "[Gratin de chou-fleur](#recette/gratin-choufleur) + salade",
+          "Assiette mezzé : [houmous](#recette/houmous) + crudités + œuf dur + pain pita"
+        ]
+      ],
+      "petitdej": [
+        "Fromage blanc + avoine + fruit.",
+        "Pain complet + 2 œufs + 1 fruit.",
+        "[Pancakes banane-avoine](#recette/pancakes-avoine)."
+      ],
+      "liens": [
+        "vegetarisme",
+        "afdn"
+      ]
+    }
+  ],
+  "menu_base": [
+    [
+      "Lundi",
+      "Poulet rôti + pommes de terre + légumes poêlés",
+      "Chakchouka + 1 tranche de pain"
+    ],
+    [
+      "Mardi",
+      "Salade complète (reste de poulet, pommes de terre, tomates)",
+      "Dahl de lentilles + riz + yaourt"
+    ],
+    [
+      "Mercredi",
+      "Reste de dahl + carottes râpées + fromage blanc",
+      "Papillote de poisson + pommes de terre + salade"
+    ],
+    [
+      "Jeudi",
+      "Tortilla espagnole + salade de tomates",
+      "Soupe de potimarron + 2 tartines de chèvre"
+    ],
+    [
+      "Vendredi",
+      "Poulet tandoori + riz + carottes",
+      "Reste de tortilla + crudités + fromage blanc"
+    ],
+    [
+      "Samedi",
+      "Okonomiyaki + crudités",
+      "Repas plaisir"
+    ],
+    [
+      "Dimanche",
+      "Gratin de chou-fleur + 2 tranches de jambon",
+      "Houmous + crudités + œuf dur + pain pita"
+    ]
+  ],
+  "sections": [
+    {
+      "em": "🍽️",
+      "titre": "L'assiette en 3 parts (la base de tout)",
+      "texte": [
+        {
+          "table": {
+            "head": [
+              "Part de l'assiette",
+              "Quoi",
+              "Repère de portion"
+            ],
+            "rows": [
+              [
+                "**La moitié**",
+                "Légumes (frais, surgelés, en soupe, en salade)",
+                "À volonté"
+              ],
+              [
+                "**Un quart**",
+                "Protéines : viande, poisson, œufs, fromage blanc, tofu, légumes secs",
+                "100 à 150 g de viande cuite (la taille de ta paume), ou 2 à 3 œufs"
+              ],
+              [
+                "**Un quart**",
+                "Féculents : pommes de terre, riz, pâtes, pain, semoule, quinoa",
+                "1 à 2 poings fermés de féculent cuit"
+              ],
+              [
+                "En plus",
+                "Matière grasse",
+                "1 c. à soupe d'huile par repas (colza, olive)"
+              ],
+              [
+                "En plus",
+                "Fromage",
+                "Environ 30 g (2 doigts épais)"
+              ]
+            ]
+          }
+        },
+        "Pas besoin de peser ni de compter les calories : ta main est ta balance."
+      ]
+    },
+    {
+      "em": "🪄",
+      "titre": "25 petits trucs pour perdre du poids en douceur",
+      "texte": [
+        "Aucun de ces trucs n'est une privation. Choisis-en **2 ou 3**, et ajoute-en un nouveau toutes les 2 semaines.",
+        {
+          "h3": "À table"
+        },
+        {
+          "ul": [
+            "**Commence par les légumes** (crudités, soupe) : ils calment la faim.",
+            "**Mange lentement** : le cerveau met environ 20 minutes à sentir qu'on n'a plus faim. Pose ta fourchette entre deux bouchées.",
+            "**Une assiette plus petite** : la même assiette pleine, mais moins de nourriture.",
+            "**Pas d'écran à table** : devant un écran, on mange plus sans s'en rendre compte.",
+            "**Un grand verre d'eau** avant le repas.",
+            "**Ne te ressers pas tout de suite** : attends 10 minutes. Souvent, l'envie passe.",
+            "**Des protéines à chaque repas** (œufs, laitage, légumes secs, viande, poisson) : elles tiennent au ventre.",
+            "**Pain, riz, pâtes complets** : ils rassasient plus longtemps."
+          ]
+        },
+        {
+          "h3": "Dans la journée"
+        },
+        {
+          "ul": [
+            "**Ne saute pas le midi** : c'est le meilleur moyen de grignoter l'après-midi.",
+            "**Un en-cas prévu** vers 16 h (fruit, yaourt) plutôt qu'un paquet de gâteaux par surprise.",
+            "**Faim ou envie ?** Attends 10 minutes avec un verre d'eau. La vraie faim reste, l'envie passe.",
+            "**Brosse-toi les dents** après le dîner : le signal « cuisine fermée ».",
+            "**Marche 10 minutes après le repas** : excellent pour le sucre dans le sang.",
+            "**Dors assez** : la fatigue donne faim de sucré."
+          ]
+        },
+        {
+          "h3": "Aux courses et à la maison"
+        },
+        {
+          "ul": [
+            "**Ne fais jamais les courses le ventre vide.**",
+            "**Une liste**, et tu t'y tiens.",
+            "**Ce qui n'est pas dans le placard ne se grignote pas.** Les gâteaux, achète-les en petite quantité.",
+            "**Les fruits bien en vue** sur la table, les biscuits rangés en haut du placard.",
+            "**Cuisine en avance** le dimanche : le soir, plus besoin de commander.",
+            "**Scanne les produits** avec une appli gratuite comme Open Food Facts (ou Yuka) pour comparer."
+          ]
+        },
+        {
+          "h3": "Dans la tête"
+        },
+        {
+          "ul": [
+            "**Pas d'aliment interdit** : l'interdit donne envie. On garde ses plaisirs, en plus petite quantité.",
+            "**Un écart n'est pas un échec** : le repas suivant est normal, c'est tout.",
+            "**Pèse-toi une fois par semaine**, pas tous les jours : le poids bouge avec l'eau.",
+            "**Regarde tes efforts**, pas seulement la balance : ton tour de taille, ton énergie, ton souffle.",
+            "**Méfie-toi des régimes miracles** : ce qui part vite revient vite. [Les arnaques à éviter](#theme/arnaques)."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "📏",
+      "titre": "Les 6 règles du régime doux",
+      "texte": [
+        {
+          "steps": [
+            "**L'assiette en 3 parts**, midi et soir.",
+            "**Une portion de viande ou de poisson par jour.** L'autre repas : œufs, fromage, laitages ou légumes secs. Plus doux pour la santé et pour le budget.",
+            "**Ne pas sauter le midi.** C'est quand on saute un repas qu'on grignote. Garde toujours un « midi de secours » prêt en 5 minutes.",
+            "**Faire attention à ce qu'on boit** : eau à volonté, jus de fruits 1 petit verre un jour sur deux (un fruit entier les autres jours), sodas rarement, alcool de temps en temps.",
+            "**Un repas plaisir par semaine**, sans culpabilité.",
+            "**Aller doucement** : pas de jeûne, pas de régime brutal. 0,5 à 2 kg par mois."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🥤",
+      "titre": "Ce qu'on boit",
+      "texte": [
+        {
+          "ul": [
+            "**L'eau** : la seule boisson indispensable. Celle du robinet est contrôlée et gratuite. Les eaux gazeuses très salées : à alterner.",
+            "**Café et thé** : sans sucre ou avec un édulcorant, et plus rien après 14 h (pour le sommeil).",
+            "**Jus de fruits** : même « 100 % pur jus », c'est du sucre sans les fibres. Un petit verre de temps en temps, sinon un fruit entier.",
+            "**Sodas** : un verre de soda = environ 7 morceaux de sucre. Version zéro pour la transition, puis de l'eau pétillante avec du citron.",
+            "**Alcool** : maximum 2 verres par jour et pas tous les jours (repère de Santé publique France). Il apporte beaucoup de calories et casse le sommeil."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🎉",
+      "titre": "Repas plaisir et douceurs, sans culpabilité",
+      "texte": [
+        "Un repas plaisir par semaine **fait partie du programme** : ce n'est pas une « triche ». Pizza, burger, restaurant, plat de fête : c'est toi qui choisis.",
+        {
+          "steps": [
+            "**Rien à compenser** : tu ne sautes pas de repas avant ni après, tu ne fais pas plus de sport pour « rattraper ».",
+            "**Le savourer** : assis, lentement, sans écran. On profite plus et on est rassasié plus vite.",
+            "**Un repas, pas un week-end** : puis on reprend le rythme normal sans y penser."
+          ]
+        },
+        {
+          "h3": "Ton plaisir sucré du quotidien : la transition douce"
+        },
+        "Une glace, un chocolat, un gâteau chaque jour ? Tu n'as pas besoin d'arrêter. Exemple pour une glace par jour :",
+        {
+          "table": {
+            "head": [
+              "Période",
+              "Ta douceur préférée",
+              "Les autres jours"
+            ],
+            "rows": [
+              [
+                "Semaines 1-2",
+                "4 par semaine",
+                "Sorbet ou fruit"
+              ],
+              [
+                "Semaines 3-4",
+                "3 par semaine",
+                "Sorbet, [glace banane maison](#recette/glace-banane), fromage blanc et fruit"
+              ],
+              [
+                "Ensuite",
+                "3 au maximum, quand tu en as vraiment envie",
+                "Ce qui te fait plaisir parmi les options"
+              ]
+            ]
+          }
+        },
+        "Astuces : les versions « mini » donnent le même goût pour une plus petite portion. N'en garde pas plus de 2 ou 3 d'avance : c'est plus facile de choisir quand la boîte n'est pas pleine.",
+        {
+          "note": "Si un jour tu manges plus que prévu, **ce n'est pas un échec**. Le lendemain, tu reprends simplement le plan.",
+          "titre": "Retiens bien"
+        }
+      ]
+    },
+    {
+      "em": "⚡",
+      "titre": "5 « midis de secours » en 5 minutes",
+      "texte": [
+        {
+          "ul": [
+            "Fromage blanc + avoine + fruit.",
+            "2 œufs brouillés + reste de légumes + 1 tranche de pain.",
+            "Une part de soupe et une part de dahl sorties du frigo.",
+            "[Salade pommes de terre-tomates-mozzarella](#recette/salade-mozza).",
+            "Galettes ou pain + [houmous](#recette/houmous) + crudités + 1 yaourt."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🍎",
+      "titre": "Les en-cas qui ne font pas chuter l'attention",
+      "texte": [
+        "Si tu as faim vers 16 h-17 h, un en-cas évite d'arriver affamé au dîner :",
+        {
+          "ul": [
+            "1 fruit + une poignée d'amandes ou de noix (environ 15).",
+            "1 yaourt ou fromage blanc.",
+            "1 verre de lait (ou de soja).",
+            "1 tranche de pain complet + un peu de fromage.",
+            "Des bâtonnets de carotte + houmous."
+          ]
+        },
+        "À éviter quand tu dois te concentrer : biscuits, barres chocolatées, sodas. Le sucre rapide donne un coup de fouet… puis une chute d'énergie et d'attention 1 heure après."
+      ]
+    },
+    {
+      "em": "🧠",
+      "titre": "Manger pour le cerveau (oméga-3 pas chers)",
+      "texte": [
+        "Le cerveau est fait en grande partie de graisses, dont les **oméga-3**. On en trouve dans :",
+        {
+          "ul": [
+            "**Huile de colza ou de noix** : 1 à 2 c. à soupe par jour, en vinaigrette (pas pour la cuisson à forte chaleur). Le moins cher !",
+            "**Noix** : une petite poignée.",
+            "**Graines de lin moulues ou de chia** : 1 c. à soupe dans un yaourt.",
+            "**Poissons gras** (saumon, maquereau, sardines, hareng) : 1 fois par semaine, en conserve c'est parfait. (Goutte : pour de temps en temps.)",
+            "**Œufs** enrichis en oméga-3 (poules nourries au lin)."
+          ]
+        },
+        "Les autres amis du cerveau : les légumes verts à feuilles, les fruits rouges, les légumes secs, les céréales complètes. Aucun aliment ne fait de miracle seul : c'est l'ensemble de l'assiette qui compte (comme dans le régime méditerranéen, le mieux étudié)."
+      ]
+    },
+    {
+      "em": "☕",
+      "titre": "La caféine bien utilisée",
+      "texte": [
+        {
+          "ul": [
+            "Seulement **le matin**, et **plus rien après 14 h**.",
+            "Si possible, le 1er café 60 à 90 minutes après le réveil.",
+            "Maximum 3 à 4 cafés par jour (400 mg de caféine pour un adulte en bonne santé), moins si tu es anxieux ou sensible.",
+            "Le thé vert contient moins de caféine et de la L-théanine, qui adoucit l'effet."
+          ]
+        },
+        {
+          "go": "#technique/cafeine",
+          "label": "En savoir plus"
+        }
+      ]
+    },
+    {
+      "em": "🌙",
+      "titre": "Le dîner et le sommeil",
+      "texte": [
+        {
+          "ul": [
+            "Dîner **2 à 3 h avant le coucher**, plutôt léger.",
+            "Des féculents le soir aident souvent à s'endormir.",
+            "Kiwis, lait chaud, tisane : de petits coups de pouce.",
+            "Pas d'alcool pour « mieux dormir » : il casse la 2e partie de la nuit."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "😋",
+      "titre": "Faim ou envie ? Manger en pleine conscience",
+      "texte": [
+        "Avant de manger hors repas, pose-toi une question : **« Est-ce que j'ai faim dans le ventre, ou envie dans la tête ? »**",
+        {
+          "ul": [
+            "**Vraie faim** : elle monte doucement, le ventre gargouille, n'importe quel aliment ferait l'affaire.",
+            "**Envie** (ennui, stress, fatigue, tristesse) : elle arrive d'un coup, et on veut un aliment précis (souvent sucré ou gras)."
+          ]
+        },
+        "Pour une envie : attends 10 minutes, bois un verre d'eau, fais la respiration [Soupir physiologique](#respiration/soupir) ou marche 5 minutes. Si l'envie est toujours là, mange une **petite portion**, assis, lentement, en savourant, sans culpabilité.",
+        {
+          "steps": [
+            "Mange assis, sans écran.",
+            "Pose ta fourchette entre deux bouchées.",
+            "Mâche bien : le cerveau met environ 20 minutes à sentir qu'on est rassasié.",
+            "Arrête-toi quand tu n'as plus faim, pas quand l'assiette est vide."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🛒",
+      "titre": "Liste de courses pour la semaine (1 personne)",
+      "texte": [
+        "Prends les marques du magasin ou les premiers prix : pour ces produits de base, la différence de goût est faible.",
+        {
+          "h3": "Frais"
+        },
+        {
+          "ul": [
+            "Œufs : 1 boîte de 18",
+            "Fromage blanc : 2 pots de 1 kg",
+            "Yaourts nature : 1 pack de 8",
+            "Feta, chèvre, mozzarella : 1 de chaque",
+            "Jambon cuit : 2 tranches",
+            "Poulet : environ 900 g (ou tofu pour végé)"
+          ]
+        },
+        {
+          "h3": "Surgelés"
+        },
+        {
+          "ul": [
+            "Poisson blanc : 1 sachet",
+            "Poêlée de légumes ou poivrons : 1 kg",
+            "Épinards : 1 sachet",
+            "Fruits rouges : 1 sachet"
+          ]
+        },
+        {
+          "h3": "Fruits et légumes"
+        },
+        {
+          "ul": [
+            "Pommes de terre : 2,5 kg",
+            "Oignons, ail, carottes",
+            "Courgettes, tomates, salade, chou-fleur, potimarron, chou",
+            "Citrons, kiwis, oranges, pommes, bananes"
+          ]
+        },
+        {
+          "h3": "Épicerie"
+        },
+        {
+          "ul": [
+            "Lentilles corail et vertes, pois chiches et haricots rouges en boîte",
+            "Tomates concassées : 3 boîtes",
+            "Riz, quinoa, pâtes complètes, flocons d'avoine",
+            "Pain complet",
+            "Huile de colza et d'olive, bouillon de légumes",
+            "Épices : cumin, paprika, curry, curcuma, cannelle"
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🔄",
+      "titre": "Substitutions (si tu n'as pas…)",
+      "texte": [
+        {
+          "table": {
+            "head": [
+              "Si tu n'as pas…",
+              "Prends…"
+            ],
+            "rows": [
+              [
+                "Légumes frais (chers en hiver)",
+                "Poêlée de légumes surgelée"
+              ],
+              [
+                "Poulet",
+                "2 œufs, 2 tranches de jambon, du tofu ou du dahl"
+              ],
+              [
+                "Crevettes ou calamars",
+                "Poulet, œufs ou tofu"
+              ],
+              [
+                "Feta",
+                "Chèvre ou mozzarella"
+              ],
+              [
+                "Lentilles corail",
+                "Pois chiches en boîte"
+              ],
+              [
+                "Potimarron",
+                "Carottes ou butternut"
+              ],
+              [
+                "Riz",
+                "Pommes de terre, semoule, quinoa ou pâtes"
+              ],
+              [
+                "Pain pita",
+                "Pain complet, galettes de riz"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "em": "💶",
+      "titre": "Astuces petit budget",
+      "texte": [
+        {
+          "ul": [
+            "Les légumes surgelés nature coûtent souvent moins cher que les frais en hiver, et se gardent longtemps.",
+            "Les œufs, les lentilles et les pois chiches sont les protéines les moins chères.",
+            "Cuisiner 3 ou 4 portions d'un coup évite le gaspillage quand on vit seul (et ça se congèle).",
+            "Le dimanche, 1 heure de cuisine (une soupe, un dahl, un poulet, des pommes de terre) = la semaine à moitié prête.",
+            "L'eau du robinet est gratuite."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "📊",
+      "titre": "Suivre ses progrès et ajuster",
+      "texte": [
+        "⚖️ **Il te faut une balance** (une balance simple suffit). **Pèse-toi une fois par semaine, ou tous les 15 jours** : même jour, le matin, après être allé aux toilettes, avant de manger, avec la même balance. Pas tous les jours : le poids varie de 1 à 2 kg d'un jour à l'autre. Le **tour de taille** (au niveau du nombril) une fois par mois.",
+        {
+          "table": {
+            "head": [
+              "Ce que tu observes sur 4 semaines",
+              "Ce qu'on change (une seule chose à la fois)"
+            ],
+            "rows": [
+              [
+                "Moins d'1 kg perdu",
+                "UNE chose : une douceur de moins par semaine, OU un féculent un peu plus petit le soir, OU 10 min de marche en plus."
+              ],
+              [
+                "Entre 1 et 3 kg perdus",
+                "Parfait, on ne change rien."
+              ],
+              [
+                "Plus d'1 kg perdu chaque semaine, 3 semaines de suite",
+                "Trop rapide : ajoute un peu de féculent ou un en-cas."
+              ],
+              [
+                "Faim forte, fatigue, envies de grignoter",
+                "Plus de légumes et de protéines aux repas, ne saute pas le midi, ajoute l'en-cas de 16 h."
+              ],
+              [
+                "Le poids ne bouge plus pendant 3 semaines",
+                "C'est normal de temps en temps (un « plateau »). Regarde ton tour de taille, il bouge souvent quand même."
+              ]
+            ]
+          }
+        },
+        {
+          "go": "#suivi/imc",
+          "label": "⚖️ Noter mon poids et voir mon IMC"
+        }
+      ]
+    },
+    {
+      "em": "🏷️",
+      "titre": "Lire une étiquette en 30 secondes",
+      "texte": [
+        {
+          "steps": [
+            "Regarde le **Nutri-Score** (A vert = meilleur choix, E rouge = à limiter).",
+            "Lis les **3 premiers ingrédients** : ce sont les plus présents. Si le sucre en fait partie, c'est un produit sucré.",
+            "Moins la liste est longue, moins le produit est transformé, en général.",
+            "Compare **pour 100 g**, pas « par portion »."
+          ]
+        }
+      ]
+    }
+  ],
+  "fin": [
+    {
+      "note": "Les **diététiciens** (diplôme d'État) et les **médecins nutritionnistes** sont les spécialistes de l'alimentation. Le titre de « nutritionniste » seul n'est pas protégé : vérifie le diplôme. Ton médecin traitant peut t'orienter, et certaines mutuelles remboursent des séances de diététique.",
+      "titre": "Se faire accompagner"
+    }
+  ],
+  "liens": [
+    "mangerbouger",
+    "afdn",
+    "annuaire-sante",
+    "ciqual",
+    "anses",
+    "openfoodfacts",
+    "yuka"
+  ],
+  "ajout_aide": [
+    {
+      "note": "Ta recette est rangée **dans son pays** et dans les bonnes rubriques (vegan, sans gluten…). Elle reste **sur ton appareil**. Ensuite, un bouton te permet de l'**envoyer au créateur** : après vérification, elle sera ajoutée pour **tout le monde** à la prochaine mise à jour.",
+      "titre": "Comment ça marche"
+    }
+  ],
+  "dictons": [
+    {
+      "t": "Petit à petit, l'oiseau fait son nid.",
+      "o": "France"
+    },
+    {
+      "t": "Goutte à goutte, l'eau creuse la pierre.",
+      "o": "France"
+    },
+    {
+      "t": "Seul on va plus vite, ensemble on va plus loin.",
+      "o": "Afrique"
+    },
+    {
+      "t": "Doucement, doucement, on attrape le singe.",
+      "o": "Afrique de l'Ouest"
+    },
+    {
+      "t": "Après le repas, marche cent pas.",
+      "o": "Chine"
+    },
+    {
+      "t": "La faim est le meilleur des cuisiniers.",
+      "o": "France"
+    },
+    {
+      "t": "Ventre affamé n'a point d'oreilles.",
+      "o": "La Fontaine"
+    },
+    {
+      "t": "Il faut manger pour vivre, et non pas vivre pour manger.",
+      "o": "Molière"
+    },
+    {
+      "t": "Mange le matin comme un roi, le midi comme un prince, le soir comme un pauvre.",
+      "o": "France"
+    },
+    {
+      "t": "Un esprit sain dans un corps sain.",
+      "o": "Juvénal"
+    },
+    {
+      "t": "La nuit porte conseil.",
+      "o": "France"
+    },
+    {
+      "t": "La politesse ne coûte rien.",
+      "o": "France"
+    }
+  ],
+  "astuces_cuisine": [
+    {
+      "em": "⏱️",
+      "titre": "Gagner du temps",
+      "liste": [
+        "Cuis le double de riz, de pâtes ou de lentilles : la moitié sert le lendemain (riz sauté, salade).",
+        "Le dimanche, lave et coupe tes légumes pour 3 jours : boîte fermée, au frigo.",
+        "Surgelés nature (épinards, haricots, petits pois) = aussi bons que frais, et déjà prêts.",
+        "Une plaque au four pour tout : légumes + poulet ou pois chiches, 30 min, une seule vaisselle.",
+        "Garde toujours : œufs, boîtes de pois chiches, tomates concassées, thon, flocons d'avoine. Avec ça, un repas est toujours possible."
+      ]
+    },
+    {
+      "em": "🥗",
+      "titre": "Moins de gras, moins de sucre, moins de sel",
+      "liste": [
+        "Mesure l'huile à la cuillère au lieu de verser à la bouteille.",
+        "Remplace la moitié de la crème par du fromage blanc ou du yaourt (hors du feu, sinon il tranche).",
+        "Moins de sel ? Plus de citron, d'herbes, d'ail, d'épices : le goût reste.",
+        "Dans un gâteau, tu peux enlever un tiers du sucre sans que personne ne le remarque.",
+        "Banane très mûre ou compote = sucre naturel pour les gâteaux.",
+        "Four ou poêle antiadhésive plutôt que friteuse : frites, nems, falafels marchent très bien au four."
+      ]
+    },
+    {
+      "em": "🧊",
+      "titre": "Bien conserver",
+      "liste": [
+        "Restes : au frigo dans les 2 heures, et à manger sous 2 à 3 jours.",
+        "Herbes fraîches : dans un verre d'eau comme un bouquet, ou hachées et congelées dans de l'huile en bac à glaçons.",
+        "Bananes trop mûres : épluchées et congelées, pour les smoothies et la glace minute.",
+        "Pain rassis : chapelure, croûtons, pain perdu. On ne jette pas.",
+        "Gingembre : au congélateur, il se râpe encore mieux.",
+        "Note la date sur ce que tu congèles (un bout de scotch suffit)."
+      ]
+    },
+    {
+      "em": "🛟",
+      "titre": "Rattraper un raté",
+      "liste": [
+        "Trop salé ? Ajoute une pomme de terre crue en morceaux 10 min, ou allonge avec de l'eau, de la tomate, de la crème légère.",
+        "Trop épicé ? Yaourt, lait de coco ou un peu de sucre calment le feu.",
+        "Sauce trop liquide ? 1 c. à café de maïzena délayée dans un peu d'eau froide, puis 1 min d'ébullition.",
+        "Sauce trop épaisse ? Un peu d'eau chaude ou de bouillon.",
+        "Mayonnaise ratée ? Recommence avec un jaune neuf et ajoute l'ancienne petit à petit.",
+        "Pâtes collées ? Un passage sous l'eau chaude et un filet d'huile."
+      ]
+    },
+    {
+      "em": "🧼",
+      "titre": "Hygiène et sécurité",
+      "liste": [
+        "Une planche pour la viande crue, une autre pour les légumes.",
+        "Le poulet doit être bien cuit à cœur : plus de rose, le jus est clair.",
+        "Lave-toi les mains après avoir touché viande, poisson ou œufs crus.",
+        "Ne décongèle pas à température ambiante : au frigo la veille, ou au micro-ondes.",
+        "Poêle qui prend feu : couvercle dessus, coupe le feu. Jamais d'eau sur de l'huile qui brûle."
+      ]
+    },
+    {
+      "em": "💶",
+      "titre": "Petit budget",
+      "liste": [
+        "Les légumes de saison sont moins chers et plus goûteux.",
+        "Légumes secs (lentilles, pois chiches, haricots) = les protéines les moins chères.",
+        "Achète en vrac ou en grand paquet ce qui se garde (riz, pâtes, flocons, légumes secs).",
+        "Les fruits et légumes « moches » en promo sont parfaits pour les soupes et compotes.",
+        "Une poule ou un poulet entier : 1 rôti, puis des restes pour une salade, puis un bouillon avec la carcasse."
+      ]
+    },
+    {
+      "em": "👩‍🍳",
+      "titre": "Les gestes de base",
+      "liste": [
+        "Couteau bien aiguisé = moins de risque de se couper (il ne glisse pas).",
+        "Doigts repliés en « griffe » quand tu coupes : la lame frotte les phalanges, pas le bout des doigts.",
+        "Les oignons font moins pleurer s'ils sortent du frigo.",
+        "Les pâtes : 1 litre d'eau pour 100 g, sel quand l'eau bout, et goûte 1 minute avant le temps indiqué.",
+        "Viande : sors-la 20 min avant de la cuire, et laisse-la reposer 5 min après.",
+        "Lis toute la recette avant de commencer, et sors tous les ingrédients : c'est le secret des chefs."
+      ]
+    }
+  ],
+  "grand_mere": {
+    "intro": "Les trucs de nos grands-mères, triés honnêtement : ce qui marche, ce qui peut aider, et ce qui est une idée reçue. **Un remède de grand-mère ne remplace jamais un médecin.** Si ça dure plus de quelques jours, s'aggrave, ou en cas de fièvre forte, de douleur intense ou chez un bébé : consulte.",
+    "astuces": [
+      {
+        "em": "🏠",
+        "titre": "Dans la cuisine",
+        "liste": [
+          "Œuf frais ou pas ? Plonge-le dans l'eau : il coule à plat = frais ; il se redresse = à manger vite ; il flotte = à jeter.",
+          "Ail plus digeste : retire le germe vert au centre.",
+          "Pain dur : passe-le sous l'eau et 5 min au four, il redevient croustillant.",
+          "Salade fanée : 15 min dans de l'eau très froide, elle se redresse.",
+          "Odeur d'oignon sur les doigts : frotte-les sur de l'inox (robinet, cuillère) sous l'eau froide.",
+          "Riz qui ne colle pas : rince-le avant de le cuire.",
+          "Citron plus juteux : roule-le sur la table en appuyant avant de le presser.",
+          "Lait qui ne déborde pas : une cuillère en bois posée en travers de la casserole."
+        ]
+      },
+      {
+        "em": "🧽",
+        "titre": "Dans la maison",
+        "liste": [
+          "Bicarbonate + vinaigre blanc : déboucher doucement un évier (puis eau chaude).",
+          "Vinaigre blanc dilué : détartrer la bouilloire et la cafetière (rince bien).",
+          "Bicarbonate dans une coupelle : enlève les odeurs du frigo.",
+          "Citron coupé + eau 2 min au micro-ondes : les saletés se décollent toutes seules.",
+          "Attention : ne mélange JAMAIS vinaigre ou acide avec de l'eau de Javel (gaz toxique)."
+        ]
+      }
+    ],
+    "remedes": [
+      {
+        "nom": "Miel pour la toux",
+        "pour": "Toux sèche, gorge qui gratte",
+        "comment": "1 cuillère à café de miel, pur ou dans une boisson tiède, le soir.",
+        "preuve": "Prouvé (toux de l'enfant et de l'adulte, un peu mieux que rien)",
+        "attention": "JAMAIS avant 1 an (risque de botulisme). Diabète : compte-le comme du sucre."
+      },
+      {
+        "nom": "Gingembre contre la nausée",
+        "pour": "Mal des transports, nausées",
+        "comment": "Tisane de gingembre frais (3 tranches 10 min dans l'eau chaude) ou un morceau à mâcher.",
+        "preuve": "Prouvé (effet modéré)",
+        "attention": "Avec des anticoagulants ou pendant la grossesse : demande d'abord à ton médecin ou pharmacien."
+      },
+      {
+        "nom": "Gargarisme à l'eau salée",
+        "pour": "Mal de gorge",
+        "comment": "1/2 c. à café de sel dans un verre d'eau tiède, gargarise 30 s, recrache. 3 fois par jour.",
+        "preuve": "Peut aider (soulage un peu)",
+        "attention": "Pas pour les petits enfants (ils avalent)."
+      },
+      {
+        "nom": "Bouillon de poule",
+        "pour": "Rhume, grippe",
+        "comment": "Un bol de bouillon chaud de légumes ou de poulet.",
+        "preuve": "Peut aider (hydrate, réchauffe, réconforte)",
+        "attention": "Goutte : bouillon léger, pas de bouillon de viande très concentré."
+      },
+      {
+        "nom": "Menthe poivrée",
+        "pour": "Ventre gonflé, digestion",
+        "comment": "Une tisane de menthe après le repas.",
+        "preuve": "Peut aider (côlon irritable : preuves en gélules)",
+        "attention": "Peut aggraver les brûlures d'estomac (reflux)."
+      },
+      {
+        "nom": "Camomille ou verveine le soir",
+        "pour": "Se détendre avant de dormir",
+        "comment": "Une tasse 1 h avant le coucher.",
+        "preuve": "Peu prouvé, mais sans danger et le rituel aide",
+        "attention": "Allergie aux astéracées (ambroisie, marguerite) : évite la camomille."
+      },
+      {
+        "nom": "Froid sur une bosse ou une entorse",
+        "pour": "Coup, foulure",
+        "comment": "Glace dans un linge (jamais directement sur la peau), 15 à 20 min.",
+        "preuve": "Prouvé pour la douleur",
+        "attention": "Entorse qui gonfle beaucoup ou ne porte pas le poids : consulte."
+      },
+      {
+        "nom": "Eau froide sur une brûlure",
+        "pour": "Petite brûlure",
+        "comment": "Eau froide (pas glacée) 15 à 20 min, tout de suite.",
+        "preuve": "Prouvé",
+        "attention": "PAS de beurre, d'huile, de dentifrice. Brûlure grande, sur le visage ou chez un enfant : 15 ou 112."
+      },
+      {
+        "nom": "Inhalation de vapeur",
+        "pour": "Nez bouché",
+        "comment": "Une douche chaude ou un bol d'eau chaude (pas bouillante) avec une serviette.",
+        "preuve": "Peut aider un peu",
+        "attention": "Risque de brûlure, surtout chez l'enfant : jamais d'eau bouillante. Pas d'huiles essentielles chez l'enfant."
+      },
+      {
+        "nom": "Pruneaux et eau",
+        "pour": "Constipation",
+        "comment": "4 à 6 pruneaux par jour + beaucoup d'eau + marcher.",
+        "preuve": "Prouvé (plus que les fibres seules)",
+        "attention": "Constipation qui dure ou avec du sang : consulte."
+      },
+      {
+        "nom": "Clou de girofle",
+        "pour": "Mal de dent (en attendant le dentiste)",
+        "comment": "Un clou de girofle placé près de la dent quelques minutes.",
+        "preuve": "Peut aider un peu (anesthésiant léger)",
+        "attention": "Ça ne soigne pas : prends rendez-vous chez le dentiste."
+      },
+      {
+        "nom": "Canneberge (cranberry)",
+        "pour": "Éviter les infections urinaires qui reviennent",
+        "comment": "Jus sans sucre ajouté ou gélules.",
+        "preuve": "Preuves faibles et discutées",
+        "attention": "Brûlures en urinant avec fièvre ou douleur dans le dos : médecin tout de suite. Avec des anticoagulants : demande au pharmacien."
+      }
+    ],
+    "mythes": [
+      "« Le citron chaud le matin détoxifie » : non, ton foie et tes reins s'en chargent. Mais un verre d'eau au réveil, c'est bien.",
+      "« Il faut nourrir un rhume et affamer la fièvre » : non, mange selon ta faim et bois beaucoup.",
+      "« Le beurre sur une brûlure » : NON, ça garde la chaleur. Eau froide.",
+      "« Se mettre la tête en arrière quand on saigne du nez » : non ! Tête penchée en avant, appuie 10 min sur le nez.",
+      "« L'alcool réchauffe » : non, il donne une impression de chaleur mais fait perdre de la chaleur.",
+      "« Le vinaigre de cidre fait maigrir » : non prouvé, et il abîme l'émail des dents.",
+      "« Les épinards sont pleins de fer » : une erreur de virgule ! Ils en ont, mais moins que les lentilles.",
+      "« Le sucre rend les enfants excités » : non prouvé. Mais trop de sucre reste mauvais pour les dents et le poids."
+    ],
+    "alicaments": [
+      {
+        "id": "goutte",
+        "em": "🦶",
+        "nom": "Goutte (acide urique)",
+        "bon": [
+          "Eau : 2 litres par jour, pour aider les reins.",
+          "Café, avec ou sans caféine.",
+          "Laitages allégés : lait, yaourt nature, fromage blanc (2 par jour). Ils aident à éliminer l'acide urique.",
+          "Œufs : des protéines sans purines.",
+          "Tous les légumes, même épinards, champignons et asperges. Lentilles et pois chiches aussi.",
+          "Cerises et fruits rouges : moins de crises dans plusieurs études.",
+          "Vitamine C dans l'assiette : poivron, kiwi, fraises, agrumes, brocoli.",
+          "Anti-inflammatoires doux : huile d'olive, colza, noix, lin, curcuma avec du poivre, gingembre, ail.",
+          "Céréales complètes : riz complet, avoine, pain complet."
+        ],
+        "mauvais": [
+          "Bière (même sans alcool) et alcools forts.",
+          "Sodas, jus sucrés, et produits avec « sirop de glucose-fructose ».",
+          "Abats (foie, rognons, ris de veau), gibier, charcuterie.",
+          "Sardines, anchois, hareng, maquereau, œufs de poisson.",
+          "Le jeûne et les régimes très stricts : ils déclenchent des crises. Perds du poids doucement."
+        ],
+        "note": "Bien manger fait baisser l'acide urique d'environ 10 à 18 %. C'est une vraie aide, mais elle ne remplace pas le traitement de ton médecin.",
+        "quoi": "Trop d'acide urique dans le sang forme des cristaux dans une articulation. La crise arrive souvent la nuit, au gros orteil : douleur forte, rougeur, gonflement, chaleur.",
+        "limiter": [
+          "Viande rouge et volaille : environ 150 g par jour.",
+          "Crevettes, crabe, moules, et poissons blancs : avec modération.",
+          "Vin : un petit verre de temps en temps, jamais pendant une crise.",
+          "Fruits secs et fruits très sucrés.",
+          "Fromages très gras et très salés.",
+          "Eaux gazeuses riches en bicarbonate : elles peuvent aider, mais elles sont salées. Demande l'avis de ton médecin si tu as de la tension."
+        ],
+        "crise": [
+          "Repos, et la jambe surélevée.",
+          "De la glace dans un linge, 15 à 20 min.",
+          "Bois de l'eau.",
+          "Appelle ton médecin : il peut te prescrire un traitement pour calmer la crise.",
+          "Si les crises reviennent, il existe un traitement de fond (par exemple l'allopurinol). Seul le médecin le prescrit."
+        ]
+      },
+      {
+        "id": "diabete",
+        "em": "🩸",
+        "nom": "Diabète de type 2",
+        "bon": [
+          "Légumes à chaque repas (la moitié de l'assiette).",
+          "Légumineuses (lentilles, pois chiches, haricots) : le sucre monte lentement.",
+          "Céréales complètes en petite portion (1 poing).",
+          "Protéines à chaque repas (œufs, poisson, poulet, tofu, yaourt).",
+          "Noix, amandes (1 petite poignée).",
+          "Fruits entiers plutôt que jus.",
+          "Marcher 10 à 15 min après le repas."
+        ],
+        "mauvais": [
+          "Boissons sucrées, jus de fruits, sodas (même « 100 % fruit »).",
+          "Pain blanc, riz blanc, pâtes très cuites en grande quantité.",
+          "Biscuits, viennoiseries, confiseries.",
+          "Sauter des repas puis grignoter.",
+          "Alcool à jeun (risque d'hypoglycémie avec certains traitements)."
+        ],
+        "note": "La cannelle ou le vinaigre ne remplacent pas un traitement : les preuves sont faibles. Avec de l'insuline ou des sulfamides, demande à ton médecin avant de changer ton alimentation."
+      },
+      {
+        "id": "cholesterol",
+        "em": "🫀",
+        "nom": "Cholestérol",
+        "bon": [
+          "Flocons d'avoine et orge (bêta-glucanes) : 3 g par jour = environ 60 g d'avoine.",
+          "Légumineuses, 3 à 4 fois par semaine.",
+          "Noix, amandes : une petite poignée par jour.",
+          "Huile d'olive et de colza à la place du beurre.",
+          "Poissons gras (saumon, maquereau, sardine) 1 à 2 fois par semaine.",
+          "Fruits et légumes, soja."
+        ],
+        "mauvais": [
+          "Charcuterie, viandes grasses, beurre, crème en excès.",
+          "Biscuits, viennoiseries, plats industriels (graisses cachées).",
+          "Fritures.",
+          "Les œufs ne sont plus interdits : jusqu'à 1 par jour pour la plupart des gens."
+        ],
+        "note": "Si on t'a prescrit un traitement, ne l'arrête pas sans ton médecin."
+      },
+      {
+        "id": "tension",
+        "em": "💓",
+        "nom": "Tension artérielle",
+        "bon": [
+          "Fruits et légumes riches en potassium (banane, légumes verts, tomates, légumineuses).",
+          "Produits laitiers allégés.",
+          "Herbes, épices, citron pour remplacer le sel.",
+          "Marcher tous les jours.",
+          "Bien dormir."
+        ],
+        "mauvais": [
+          "Sel : moins de 5 g par jour (1 cuillère à café en tout). Attention au pain, à la charcuterie, aux fromages, aux plats préparés.",
+          "Réglisse (bonbons, boissons, certaines tisanes) : elle fait monter la tension.",
+          "Alcool.",
+          "Café en grande quantité si tu y es sensible."
+        ],
+        "note": "Les sels « de régime » au potassium sont dangereux avec certains médicaments et en cas de maladie des reins : demande d'abord."
+      },
+      {
+        "id": "medicaments",
+        "em": "💊",
+        "nom": "Attention : aliments et médicaments",
+        "bon": [
+          "Dis toujours à ton pharmacien ce que tu prends (même les tisanes et compléments)."
+        ],
+        "mauvais": [
+          "Pamplemousse : il modifie l'effet de nombreux médicaments (certains anticholestérol, pour le cœur, pour la tension). Vérifie la notice.",
+          "Anticoagulants de type AVK : garde des quantités régulières de légumes verts (vitamine K), sans les supprimer.",
+          "Millepertuis (tisane « anti-déprime ») : il gêne la pilule, les antidépresseurs et beaucoup d'autres médicaments.",
+          "Réglisse avec des médicaments pour la tension ou le cœur.",
+          "Alcool avec les somnifères, anxiolytiques, antidouleurs."
+        ],
+        "note": "En cas de doute, le pharmacien répond gratuitement, sans rendez-vous."
+      }
+    ],
+    "liens": [
+      "[Ameli : maladies et alimentation](https://www.ameli.fr)",
+      "[Manger Bouger](https://www.mangerbouger.fr)",
+      "[Fédération des diabétiques](https://www.federationdesdiabetiques.org)",
+      "[Fédération de cardiologie](https://www.fedecardio.org)",
+      "[Goutte : fiche de la Société suisse de nutrition (PDF)](https://www.sge-ssn.ch/media/Feille_d_info_Alimentation_en_cas_d_hyperuricemie_et_de_goutte-2021-nD.pdf)"
+    ]
+  }
+}

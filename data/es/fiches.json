@@ -1,0 +1,445 @@
+{
+ "intro": [
+  "Las tarjetas funcionan como **Anki**: una pregunta, piensas, das la vuelta a la tarjeta y dices con sinceridad si la sabías. La app te vuelve a mostrar cada tarjeta **justo antes de que la olvides**: al día siguiente, luego a los 3 días, 1 semana, 2 semanas, 1 mes, 2 meses.",
+  {
+   "note": "Bastan de 5 a 10 minutos al día. Hazlo a una hora fija (después del café, en el autobús…). Una tarjeta fallada vuelve en la misma sesión: es normal, así es como se aprende.",
+   "titre": "El buen ritmo"
+  }
+ ],
+ "anki": [
+  "**Anki** es un programa gratuito de tarjetas de repaso muy usado por los estudiantes. Tus tarjetas en la app son suficientes, pero si quieres Anki:",
+  {
+   "h3": "1. Instalar Anki"
+  },
+  {
+   "ul": [
+    "**Ordenador (Windows, Mac, Linux)**: gratis en la web oficial apps.ankiweb.net (botón «Download»).",
+    "**Android**: AnkiDroid, gratis en Play Store.",
+    "**iPhone**: AnkiMobile es de pago; si no, usa AnkiWeb (gratis) en Safari.",
+    "Para sincronizar entre tus dispositivos: crea una cuenta gratuita en ankiweb.net."
+   ]
+  },
+  {
+   "h3": "2. Importar las tarjetas de la app"
+  },
+  {
+   "steps": [
+    "Toca el botón **«Descargar todas las tarjetas para Anki»** de abajo: se crea un archivo .txt.",
+    "Abre Anki en el ordenador y luego **Archivo → Importar**.",
+    "Elige el archivo. Comprueba que el separador es «Tabulación» y el tipo de nota «Básico».",
+    "Elige el mazo (o crea uno: «Flow Vitalité») y luego **Importar**."
+   ]
+  },
+  {
+   "h3": "3. Crear una tarjeta en Anki"
+  },
+  {
+   "steps": [
+    "Haz clic en **Añadir**.",
+    "Tipo: **Básico** (o «Básico (y tarjeta invertida)» para repasar en los dos sentidos).",
+    "**Anverso**: la pregunta. **Reverso**: la respuesta.",
+    "Haz clic en **Añadir** (o Ctrl + Intro)."
+   ]
+  },
+  {
+   "h3": "4. Escribir bien tus tarjetas"
+  },
+  {
+   "ul": [
+    "**Una sola idea por tarjeta**: «¿Cuánto tiempo sigue la cafeína en el cuerpo después de las 14 h?» mejor que «Todo sobre la cafeína».",
+    "**Preguntas**, no títulos: obligan a buscar en la memoria.",
+    "Con tus **propias palabras** y un ejemplo.",
+    "Añade una imagen o un dibujo cuando sea posible.",
+    "Nada de listas de 10 elementos en una tarjeta: divídela en varias."
+   ]
+  }
+ ],
+ "liens": [
+  "anki",
+  "ankidroid",
+  "ankiweb"
+ ],
+ "paquets": [
+  {
+   "id": "flow",
+   "em": "🌊",
+   "nom": "El Flow",
+   "cartes": [
+    [
+     "¿Qué significa META (las 4 condiciones del Flow)?",
+     "**M**arcar un objetivo preciso, **E**liminar las distracciones, **T**area a tu medida, **A**viso inmediato."
+    ],
+    [
+     "¿Quién estudió y dio nombre al Flow?",
+     "El psicólogo Mihaly Csikszentmihalyi."
+    ],
+    [
+     "¿Qué pasa si la tarea es demasiado fácil? ¿Y demasiado difícil?",
+     "Demasiado fácil: aburrimiento. Demasiado difícil: angustia. El Flow está entre las dos."
+    ],
+    [
+     "¿Cómo se llaman los 10 primeros minutos pesados de una tarea?",
+     "La fase de lucha. Es normal, es la puerta de entrada al Flow."
+    ],
+    [
+     "¿Cuáles son los 4 pasos del ritual de arranque?",
+     "Móvil en otra habitación, vaso de agua, temporizador, frase clave («Puertos abiertos, me conecto»)."
+    ],
+    [
+     "¿Para qué sirve la lista de aparcamiento?",
+     "Para apuntar las ideas parásitas y no seguirlas: la idea está a salvo, y la concentración también."
+    ],
+    [
+     "¿Por qué cansa la multitarea?",
+     "El cerebro salta de una tarea a otra, y cada salto cuesta tiempo y deja un «resto de atención»."
+    ],
+    [
+     "¿Qué es un ancla del Flow?",
+     "Un desencadenante siempre igual (sonido, bebida, lugar) asociado solo a la concentración."
+    ],
+    [
+     "¿Qué hacer en la pausa de un bloque de 25 min?",
+     "Una pausa activa: caminar, estirarse, beber. Sin móvil."
+    ],
+    [
+     "¿Cómo encontrar tu hora punta?",
+     "Apuntar tu energía de 1 a 5 cada 2 h durante 3 días y localizar las 2 mejores franjas."
+    ],
+    [
+     "Da un ejemplo de plan «si… entonces…».",
+     "Si mi móvil vibra, entonces termino la frase y sigo."
+    ],
+    [
+     "¿Qué es el apilamiento de hábitos?",
+     "Enganchar un hábito nuevo justo después de un hábito sólido: «Después del café, hago mi potenciador»."
+    ]
+   ]
+  },
+  {
+   "id": "memoire",
+   "em": "🏛️",
+   "nom": "Memoria y aprendizaje",
+   "cartes": [
+    [
+     "¿Qué es el palacio de la memoria?",
+     "Colocar cada cosa que hay que recordar en un lugar de un recorrido conocido (tu casa), con una escena exagerada."
+    ],
+    [
+     "¿Cómo hacer que una imagen sea fácil de recordar?",
+     "Exagerada, graciosa, en color, en movimiento, con emociones."
+    ],
+    [
+     "¿Cuántos elementos guarda más o menos la memoria de trabajo?",
+     "Unos 4 «bloques» de información."
+    ],
+    [
+     "¿Qué es el «chunking»?",
+     "Agrupar la información en bloques con sentido (06 12 45 88 31)."
+    ],
+    [
+     "Los números en imágenes: ¿0, 1, 2?",
+     "0 = balón, 1 = vela, 2 = cisne."
+    ],
+    [
+     "Los números en imágenes: ¿3, 4, 5, 6?",
+     "3 = corazón tumbado, 4 = velero, 5 = gancho, 6 = cereza."
+    ],
+    [
+     "Los números en imágenes: ¿7, 8, 9?",
+     "7 = bumerán, 8 = muñeco de nieve, 9 = globo con su cuerda."
+    ],
+    [
+     "¿Quién descubrió la curva del olvido?",
+     "Hermann Ebbinghaus, en el siglo XIX."
+    ],
+    [
+     "¿Qué intervalos para la repetición espaciada?",
+     "1 día, 3 días, 1 semana, 2 semanas, 1 mes, 2 meses."
+    ],
+    [
+     "¿Por qué ponerse a prueba es mejor que releer?",
+     "Ir a buscar la información a la memoria la refuerza (efecto test). Releer da una falsa sensación de saber."
+    ],
+    [
+     "¿En qué consiste la técnica Feynman?",
+     "Explicar un tema de forma sencilla, como a un niño de 10 años, para localizar tus agujeros."
+    ],
+    [
+     "¿Cuáles son los 5 pasos de la lectura activa?",
+     "Hojear, hacer 3 preguntas, leer, recitar, revisar."
+    ],
+    [
+     "¿Por qué alternar los tipos de ejercicios?",
+     "Obliga al cerebro a elegir el método correcto cada vez: se recuerda mejor a largo plazo."
+    ],
+    [
+     "¿Qué es el recuerdo a ciegas?",
+     "Volver a escribir de memoria, en una hoja en blanco, lo que acabas de aprender, y luego comparar."
+    ]
+   ]
+  },
+  {
+   "id": "cerveau",
+   "em": "🧠",
+   "nom": "El cerebro",
+   "cartes": [
+    [
+     "¿Qué es la neuroplasticidad?",
+     "La capacidad del cerebro de cambiar y crear conexiones nuevas durante toda la vida."
+    ],
+    [
+     "¿Qué mostró el estudio de los malabares (2004)?",
+     "Aprender malabares durante 3 meses hace crecer algunas zonas del cerebro, que se encogen cuando se deja."
+    ],
+    [
+     "¿Qué es el BDNF?",
+     "Una molécula que se produce sobre todo al hacer deporte, como un «abono» para las neuronas."
+    ],
+    [
+     "¿Para qué sirve el hipocampo?",
+     "Es el «bibliotecario» del cerebro: registra los recuerdos nuevos."
+    ],
+    [
+     "¿Qué entrena el efecto Stroop?",
+     "El control inhibitorio: la capacidad de ignorar lo que no es importante."
+    ],
+    [
+     "¿Qué mide la tabla de Schulte?",
+     "La atención visual y la visión periférica (es sobre todo un calentamiento y una medida)."
+    ],
+    [
+     "¿Qué entrena el N-back?",
+     "La memoria de trabajo: mantener, comparar y actualizar información."
+    ],
+    [
+     "¿Qué es la reserva cognitiva?",
+     "La «reserva» que el cerebro construye aprendiendo cosas nuevas y complejas toda la vida, y que lo protege con la edad."
+    ],
+    [
+     "¿Por qué una pausa en la naturaleza recarga la atención?",
+     "La naturaleza atrae la atención sin esfuerzo, lo que deja descansar a la atención voluntaria."
+    ],
+    [
+     "¿Qué pasa en el cerebro durante el enfado?",
+     "La alarma (amígdala) se dispara y la parte que reflexiona (corteza prefrontal) se pone en pausa unos minutos."
+    ]
+   ]
+  },
+  {
+   "id": "sommeil",
+   "em": "🌙",
+   "nom": "El sueño",
+   "cartes": [
+    [
+     "¿El truco de sueño más potente?",
+     "Levantarse a la misma hora los 7 días de la semana (1 h de diferencia como máximo el fin de semana)."
+    ],
+    [
+     "¿Hasta qué hora se puede tomar cafeína?",
+     "Las 14 h. La mitad de la cafeína sigue en el cuerpo 5 o 6 h después."
+    ],
+    [
+     "¿Qué temperatura para el dormitorio?",
+     "De 18 a 19 °C."
+    ],
+    [
+     "¿Qué hacer si no te has dormido a los 20 min?",
+     "Levantarse, luz tenue, actividad tranquila en papel, y volver cuando pesen los párpados."
+    ],
+    [
+     "¿Por qué no mirar la hora por la noche?",
+     "Dispara el estrés de «me quedan X horas»."
+    ],
+    [
+     "¿Qué es el cierre de los puertos?",
+     "Escribir las 3 cosas que harás mañana y 1 cosa aprendida, dejar el papel lejos de la cama y decir «Puertos cerrados»."
+    ],
+    [
+     "¿Qué duración y a qué hora una siesta?",
+     "De 10 a 20 minutos, antes de las 15 h."
+    ],
+    [
+     "¿Cuántas horas de sueño para un adulto?",
+     "De 7 a 9 horas."
+    ],
+    [
+     "¿Por qué una ducha templada 1 h antes de dormir?",
+     "La temperatura del cuerpo sube y luego baja, y esa bajada ayuda a dormirse."
+    ],
+    [
+     "¿Por qué molesta la pantalla al sueño?",
+     "Por la luz y el contenido cuando la miramos. El sonido solo (ruido blanco, pódcast tranquilo) no molesta."
+    ],
+    [
+     "¿Qué es la mezcla mental?",
+     "Imaginar objetos sin relación que empiezan por cada letra de una palabra neutra, de 5 a 10 s cada uno."
+    ],
+    [
+     "¿Cómo afecta el alcohol al sueño?",
+     "Da sueño, pero rompe la 2.ª parte de la noche (despertares, sueño ligero)."
+    ]
+   ]
+  },
+  {
+   "id": "respiration",
+   "em": "🌬️",
+   "nom": "Las respiraciones",
+   "cartes": [
+    [
+     "La regla de oro: ¿cómo acelerar o frenar con la respiración?",
+     "Inspirar más fuerte o más largo = acelerar. Espirar más largo = frenar (calma)."
+    ],
+    [
+     "¿Cómo se hace la respiración Encendido?",
+     "Sentado: inspira 2 s por la nariz y luego 2 espiraciones potentes por la boca. 6 veces como máximo. Después 2 veces: inspira por la nariz (tripa), aguanta 30 s y espira despacio por la boca."
+    ],
+    [
+     "¿Dónde no hacer nunca el Encendido?",
+     "De pie, en el agua (bañera, piscina), conduciendo. Siempre sentado."
+    ],
+    [
+     "¿Cómo se hace la Vuelta a la calma?",
+     "Gran inspiración abdominal por la nariz, retención (de 10 a 30 s) y luego espiración en un hilito por la boca hasta vaciar con los abdominales."
+    ],
+    [
+     "¿Qué es el suspiro fisiológico?",
+     "2 inspiraciones por la nariz (una grande + una pequeña) y luego una espiración muy larga por la boca."
+    ],
+    [
+     "¿Qué ritmo para la respiración cuadrada?",
+     "4 s inspirar, 4 s retener, 4 s espirar, 4 s retener."
+    ],
+    [
+     "¿Qué significa «365» en coherencia cardiaca?",
+     "3 veces al día, 6 respiraciones por minuto, 5 minutos."
+    ],
+    [
+     "¿Qué ritmo para la 4-7-8?",
+     "Inspira 4 s, retén 7 s, espira 8 s."
+    ],
+    [
+     "¿Qué significa STOP para el enfado?",
+     "Stop (no hacer nada), Tomar aire (2 suspiros), Observar (relajar y nombrar la emoción), Proseguir (responder con calma)."
+    ],
+    [
+     "¿Qué respiración después de un esfuerzo, cuando estás sin aliento?",
+     "Los labios fruncidos: inspirar por la nariz, espirar el doble de tiempo a través de los labios fruncidos."
+    ],
+    [
+     "¿Qué nervio se activa con una espiración larga?",
+     "El nervio vago, el «freno» del corazón."
+    ]
+   ]
+  },
+  {
+   "id": "nutrition",
+   "em": "🥗",
+   "nom": "Comer con calma",
+   "cartes": [
+    [
+     "¿Cómo se compone el plato en 3 partes?",
+     "La mitad de verduras, un cuarto de proteínas, un cuarto de féculas."
+    ],
+    [
+     "¿Qué ración de carne cocinada?",
+     "De 100 a 150 g, el tamaño de la palma de la mano."
+    ],
+    [
+     "¿Qué ración de féculas cocidas?",
+     "De 1 a 2 puños cerrados."
+    ],
+    [
+     "¿Qué ritmo de pérdida de peso buscar?",
+     "De 0,5 a 2 kg al mes."
+    ],
+    [
+     "¿Cuáles son las 3 reglas de la comida de capricho?",
+     "Nada que compensar, disfrutarla (sentado, despacio, sin pantallas), una comida y no un fin de semana."
+    ],
+    [
+     "¿Cómo se calcula el IMC?",
+     "Peso (kg) dividido entre altura (m) × altura (m)."
+    ],
+    [
+     "¿A partir de qué IMC se habla de sobrepeso? ¿Y de obesidad?",
+     "Sobrepeso: 25. Obesidad: 30."
+    ],
+    [
+     "¿Qué contorno de cintura es una señal de alarma?",
+     "Más de 80 cm en una mujer, 94 cm en un hombre (riesgo alto: 88 y 102 cm)."
+    ],
+    [
+     "Gota: ¿qué bebida perjudica más?",
+     "La cerveza (incluso sin alcohol), y luego los refrescos azucarados."
+    ],
+    [
+     "Gota: ¿cuáles son los aliados?",
+     "El agua, los lácteos, los huevos, las verduras, la fruta entera."
+    ],
+    [
+     "Diabetes: ¿por qué caminar después de comer?",
+     "Los músculos gastan el azúcar: la glucemia sube menos."
+    ],
+    [
+     "Vegano: ¿qué suplemento es obligatorio?",
+     "La vitamina B12."
+    ],
+    [
+     "Sin gluten: ¿qué cereales contienen gluten?",
+     "El trigo (y la espelta, el kamut), la cebada y el centeno. La avena solo si no está certificada."
+    ],
+    [
+     "¿El omega-3 más barato?",
+     "El aceite de colza (o de nuez), de 1 a 2 cucharadas al día en la ensalada."
+    ],
+    [
+     "Hambre o antojo: ¿cómo distinguirlos?",
+     "El hambre sube poco a poco y cualquier alimento vale. El antojo llega de golpe y apunta a un alimento concreto."
+    ],
+    [
+     "¿Cuánto tarda el cerebro en notar que estamos saciados?",
+     "Unos 20 minutos."
+    ]
+   ]
+  },
+  {
+   "id": "sport",
+   "em": "🏃",
+   "nom": "Moverse",
+   "cartes": [
+    [
+     "¿Recomendaciones de la OMS de actividad para un adulto?",
+     "De 150 a 300 min moderados o de 75 a 150 min intensos por semana, más 2 sesiones de fuerza."
+    ],
+    [
+     "¿Cómo saber si el esfuerzo es «moderado»?",
+     "Puedes hablar, pero no cantar."
+    ],
+    [
+     "¿Cómo saber si el esfuerzo es «intenso»?",
+     "Solo puedes decir unas pocas palabras."
+    ],
+    [
+     "¿La sesión rápido / lento para principiantes?",
+     "30 s rápidos, 1 min 30 lentos, 5 vueltas, con calentamiento y vuelta a la calma: 15 min."
+    ],
+    [
+     "¿Señales para parar enseguida y llamar a urgencias (112)?",
+     "Dolor en el pecho, malestar, falta de aire anormal, palpitaciones."
+    ],
+    [
+     "¿Cuánto tiempo mantener un estiramiento?",
+     "De 20 a 30 segundos, con suavidad, sin tirones."
+    ],
+    [
+     "¿Qué hacer cada 30 a 45 min sentado?",
+     "Levantarse y dar unos pasos o estirarse."
+    ],
+    [
+     "¿Qué es el Tabata?",
+     "8 × (20 s a tope, 10 s de descanso). Muy intenso, para los avanzados."
+    ]
+   ]
+  }
+ ]
+}

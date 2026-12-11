@@ -1,0 +1,375 @@
+{
+ "intro": [
+  "Mientras duermes, el cerebro **ordena la memoria** del día, **hace limpieza** y **recarga la atención**. Dormir bien es un poco como cargar la batería de un móvil: se puede aguantar sin ello, pero se funciona peor.",
+  {
+   "box": [
+    {
+     "h3": "😌 Tranquilo: cada uno tiene su sueño"
+    },
+    "**No hay un número mágico**. La mayoría de los adultos necesita de 7 a 9 horas, pero **algunas personas están perfectamente con 6 horas** y otras necesitan 9. Una mala noche de vez en cuando no es nada grave: el cuerpo se recupera.",
+    {
+     "note": "**Si te sientes en forma durante el día**, sin necesitar café para aguantar y sin dormirte delante de la tele, **tu sueño es suficiente**, aunque sea corto. Los consejos de esta página sirven sobre todo a quienes se sienten cansados.",
+     "titre": "La única referencia real"
+    }
+   ]
+  },
+  {
+   "h3": "Lo que aporta un buen sueño"
+  },
+  {
+   "ul": [
+    "🧠 Mejor **memoria**: lo que has aprendido hoy se ordena esta noche.",
+    "🎯 Más **concentración** y menos errores.",
+    "🍽️ Menos **antojos**: la falta de sueño da ganas de dulce y de grasa.",
+    "😊 Mejor **humor** y más paciencia.",
+    "💪 Mejores **progresos en el deporte**: los músculos se reparan por la noche."
+   ]
+  },
+  {
+   "box": [
+    {
+     "h3": "⚡ La microsiesta: de 10 a 20 minutos"
+    },
+    {
+     "steps": [
+      "**Antes de las 15 h**, idealmente después de comer.",
+      {
+       "t": "Pon un temporizador de **10 a 20 minutos**, no más.",
+       "x": "Pasados los 20 minutos, caes en el sueño profundo y te despiertas atontado, más cansado que antes.",
+       "outil": "minuteur"
+      },
+      "Túmbate o ponte cómodo en un sillón, con los ojos cerrados. **Aunque no duermas**, descansar con los ojos cerrados ya recarga.",
+      "**Truco de profesional**: tómate un café justo antes. La cafeína hace efecto a los 20 minutos, justo al despertar. (¡No después de las 14 h!)"
+     ]
+    },
+    {
+     "p": "Si duermes mal por la noche, quita la siesta unos días: puede robarle sueño a la noche."
+    }
+   ]
+  },
+  {
+   "note": "Este protocolo se hace **todas las noches**, unos 15 minutos, más la hora sin mirar pantallas. Cada semana añades **una sola** mejora (tabla más abajo).",
+   "titre": "El principio de la noche"
+  }
+ ],
+ "protocole": [
+  {
+   "titre": "1 h antes: pantalla apagada a la vista, sonido permitido",
+   "duree": "1 h",
+   "texte": [
+    "Lo que molesta al sueño es **mirar** la pantalla: la luz y el contenido despiertan el cerebro. El sonido solo, no: tu ruido blanco o marrón, un pódcast tranquilo o música suave están permitidos.",
+    {
+     "ul": [
+      "Modo «No molestar» activado (ninguna notificación enciende la pantalla).",
+      "Reproducción automática desactivada en YouTube, el sonido puesto directamente.",
+      "Brillo al mínimo, móvil boca abajo, un poco lejos de la mano.",
+      "Luz de la habitación tenue (lámpara baja, luz cálida).",
+      "Infusión, 2 kiwis o leche caliente. Sin cafeína, sin alcohol."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "El pequeño balance de la noche",
+   "duree": "3 min",
+   "texte": [
+    "En la pestaña **Hoy**: marca lo que has hecho, apunta tu energía y una línea de «lo que ha funcionado, lo que cambio». Luego toca «He terminado mi día»."
+   ]
+  },
+  {
+   "titre": "El cierre de los puertos",
+   "duree": "2 min",
+   "texte": [
+    {
+     "steps": [
+      "Sentado en el borde de la cama, escribe en un papel **las 3 cosas que harás mañana**.",
+      "Escribe **1 cosa aprendida** hoy (y recítala mentalmente).",
+      "Deja el papel **lejos de la cama**.",
+      "Di mentalmente: «**Puertos cerrados.**»"
+     ]
+    },
+    "Escribir vacía la memoria de trabajo: la cabeza ya no necesita retener, puede soltar."
+   ]
+  },
+  {
+   "titre": "Respiración descendente",
+   "duree": "3 min",
+   "respi": "descendante",
+   "texte": [
+    "Tumbado, con una mano en la tripa: 10 respiraciones 4-6 y luego 5 respiraciones 4-8. Con la guía sonora, puedes mantener los ojos cerrados."
+   ]
+  },
+  {
+   "titre": "Escaneo corporal",
+   "duree": "7 a 10 min",
+   "outil": "scan",
+   "texte": [
+    "De los dedos de los pies a la coronilla: 3 respiraciones por zona y, en cada espiración, «suelta, pesado y caliente». Pon la guía y luego la pantalla negra."
+   ]
+  },
+  {
+   "titre": "Mezcla mental, hasta dormirte",
+   "duree": "hasta dormirte",
+   "outil": "melange",
+   "texte": [
+    "Toma una palabra neutra (BARCO). Para cada letra, imagina objetos uno a uno, de 5 a 10 segundos cada uno: balón, banana, bota… Estas imágenes inconexas imitan los pensamientos de antes de dormir y cortan las rumiaciones."
+   ]
+  },
+  {
+   "titre": "Plan B: sin dormirte después de unos 20 min",
+   "duree": "",
+   "texte": [
+    "**No mires la hora.** Levántate, ve a otra habitación con luz tenue, haz algo tranquilo en papel (leer, colorear, crucigramas) y vuelve cuando te pesen los párpados.",
+    "Pasarse horas dando vueltas enseña al cerebro que «cama = estrés». Una mala noche no es una catástrofe: **mantén tu hora de levantarte** al día siguiente."
+   ]
+  }
+ ],
+ "semaines": {
+  "head": [
+   "Semana",
+   "La mejora de la semana",
+   "Por qué"
+  ],
+  "rows": [
+   [
+    "1",
+    "**Una hora fija para levantarte**, los 7 días de la semana (1 h de diferencia como máximo el fin de semana). Cada mañana, apunta cuánto calculas que tardaste en dormirte.",
+    "La regularidad al levantarte ajusta tu reloj interno mejor que todo lo demás."
+   ],
+   [
+    "2",
+    "**El dormitorio**: de 18 a 19 °C, oscuro (antifaz si hace falta), tranquilo. Prueba el ruido marrón 3 noches y luego el ruido blanco 3 noches.",
+    "El cuerpo tiene que bajar su temperatura para dormirse, y la luz bloquea la melatonina."
+   ],
+   [
+    "3",
+    "**La luz**: 10 min fuera por la mañana, luz tenue desde la cena. Cafeína solo por la mañana, nada después de las 14 h.",
+    "La luz de la mañana adelanta la hora en la que te entra el sueño por la noche."
+   ],
+   [
+    "4",
+    "**La noche del cuerpo**: cena ligera 2 o 3 h antes, ducha templada 1 h antes, nada de deporte intenso en las 2 h previas.",
+    "La bajada de temperatura después de la ducha ayuda a dormirse."
+   ],
+   [
+    "5",
+    "**Despertarse por la noche**: no mirar la hora, respiración 4-8, mezcla mental, plan B a los 20 min. Además, una versión corta del protocolo para las noches de mucho cansancio.",
+    "Mirar la hora dispara el estrés de «me quedan X horas»."
+   ],
+   [
+    "6",
+    "**Tu protocolo definitivo** y tu hora ideal para acostarte: hora de levantarte menos tu necesidad de sueño.",
+    "Dormir lo suficiente y a horas fijas es lo que mejor ordena la memoria."
+   ]
+  ]
+ },
+ "astuces": [
+  {
+   "titre": "⏰ ¿Cuántas horas dormir?",
+   "texte": [
+    {
+     "table": {
+      "head": [
+       "Edad",
+       "Necesidad habitual"
+      ],
+      "rows": [
+       [
+        "Adolescentes (14-17 años)",
+        "8 a 10 h"
+       ],
+       [
+        "Adultos (18-64 años)",
+        "7 a 9 h"
+       ],
+       [
+        "Más de 65 años",
+        "7 a 8 h"
+       ]
+      ]
+     }
+    },
+    "Cálculo de tu hora de acostarte: **hora de levantarte − necesidad de sueño − 15 min** para dormirte. Levantarte a las 7 h, necesidad de 8 h → a la cama hacia las 22:45.",
+    "La buena referencia: te despiertas sin despertador (o casi) el fin de semana y no tienes sueño a media mañana, hacia las 10 h.",
+    "Los **dormidores cortos** existen (algunas personas están en plena forma con 6 horas). Son más bien raros, así que si duermes poco **y** estás cansado, prueba a añadir 30 minutos durante 2 semanas, a ver."
+   ]
+  },
+  {
+   "titre": "☕ La cafeína y el sueño",
+   "texte": [
+    "**Nada de cafeína después de las 14 h**: café, té, cola, bebidas energéticas e incluso algunos chocolates negros. La mitad de la cafeína sigue en tu cuerpo 5 o 6 h después. Aunque «te duermas igual», tu sueño profundo es más ligero."
+   ]
+  },
+  {
+   "titre": "🍷 Alcohol, tabaco y sueño",
+   "texte": [
+    "El alcohol da sueño, pero **rompe la segunda parte de la noche**: despertares, sueño ligero, ronquidos. La nicotina es un excitante: evita el cigarrillo en la hora antes de acostarte."
+   ]
+  },
+  {
+   "titre": "🍽️ Comer para dormir bien",
+   "texte": [
+    {
+     "ul": [
+      "Cenar **2 o 3 h antes de acostarte**, más bien ligero.",
+      "Las féculas por la noche (arroz, pasta, patatas) suelen ayudar a dormirse.",
+      "Los kiwis (2 por la noche), la leche caliente, una infusión (manzanilla, hierbaluisa, tila): pequeñas ayudas.",
+      "Evitar los platos muy grasos, muy picantes o muy dulces por la noche.",
+      "No beber demasiado justo antes de dormir (para no levantarse por la noche)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🛏️ La cama es para dormir",
+   "texte": [
+    "Reserva la cama para **dormir** (y la intimidad). Nada de trabajo, series ni móvil en la cama. El cerebro debe asociar «cama = sueño»."
+   ]
+  },
+  {
+   "titre": "🌡️ El dormitorio ideal",
+   "texte": [
+    {
+     "ul": [
+      "**Fresco**: de 18 a 19 °C. Los pies fríos impiden dormir: ¡unos calcetines ayudan!",
+      "**Oscuro**: cortinas opacas o antifaz.",
+      "**Tranquilo**: tapones para los oídos o ruido blanco/marrón.",
+      "**Ventilado** 10 minutos cada día."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🚿 La ducha templada de la noche",
+   "texte": [
+    "Una ducha o un baño **templado de 1 a 2 h antes de acostarte**: la temperatura del cuerpo sube y luego baja. Esa bajada ayuda a dormirse."
+   ]
+  },
+  {
+   "titre": "🌞 Luz: por la mañana sí, por la noche no",
+   "texte": [
+    "La luz del día por la mañana (10 minutos fuera) ajusta el reloj. Por la noche, luz tenue y cálida, modo noche en las pantallas. La luz fuerte por la noche retrasa la melatonina, la hormona del sueño."
+   ]
+  },
+  {
+   "titre": "🙆 Al despertar: estirarse",
+   "texte": [
+    "Por la mañana, **estírate nada más despertar, aunque no te apetezca**. Oblígate un poco al principio: las ganas llegan solas en cuanto empiezas.",
+    "En la cama o de pie: brazos hacia el techo, estírate hacia arriba, bosteza, gira despacio la cabeza y los hombros. **De 30 segundos a 2 minutos** es suficiente.",
+    "Despierta los músculos, activa la circulación y ayuda al cerebro a pasar al modo «día»."
+   ]
+  },
+  {
+   "titre": "😴 La microsiesta (10 a 20 min)",
+   "texte": [
+    "**De 10 a 20 minutos, antes de las 15 h.** Más larga o más tarde, le roba sueño a la noche. Todo está explicado arriba en esta página.",
+    {
+     "tool": "minuteur",
+     "label": "Temporizador de siesta"
+    }
+   ]
+  },
+  {
+   "titre": "🌙 Despertarse por la noche",
+   "texte": [
+    "Despertarse de 1 a 3 veces por noche es **normal**. No mires la hora, quédate tumbado, respiración 4-8 y mezcla mental. ¿Sin volver a dormirte después de unos 20 min? Plan B (levantarte, luz tenue, actividad tranquila)."
+   ]
+  },
+  {
+   "titre": "🧠 La deuda de sueño",
+   "texte": [
+    "Cada noche demasiado corta crea una «deuda». No se paga con una mañana de dormir hasta tarde: eso desajusta el reloj. Es mejor **añadir de 20 a 30 minutos** de sueño varias noches seguidas y mantener la misma hora de levantarse."
+   ]
+  },
+  {
+   "titre": "🌀 Los pensamientos que dan vueltas",
+   "texte": [
+    "Haz tu «cierre de los puertos» más temprano por la noche (5 min de escritura), luego la respiración abeja o 4-7-8 y la mezcla mental. Si las rumiaciones duran varias semanas, háblalo con un médico o un psicólogo."
+   ]
+  },
+  {
+   "titre": "😮‍💨 La versión corta (noches de mucho cansancio)",
+   "texte": [
+    {
+     "steps": [
+      "Pantalla boca abajo.",
+      "3 cosas que hacer mañana, en un papel.",
+      "5 respiraciones 4-8.",
+      "Mezcla mental."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "🩺 ¿Cuándo consultar?",
+   "texte": [
+    "Si duermes mal **más de 3 noches por semana desde hace más de 3 meses**, si roncas fuerte con pausas en la respiración, si te duermes al volante o durante el día sin querer: háblalo con tu médico. El insomnio crónico se trata muy bien, a menudo **sin medicamentos** (terapia cognitivo-conductual, TCC-I)."
+   ]
+  },
+  {
+   "titre": "🧘 La autohipnosis del sueño (extra)",
+   "texte": [
+    "Tumbado, con los ojos cerrados: imagina una escalera de 10 peldaños que baja hacia un lugar tranquilo. En cada espiración, baja un peldaño sintiéndote «un 10 % más pesado». Abajo, describe tu lugar con los 5 sentidos. Pruébalo 3 noches en lugar del escaneo corporal."
+   ]
+  }
+ ],
+ "zones": [
+  "Dedos de los pies",
+  "Plantas de los pies",
+  "Tobillos",
+  "Pantorrillas",
+  "Rodillas",
+  "Muslos",
+  "Glúteos",
+  "Parte baja de la espalda",
+  "Tripa",
+  "Pecho",
+  "Parte alta de la espalda",
+  "Manos",
+  "Antebrazos",
+  "Brazos",
+  "Hombros",
+  "Nuca",
+  "Mandíbula",
+  "Lengua",
+  "Mejillas",
+  "Ojos",
+  "Frente",
+  "Cuero cabelludo",
+  "Todo el cuerpo, pesado y caliente"
+ ],
+ "mots_melange": [
+  "BARCO",
+  "PIEDRA",
+  "PRADERA",
+  "LINTERNA",
+  "BOSQUE",
+  "PLUMA",
+  "MONTAÑA",
+  "JARDÍN",
+  "CONCHA",
+  "NUBE",
+  "PINCEL",
+  "MALETA",
+  "CABAÑA",
+  "TAMBOR",
+  "MARIPOSA",
+  "RÍO"
+ ],
+ "fin": [
+  {
+   "go": "#outil/endormi",
+   "label": "🛏️ Apuntar cuánto tardé en dormirme esta noche"
+  },
+  {
+   "links": [
+    "ted-sommeil",
+    "inserm-sommeil",
+    "insv",
+    "morphee",
+    "mynoise",
+    "insighttimer"
+   ]
+  }
+ ]
+}

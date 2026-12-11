@@ -1,0 +1,480 @@
+{
+  "intro": [
+    "Body and brain are great. But what really makes the difference is **mindset**: the will to keep going, the strength to get back up, and knowing how to protect yourself from what harms you.",
+    {
+      "note": "If you're going through a hard time, you don't have to stay alone. Helplines are **free** and **anonymous**: nobody will know you called.",
+      "titre": "You're not alone"
+    }
+  ],
+  "themes": [
+    {
+      "id": "volonte",
+      "em": "💪",
+      "nom": "It's your willpower that pays off",
+      "resume": "Why you don't see results straight away, and how to keep going anyway.",
+      "texte": [
+        {
+          "h": "The trap: wanting results right now"
+        },
+        "When you start training, eating better or working on your focus, **you see almost nothing for several weeks**. Many people give up at that point. It's a shame, because that's exactly when everything is being prepared.",
+        {
+          "note": "Imagine an ice cube in a cold room. You warm the room by one degree: nothing. Another degree: nothing. Another: nothing… And at 0 °C, suddenly, the ice cube melts. **The degrees before weren't wasted: they were preparing the result.** It's the same for your brain, your body and your weight.",
+          "titre": "The ice cube story"
+        },
+        {
+          "h": "What really works"
+        },
+        {
+          "steps": [
+            {
+              "t": "**Small steps, every day.**",
+              "x": "5 minutes every day is better than an hour once a week. The brain learns by repetition."
+            },
+            {
+              "t": "**Never miss twice in a row.**",
+              "x": "A missed day happens to everyone. Two days becomes a new habit. So the day after a miss, do at least the mini version (2 minutes)."
+            },
+            {
+              "t": "**Look at what you DO, not just the results.**",
+              "x": "Tick your boxes in \"Today\". Results don't depend only on you (water in the body, tiredness…). Your efforts do depend on you."
+            },
+            {
+              "t": "**Congratulate yourself on the effort.**",
+              "x": "Tell yourself \"I kept going\" rather than \"I succeeded\". The brain loves being rewarded: it'll ask for more."
+            },
+            {
+              "t": "**Say \"not yet\" instead of \"I can't\".**",
+              "x": "\"I can't do 10 press-ups yet.\" This little word reminds you that you're learning."
+            },
+            {
+              "t": "**Write a letter to yourself in 3 months.**",
+              "x": "Say why you're starting and what you hope for. Reread it on days when you feel like giving up."
+            }
+          ]
+        },
+        {
+          "h": "For children (and parents)"
+        },
+        {
+          "ul": [
+            "Say \"**you worked hard**\" rather than \"you're gifted\". The child understands that effort counts, and is no longer afraid of making mistakes.",
+            "Lead by example: an adult who tries, fails and starts again is the best lesson.",
+            "A chart with boxes to tick and a small reward (a game, an outing, not necessarily a sweet) is very motivating.",
+            "Remind them of their progress: \"Remember, at first you couldn't do it.\""
+          ]
+        },
+        {
+          "rappel": true
+        }
+      ]
+    },
+    {
+      "id": "resilience",
+      "em": "🌱",
+      "nom": "Resilience: getting back up",
+      "resume": "Learning to take hard knocks and bounce back, little by little.",
+      "texte": [
+        "**Resilience** is the ability to go through an ordeal (a failure, a break-up, an illness, losing a job…) and get back up, sometimes even stronger. **It's not a gift: it can be learned**, like a muscle.",
+        {
+          "h": "7 tools to be more resilient"
+        },
+        {
+          "steps": [
+            {
+              "t": "**Sort what you control from what you don't.**",
+              "x": "Take a sheet, make two columns. On the left: what depends on you (my efforts, my reactions, asking for help). On the right: the rest (the past, other people, the weather). **Put your energy only into the left column.**"
+            },
+            {
+              "t": "**Talk to someone.**",
+              "x": "A friend, a relative, a doctor, a helpline. Keeping everything to yourself makes the pain heavier. Talking about it makes it lighter."
+            },
+            {
+              "t": "**Look after your body, even a little.**",
+              "x": "Sleep, walk for 10 minutes, drink water, eat a proper meal. When everything goes wrong, these are the first things to go… and the first that help you climb back up."
+            },
+            {
+              "t": "**Set yourself a tiny goal each day.**",
+              "x": "Make your bed. Go out for 5 minutes. Call someone. Each small victory gives back a little strength."
+            },
+            {
+              "t": "**Ask yourself: \"What is this teaching me?\"**",
+              "x": "Not straight away, when it's too raw. But later, you often find a lesson, a strength, a meeting, that you wouldn't have had otherwise."
+            },
+            {
+              "t": "**Note 3 positive things every evening.**",
+              "x": "Even tiny ones: a hot coffee, a smile, a ray of sunshine. The brain learns to see what's going well too. Studies show it improves mood within a few weeks."
+            },
+            {
+              "t": "**Remember the storms you've already weathered.**",
+              "x": "Write down 3 hard moments in your life that you got through. You're living proof that you know how to get back up."
+            }
+          ]
+        },
+        {
+          "respi": "soupir",
+          "label": "A hard knock right now? 3 sighs to calm your body"
+        },
+        {
+          "warn": "Being resilient **doesn't mean bearing everything alone in silence**. If sadness lasts more than 2 weeks, if you can't sleep any more or if you have dark thoughts: talk to a doctor, or call a helpline (in France **3114**, in the UK **Samaritans 116 123**, in the US **988**, free, 24/7).",
+          "titre": "Asking for help is being strong"
+        },
+        {
+          "rappel": true
+        }
+      ]
+    },
+    {
+      "id": "alcool-drogues",
+      "em": "🚫",
+      "nom": "Alcohol and drugs: the real damage",
+      "resume": "What it does to the brain, to a life and to everyone around (lies, theft, violence), and where to find help.",
+      "texte": [
+        {
+          "h": "The brain is built until age 25"
+        },
+        "Until about **age 25**, the brain is still under construction, especially the front part, the one used to **control yourself, think before acting and focus**. Alcohol and drugs hit it directly, while it's being built.",
+        {
+          "note": "**The younger you start, the greater the risk of becoming addicted.** Starting to drink or smoke cannabis at secondary school isn't \"like adults\": it's much more dangerous for a brain under construction.",
+          "titre": "The most important thing to remember"
+        },
+        {
+          "h": "What it damages"
+        },
+        {
+          "ul": [
+            "🧠 **Memory and focus**: you remember less, you fall behind at school or work.",
+            "😶 **Motivation**: cannabis in particular can switch off the desire to do things.",
+            "😴 **Sleep**: alcohol makes you drowsy, but it breaks up deep sleep. You wake up tired.",
+            "😟 **Mood**: anxiety, depression, panic attacks, sometimes more serious disorders.",
+            "⚖️ **Weight**: one glass of alcohol has as many calories as a small slice of cake, and makes you hungry.",
+            "🚗 **Accidents, fights, bad decisions** you regret all your life.",
+            "💸 **Money, friends, family, work**: little by little, the habit takes up all the room."
+          ]
+        },
+        {
+          "h": "It also destroys those around you"
+        },
+        "Addiction doesn't make just one person suffer. **Family, partners, children and friends** often pay a heavy price, sometimes for years.",
+        {
+          "ul": [
+            "🤥 **Lies**: hiding, playing it down, promising to stop… Trust breaks.",
+            "💰 **Theft**: money taken from parents' purses, household items sold, debts. To pay for drugs or alcohol, some people steal from their loved ones.",
+            "👊 **Violence and assault**: shouting, insults, blows, domestic violence, fights. Alcohol is involved in a large share of domestic violence.",
+            "🚗 **Accidents**: driving after drinking or using drugs puts other people in danger, sometimes strangers.",
+            "🧒 **Children** grow up in fear and uncertainty. Many feel responsible, or keep the secret out of shame.",
+            "😔 **Exhaustion of loved ones**: watching, making excuses, fixing, paying… You forget yourself, until you fall ill.",
+            "💔 **Break-ups**, losing your home or job, isolation."
+          ]
+        },
+        {
+          "note": "**If you're a loved one**: you're not responsible for the other person's use, and you can't save them alone. You have the right to protect yourself, set limits and ask for help for yourself. Helplines also answer **loved ones**, and there are support groups for families (for example Al-Anon, and Alateen for young people).",
+          "titre": "For those around them"
+        },
+        {
+          "warn": "**In case of violence or danger**: call **112** (Europe), **999** (UK) or **911** (US/Canada). In France: police **17**, domestic violence **3919** (free, anonymous, 24/7), child in danger **119**, and text **114** if you can't speak."
+        },
+        {
+          "h": "If you're an adult: the guidelines"
+        },
+        "For adults, French public health guidelines advise: **no more than 10 drinks a week, no more than 2 drinks a day, and alcohol-free days** every week (in the UK: no more than 14 units a week). For **minors** and **pregnant women**: **zero**.",
+        {
+          "h": "Knowing how to say no"
+        },
+        {
+          "ul": [
+            "\"No thanks, I'm exercising tomorrow.\"",
+            "\"No, I'm driving.\"",
+            "\"No, I'm not interested.\" (You don't have to justify yourself.)",
+            "A real friend respects your no. Someone who insists is not a friend."
+          ]
+        },
+        {
+          "h": "Signs that you should talk about it"
+        },
+        {
+          "ul": [
+            "You need to drink or smoke to relax, sleep or have fun.",
+            "You use more than before for the same effect.",
+            "You hide your use, or people comment on it.",
+            "You've tried to stop and can't."
+          ]
+        },
+        "It's **not a question of weak willpower**: it's an addiction, and it can be treated. In France, **Youth consumer consultations (CJC)** are **free and confidential**, even without parental consent. The lines below (France) will tell you the nearest one.",
+        {
+          "h": "📞 Help, free and anonymous (France)"
+        },
+        {
+          "tel": [
+            {
+              "em": "💊",
+              "nom": "Drogues Info Service",
+              "num": "0 800 23 13 13",
+              "texte": "Drugs, misused medication, alcohol. Free, anonymous, 7 days a week, 8 am to 2 am.",
+              "url": "https://www.drogues-info-service.fr"
+            },
+            {
+              "em": "🍺",
+              "nom": "Alcool Info Service",
+              "num": "0 980 980 930",
+              "texte": "For you or a loved one. Anonymous, 7 days a week, 8 am to 2 am.",
+              "url": "https://www.alcool-info-service.fr"
+            },
+            {
+              "em": "🌿",
+              "nom": "Écoute Cannabis",
+              "num": "0 980 980 940",
+              "texte": "Anonymous, 7 days a week, 8 am to 2 am."
+            },
+            {
+              "em": "🚬",
+              "nom": "Tabac Info Service",
+              "num": "39 89",
+              "texte": "A free stop-smoking specialist (the price of a normal call), Monday to Saturday, 8 am to 8 pm.",
+              "url": "https://www.tabac-info-service.fr"
+            },
+            {
+              "em": "🎰",
+              "nom": "Joueurs Info Service",
+              "num": "09 74 75 13 13",
+              "texte": "Gambling, sports betting. Anonymous, 7 days a week, 8 am to 2 am."
+            },
+            {
+              "em": "🧑",
+              "nom": "Fil Santé Jeunes (ages 12-25)",
+              "num": "0 800 235 236",
+              "texte": "Free, anonymous, 7 days a week, 9 am to 11 pm. Also by chat.",
+              "url": "https://www.filsantejeunes.com"
+            }
+          ]
+        },
+        {
+          "rappel": true
+        }
+      ],
+      "liens": [
+        "drogues-info",
+        "alcool-info",
+        "filsantejeunes",
+        "tabac-info"
+      ]
+    },
+    {
+      "id": "moqueries",
+      "em": "🛡️",
+      "nom": "Teasing about weight or looks",
+      "resume": "\"Fat\", \"skinny\", \"ugly\"… It's never your fault. What to do, and who to call.",
+      "texte": [
+        "Being called **fat, skinny or ugly**, or being mocked for your height, skin or clothes, hurts. A lot. And when it happens again and again, at school, at work or online, it's called **bullying**. **It's against the law.**",
+        {
+          "note": "**It's never the fault of the person being mocked.** Your body doesn't have to please everyone. Your worth isn't measured in kilos.",
+          "titre": "Remember"
+        },
+        {
+          "h": "If it happens to you"
+        },
+        {
+          "steps": [
+            {
+              "t": "**Don't deal with it alone.**",
+              "x": "Talk to a trusted adult, a friend, a parent, a teacher, the school nurse, a colleague, or call a helpline (3018 in France)."
+            },
+            {
+              "t": "**Keep the evidence.**",
+              "x": "Take screenshots of messages, comments and photos, with the date. It will help if you want to report it or get the content removed."
+            },
+            {
+              "t": "**Block and report.**",
+              "x": "On social media, block the person and report the content. In France, 3018 can get content removed within a few hours."
+            },
+            {
+              "t": "**Don't respond with violence.**",
+              "x": "That's often what the bully wants. A STOP anger breathing helps you keep control.",
+              "respi": "stop-colere"
+            },
+            {
+              "t": "**Look after yourself.**",
+              "x": "Do things that make you feel good, with people who love you as you are."
+            }
+          ]
+        },
+        {
+          "h": "If you witness it"
+        },
+        "Don't laugh, don't share. Go and see the person being mocked, show them they're not alone. Tell an adult. **The silence of witnesses is what keeps bullying going.**",
+        {
+          "h": "When eating becomes a source of anxiety"
+        },
+        "After being teased, some people stop eating, make themselves sick or, on the contrary, eat without being able to stop. If that's you, **it's not a lack of willpower**: these are disorders that can be treated very well when you talk about them early.",
+        {
+          "h": "📞 The numbers (France)"
+        },
+        {
+          "tel": [
+            {
+              "em": "🛡️",
+              "nom": "3018: bullying (school and internet)",
+              "num": "3018",
+              "texte": "Teasing about weight or looks, insults, rumours, shared photos. Free, anonymous, 7 days a week, 9 am to 11 pm, also as an app.",
+              "url": "https://e-enfance.org/numero-3018/"
+            },
+            {
+              "em": "🧒",
+              "nom": "119: children in danger",
+              "num": "119",
+              "texte": "A child in danger, at home or elsewhere. Free, 24/7."
+            },
+            {
+              "em": "⚖️",
+              "nom": "Défenseur des droits (discrimination)",
+              "num": "39 28",
+              "texte": "Refused a job, housing or a service because of your appearance or weight? It's punishable by law."
+            },
+            {
+              "em": "🍽️",
+              "nom": "Anorexie Boulimie Info Écoute",
+              "num": "09 69 325 900",
+              "texte": "When eating becomes a source of anxiety (anorexia, bulimia, binge eating). Monday, Tuesday, Thursday and Friday, 4 pm to 6 pm.",
+              "url": "https://www.ffab.fr"
+            },
+            {
+              "em": "🧑",
+              "nom": "Fil Santé Jeunes (ages 12-25)",
+              "num": "0 800 235 236",
+              "texte": "To talk about anything, without being judged. 7 days a week, 9 am to 11 pm."
+            }
+          ]
+        }
+      ],
+      "liens": [
+        "3018",
+        "ffab",
+        "filsantejeunes"
+      ]
+    },
+    {
+      "id": "arnaques",
+      "em": "🕵️",
+      "nom": "Scams to avoid",
+      "resume": "Slimming pills, \"detox\", miracle supplements, fake coaches: how to spot them.",
+      "texte": [
+        "Well-being, slimming and \"brain boosting\" make a huge amount of money. So scammers are everywhere: ads on social media, fake articles, fake doctors, and even **fake celebrity videos** made with artificial intelligence.",
+        {
+          "h": "The most common scams"
+        },
+        {
+          "ul": [
+            "💊 **\"Fat-burning\" pills and appetite suppressants**: useless at best, dangerous for the heart at worst. Some are banned.",
+            "🍵 **\"Detox\" cures**: your liver and kidneys already detox, for free, every day.",
+            "🧠 **\"Brain booster\" supplements**: none replaces sleep, exercise and training. They cost a lot for nothing.",
+            "⚡ **Electric \"flat tummy\" belts**: they don't melt fat.",
+            "🥤 **Shakes and products sold by friends** who tell you that you can also \"become your own boss\": often pyramid selling. It's mostly them who make money.",
+            "📱 **Online coaches** who sell programmes for several hundred euros with retouched \"before/after\" photos.",
+            "💳 **\"Free trial, just pay the postage\"**: it's often a hidden subscription, charged every month.",
+            "🧪 **Fake IQ or memory tests** online that ask for your phone number or bank card to see the result."
+          ]
+        },
+        {
+          "h": "Warning signs"
+        },
+        {
+          "steps": [
+            {
+              "t": "**Fast results with no effort** (\"-10 kg in 1 month without exercise\").",
+              "x": "Losing more than 2 kg a month in a lasting way, without effort, is impossible. If it were true, everyone would do it."
+            },
+            {
+              "t": "**A \"secret\" doctors supposedly hide.**",
+              "x": "Doctors have no reason to hide a solution that works. It's a sales pitch."
+            },
+            {
+              "t": "**Urgency** (\"only 3 left in stock\", \"offer valid for 10 minutes\").",
+              "x": "It's there to stop you thinking. A real bargain will still be there tomorrow."
+            },
+            {
+              "t": "**A celebrity or well-known doctor in the ad.**",
+              "x": "Videos can be fake, made with artificial intelligence. Real celebrities don't sell miracle pills."
+            },
+            {
+              "t": "**You're asked for your bank card for a \"gift\".**",
+              "x": "A gift never needs a bank card."
+            }
+          ]
+        },
+        {
+          "h": "What to do?"
+        },
+        {
+          "ul": [
+            "A strange text message: in France, forward it for free to **33700** (in the UK: **7726**).",
+            "You've been scammed or you're unsure: in France, **Info Escroqueries**, 0 805 805 817 (free). In the UK: **Action Fraud**.",
+            "A dubious product or website: in France, report it on **signal.conso.gouv.fr**.",
+            "Before buying a supplement or a diet: ask your **doctor** or **pharmacist**, it's free."
+          ]
+        },
+        {
+          "note": "To go further on manipulation and scammers' techniques, the free app **[Analyse comportementale](https://jpdev34.github.io/analyse-comportementale/)** (in French) explains everything, simply.",
+          "titre": "🧩 Learn to spot them"
+        }
+      ],
+      "liens": [
+        "analyse-comportementale"
+      ]
+    },
+    {
+      "id": "aide",
+      "em": "💛",
+      "nom": "When things aren't OK",
+      "resume": "Dark thoughts, heavy emotional exhaustion: the numbers to keep at hand.",
+      "texte": [
+        "Everyone goes through times when things aren't OK. **Talking about it isn't a weakness**: it's the first step to feeling better.",
+        {
+          "tel": [
+            {
+              "em": "💛",
+              "nom": "3114: suicide prevention (France)",
+              "num": "3114",
+              "texte": "If you have dark thoughts, or if you're worried about someone. Free, 24/7.",
+              "url": "https://3114.fr"
+            },
+            {
+              "em": "☎️",
+              "nom": "SOS Amitié (France)",
+              "num": "09 72 39 40 50",
+              "texte": "Someone to listen to you, day and night."
+            },
+            {
+              "em": "🚑",
+              "nom": "SAMU (France: 15)",
+              "num": "15",
+              "texte": "Medical emergency. From abroad or a mobile: **112**."
+            }
+          ]
+        },
+        {
+          "tel": [
+            {
+              "em": "🧑",
+              "nom": "Fil Santé Jeunes (ages 12-25)",
+              "num": "0 800 235 236",
+              "texte": "Free, anonymous, 7 days a week, 9 am to 11 pm. Also by chat.",
+              "url": "https://www.filsantejeunes.com"
+            },
+            {
+              "em": "🛡️",
+              "nom": "3018: bullying (school and internet)",
+              "num": "3018",
+              "texte": "Teasing about weight or looks, insults, rumours, shared photos. Free, anonymous, 7 days a week, 9 am to 11 pm, also as an app.",
+              "url": "https://e-enfance.org/numero-3018/"
+            }
+          ]
+        },
+        "These numbers are for France. In the UK: **Samaritans 116 123** (free, 24/7), emergency **999**. In the US: **988** (call or text), emergency **911**. Elsewhere, **findahelpline.com** lists the numbers for each country."
+      ]
+    }
+  ],
+  "fin": [
+    {
+      "rappel": true
+    }
+  ]
+}

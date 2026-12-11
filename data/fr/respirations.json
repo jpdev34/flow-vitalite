@@ -1,0 +1,1002 @@
+{
+ "intro": [
+  "La respiration est la **seule fonction automatique du corps que tu peux piloter**. En changeant ton rythme, tu changes l'état de ton cerveau : plus réveillé, plus concentré ou plus calme.",
+  {
+   "note": "**Inspirer plus longtemps ou plus fort** que tu n'expires → tu « accélères » (éveil, énergie).\n**Expirer plus longtemps** que tu n'inspires → tu « freines » (calme, sommeil).",
+   "titre": "La règle à retenir"
+  },
+  "Choisis ce que tu veux ressentir, puis une respiration. Chacune a son guide animé : la bulle grossit quand tu inspires et rapetisse quand tu expires. Avec le son, tu peux même fermer les yeux."
+ ],
+ "fin": [
+  {
+   "h": "Quelle respiration, quand ?"
+  },
+  {
+   "table": {
+    "head": [
+     "Situation",
+     "Respiration conseillée"
+    ],
+    "rows": [
+     [
+      "Le matin, coup de mou, avant le sport",
+      "Allumage, Bras levés"
+     ],
+     [
+      "Avant de travailler ou un examen",
+      "Respiration carrée, Triangle"
+     ],
+     [
+      "Stress soudain, colère, avant de parler en public",
+      "Soupir physiologique, 4-4-8"
+     ],
+     [
+      "Quelqu'un t'énerve vraiment, envie d'exploser",
+      "STOP colère, puis Retour au calme"
+     ],
+     [
+      "Après une montée d'adrénaline",
+      "Retour au calme"
+     ],
+     [
+      "Stress de fond, 3 fois par jour",
+      "Cohérence cardiaque"
+     ],
+     [
+      "Au lit, pour s'endormir",
+      "Respiration descendante, 4-7-8, Abeille"
+     ],
+     [
+      "Essoufflé après un effort",
+      "Lèvres pincées"
+     ],
+     [
+      "Pour apprendre à bien respirer",
+      "Respiration du ventre"
+     ]
+    ]
+   }
+  },
+  {
+   "warn": [
+    "Toujours **assis ou allongé** pour les respirations avec blocage ou respiration forcée. **Jamais dans l'eau** (bain, piscine, mer) ni en conduisant.",
+    "Tête qui tourne, fourmillements, malaise : arrête et respire normalement.",
+    "Grossesse, problème cardiaque, tension non soignée, épilepsie, asthme sévère, crises d'angoisse : choisis les respirations douces (ventre, cohérence, descendante) et demande l'avis de ton médecin pour les autres."
+   ],
+   "titre": "Les règles de sécurité"
+  },
+  {
+   "links": [
+    "respirelax",
+    "petitbambou"
+   ]
+  }
+ ],
+ "besoins": [
+  {
+   "id": "reveil",
+   "em": "⚡",
+   "nom": "Me réveiller, me booster"
+  },
+  {
+   "id": "concentrer",
+   "em": "🎯",
+   "nom": "Me concentrer"
+  },
+  {
+   "id": "calmer",
+   "em": "🧯",
+   "nom": "Me calmer vite"
+  },
+  {
+   "id": "colere",
+   "em": "😤",
+   "nom": "Garder mon calme (colère)"
+  },
+  {
+   "id": "stress",
+   "em": "🌊",
+   "nom": "Gérer le stress"
+  },
+  {
+   "id": "dormir",
+   "em": "🌙",
+   "nom": "M'endormir"
+  },
+  {
+   "id": "sport",
+   "em": "🏃",
+   "nom": "Avant ou après le sport"
+  },
+  {
+   "id": "apprendre",
+   "em": "🌱",
+   "nom": "Apprendre à bien respirer"
+  }
+ ],
+ "du_jour": [
+  "coherence",
+  "allumage",
+  "soupir",
+  "carree",
+  "retour-calme",
+  "triangle",
+  "abeille"
+ ],
+ "liste": [
+  {
+   "id": "allumage",
+   "em": "🔥",
+   "nom": "Allumage (monter l'adrénaline)",
+   "besoins": [
+    "reveil",
+    "sport"
+   ],
+   "duree": "6 cycles + 2 pour redescendre",
+   "preuve": 2,
+   "resume": "Une inspiration par le nez, deux expirations puissantes par la bouche. Le coup de fouet naturel.",
+   "precautions": [
+    "**Toujours assis**, dos droit. **Jamais debout**, **jamais dans le bain** ni dans l'eau, jamais en conduisant : la tête peut tourner.",
+    "**6 cycles maximum**. C'est seulement quand tu as l'habitude que tu pourras monter un peu plus haut.",
+    "Tête qui tourne, picotements dans les doigts ou les lèvres : arrête et respire normalement.",
+    "Pour la stabilisation : si bloquer 30 s est trop dur, bloque moins longtemps. **2 fois, pas plus.**",
+    "À éviter : grossesse, problème cardiaque, tension non soignée, épilepsie, crises d'angoisse ou de panique. Et pas le soir : ça empêche de dormir."
+   ],
+   "etapes": [
+    "Assieds-toi, dos droit, pieds à plat.",
+    "**Inspire par le nez pendant 2 secondes**, à fond.",
+    "**Expire fort par la bouche, en 2 souffles puissants** : « Ha ! Ha ! », en rentrant le ventre d'un coup à chaque souffle.",
+    "Recommence **6 fois** (pas plus au début).",
+    "**Puis stabilise (pour redescendre)** : inspire par le nez en gonflant le ventre, **bloque 30 secondes**, puis expire lentement par la bouche. **2 fois, pas plus.**",
+    "Respire ensuite normalement. Si tu te sens encore trop excité, fais « Retour au calme »."
+   ],
+   "pourquoi": "Respirer fort et vite active le système nerveux « accélérateur » (sympathique) : le cœur accélère, l'adrénaline et la noradrénaline montent, l'éveil grimpe en quelques secondes. Utile avant un effort, le matin ou pendant un coup de fatigue.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     5,
+     6
+    ],
+    "unite": "Cycle",
+    "info": "6 cycles (2 s nez + 2 souffles bouche), puis 2 × stabilisation (blocage 30 s)",
+    "phases": [
+     [
+      "in",
+      2,
+      "Inspire fort par le nez"
+     ],
+     [
+      "out",
+      0.7,
+      "Souffle fort par la bouche ! HA !"
+     ],
+     [
+      "out2",
+      0.7,
+      "Encore plus fort ! HA !"
+     ]
+    ],
+    "ensuite": {
+     "tours": 2,
+     "phases": [
+      [
+       "in",
+       5,
+       "Grande inspiration par le nez, gonfle le ventre"
+      ],
+      [
+       "hold",
+       30,
+       "Bloque… épaules relâchées"
+      ],
+      [
+       "out",
+       10,
+       "Expire lentement par la bouche"
+      ],
+      [
+       "pause",
+       4,
+       "Respire normalement"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "retour-calme",
+   "em": "🧊",
+   "nom": "Retour au calme (faire redescendre)",
+   "besoins": [
+    "calmer",
+    "stress",
+    "sport",
+    "colere"
+   ],
+   "duree": "2 à 3 min",
+   "preuve": 2,
+   "resume": "Grande inspiration par le ventre, blocage, puis une expiration en tout petit filet jusqu'à vider les poumons.",
+   "precautions": [
+    "Assis ou allongé, **jamais dans l'eau**.",
+    "Le blocage doit rester **confortable**. Commence à **10 secondes** et monte petit à petit jusqu'à 30 secondes au fil des jours (règle la durée sous la bulle).",
+    "Si tu as besoin d'avaler de l'air en urgence, c'est que le blocage est trop long : redescends d'un cran.",
+    "Grossesse, problème cardiaque ou pulmonaire : garde des blocages courts (10 s) et demande l'avis de ton médecin."
+   ],
+   "etapes": [
+    "Assieds-toi, une main sur le ventre.",
+    "**Grande inspiration par le nez**, en gonflant d'abord le **ventre**, puis la poitrine.",
+    "**Bloque ta respiration** (10 s au début, jusqu'à 30 s ensuite). Relâche les épaules et la mâchoire pendant le blocage.",
+    "**Expire par la bouche, tout doucement, en petit filet**, comme dans une paille, jusqu'à vider complètement tes poumons en **rentrant le ventre avec les abdos**.",
+    "Respire normalement quelques secondes, puis recommence. 3 à 5 fois."
+   ],
+   "pourquoi": "Le blocage fait monter un peu le gaz carbonique dans le sang, et la très longue expiration active le nerf vague, le « frein » du cœur. Le corps passe en mode récupération (parasympathique) : le cœur ralentit, l'adrénaline redescend.",
+   "guide": {
+    "tours": 3,
+    "tours_choix": [
+     3,
+     4,
+     5
+    ],
+    "unite": "Cycle",
+    "info": "Gonfle le ventre, bloque, puis vide en petit filet",
+    "phases": [
+     [
+      "in",
+      5,
+      "Grande inspiration par le nez, le ventre se gonfle"
+     ],
+     [
+      "hold",
+      10,
+      "Bloque… épaules et mâchoire relâchées"
+     ],
+     [
+      "out",
+      12,
+      "Expire tout doucement par la bouche, en petit filet… rentre le ventre pour vider"
+     ],
+     [
+      "pause",
+      5,
+      "Respire normalement"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "stop-colere",
+   "em": "🛑",
+   "nom": "STOP colère (garder le contrôle)",
+   "besoins": [
+    "colere",
+    "calmer",
+    "stress"
+   ],
+   "duree": "1 à 2 min",
+   "preuve": 3,
+   "resume": "Quelqu'un ou quelque chose t'énerve vraiment ? 4 étapes pour reprendre le contrôle avant de réagir.",
+   "etapes": [
+    "**S comme Stop** : ne dis rien, ne fais rien, ne tape aucun message. Si tu peux, recule d'un pas ou sors de la pièce (« je reviens dans 2 minutes »).",
+    "**T comme Temps de souffle** : 2 soupirs physiologiques (2 inspirations par le nez, une très longue expiration par la bouche).",
+    "**O comme Observer** : pendant 4 respirations lentes (inspire 4, expire 8), desserre les poings, la mâchoire et les épaules, et nomme dans ta tête ce que tu ressens : « je suis en colère », « je me sens humilié ». Nommer l'émotion la fait baisser.",
+    "**P comme Poursuivre** : demande-toi « qu'est-ce que je veux vraiment obtenir ? », puis réponds calmement, plus tard si besoin. Une phrase utile : « Je ne suis pas d'accord, on en reparle quand on sera calmes. »"
+   ],
+   "pourquoi": "La colère déclenche une vague d'adrénaline qui met en veille la partie du cerveau qui réfléchit (le cortex préfrontal) pendant quelques minutes. Gagner ces quelques minutes avec la respiration (l'expiration longue active le frein du cœur) et nommer l'émotion (ça calme l'amygdale, le « détecteur d'alarme » du cerveau, comme l'ont montré des études d'imagerie) laisse le temps à la raison de revenir.",
+   "plus": [
+    {
+     "note": "Entraîne-toi **à froid**, quand tout va bien, 2 fois par semaine. Le jour où tu en as vraiment besoin, ton corps connaîtra déjà le chemin.",
+     "titre": "Le secret"
+    },
+    {
+     "ul": [
+      "Compte à rebours de 10 à 0 en expirant à chaque chiffre.",
+      "Bois un verre d'eau froide, lentement.",
+      "Marche 5 minutes d'un bon pas.",
+      "Écris ce que tu aimerais dire… et ne l'envoie pas. Relis-le le lendemain."
+     ]
+    }
+   ],
+   "attention": "Si la colère revient très souvent, te fait perdre le contrôle ou te pousse à des gestes violents, parles-en à un médecin ou un psychologue : ça s'apprend à gérer, et il n'y a aucune honte à se faire aider.",
+   "guide": {
+    "tours": 1,
+    "unite": "Étape",
+    "info": "2 soupirs, puis 4 respirations 4-8",
+    "phases": [
+     [
+      "in",
+      2,
+      "STOP. Inspire par le nez"
+     ],
+     [
+      "in",
+      1,
+      "Encore un peu"
+     ],
+     [
+      "out",
+      7,
+      "Expire très lentement… recule d'un pas"
+     ],
+     [
+      "in",
+      2,
+      "Inspire par le nez"
+     ],
+     [
+      "in",
+      1,
+      "Encore un peu"
+     ],
+     [
+      "out",
+      7,
+      "Expire… desserre les poings"
+     ],
+     [
+      "in",
+      4,
+      "Inspire… nomme ce que tu ressens"
+     ],
+     [
+      "out",
+      8,
+      "Expire… desserre la mâchoire"
+     ],
+     [
+      "in",
+      4,
+      "Inspire"
+     ],
+     [
+      "out",
+      8,
+      "Expire… relâche les épaules"
+     ],
+     [
+      "in",
+      4,
+      "Inspire"
+     ],
+     [
+      "out",
+      8,
+      "Expire… qu'est-ce que je veux vraiment ?"
+     ],
+     [
+      "in",
+      4,
+      "Inspire"
+     ],
+     [
+      "out",
+      8,
+      "Expire. Tu as repris le contrôle."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "soupir",
+   "em": "😮‍💨",
+   "nom": "Soupir physiologique",
+   "besoins": [
+    "calmer",
+    "stress",
+    "concentrer",
+    "colere"
+   ],
+   "duree": "1 min",
+   "preuve": 3,
+   "resume": "Deux inspirations par le nez, une très longue expiration. Le bouton « calme » le plus rapide.",
+   "etapes": [
+    "Inspire par le nez.",
+    "Sans expirer, ajoute une **2e petite inspiration** par le nez pour remplir à fond.",
+    "**Expire très lentement par la bouche**, jusqu'au bout.",
+    "3 à 5 fois. Ça marche aussi en marchant, discrètement, avant une réunion."
+   ],
+   "pourquoi": "La double inspiration rouvre les petites alvéoles des poumons, et la longue expiration ralentit le cœur. Une étude de l'université de Stanford (2023) a montré qu'il réduit le stress mieux que d'autres respirations, avec 5 minutes par jour.",
+   "guide": {
+    "tours": 5,
+    "tours_choix": [
+     3,
+     5,
+     10
+    ],
+    "unite": "Soupir",
+    "phases": [
+     [
+      "in",
+      2,
+      "Inspire par le nez"
+     ],
+     [
+      "in",
+      1,
+      "Encore un petit peu !"
+     ],
+     [
+      "out",
+      6,
+      "Expire très lentement par la bouche"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "carree",
+   "em": "🟦",
+   "nom": "Respiration carrée (en boîte)",
+   "besoins": [
+    "concentrer",
+    "stress"
+   ],
+   "duree": "2 à 4 min",
+   "preuve": 2,
+   "resume": "4 temps pour inspirer, 4 pour bloquer, 4 pour expirer, 4 pour bloquer. Utilisée par des militaires et des sportifs.",
+   "precautions": [
+    "Assis, jamais dans l'eau. Si les blocages te gênent, passe à 3 temps."
+   ],
+   "etapes": [
+    "Imagine un carré.",
+    "Côté 1 : **inspire** 4 secondes.",
+    "Côté 2 : **bloque**, poumons pleins, 4 secondes.",
+    "Côté 3 : **expire** 4 secondes.",
+    "Côté 4 : **bloque**, poumons vides, 4 secondes. Recommence."
+   ],
+   "pourquoi": "Le rythme régulier et le comptage occupent l'esprit, ce qui calme sans endormir. Parfait juste avant un examen, un entretien ou une tâche difficile.",
+   "guide": {
+    "tours": 8,
+    "tours_choix": [
+     6,
+     8,
+     12
+    ],
+    "unite": "Carré",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire (1, 2, 3, 4)"
+     ],
+     [
+      "holdin",
+      4,
+      "Bloque, poumons pleins"
+     ],
+     [
+      "out",
+      4,
+      "Expire (1, 2, 3, 4)"
+     ],
+     [
+      "holdout",
+      4,
+      "Bloque, poumons vides"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "triangle",
+   "em": "🔺",
+   "nom": "Respiration en triangle",
+   "besoins": [
+    "concentrer",
+    "apprendre"
+   ],
+   "duree": "2 min",
+   "preuve": 2,
+   "resume": "Comme la carrée, mais avec 3 côtés : plus facile pour commencer.",
+   "etapes": [
+    "Inspire 4 secondes.",
+    "Bloque 4 secondes.",
+    "Expire 4 secondes.",
+    "Quand c'est facile, allonge l'expiration à 6 secondes."
+   ],
+   "pourquoi": "Un seul blocage, poumons pleins : plus doux que la respiration carrée, idéal pour débuter avec les blocages.",
+   "guide": {
+    "tours": 8,
+    "tours_choix": [
+     6,
+     8,
+     12
+    ],
+    "unite": "Triangle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire"
+     ],
+     [
+      "holdin",
+      4,
+      "Bloque"
+     ],
+     [
+      "out",
+      4,
+      "Expire"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "coherence",
+   "em": "💗",
+   "nom": "Cohérence cardiaque",
+   "besoins": [
+    "stress",
+    "concentrer",
+    "apprendre"
+   ],
+   "duree": "5 min",
+   "preuve": 2,
+   "resume": "5 secondes pour inspirer, 5 pour expirer, pendant 5 minutes, 3 fois par jour.",
+   "etapes": [
+    "Assis, dos droit, pieds au sol.",
+    "Inspire 5 secondes par le nez en gonflant le ventre.",
+    "Expire 5 secondes par la bouche.",
+    "5 minutes. Idéalement le matin, avant le déjeuner et en fin d'après-midi (la règle « 365 »)."
+   ],
+   "pourquoi": "6 respirations par minute, c'est le rythme où la respiration et le cœur se synchronisent. Beaucoup de gens se sentent apaisés pour plusieurs heures. Les preuves scientifiques sont encourageantes, mais encore discutées sur le long terme.",
+   "guide": {
+    "tours": 30,
+    "tours_choix": [
+     18,
+     30,
+     60
+    ],
+    "unite": "Respiration",
+    "info": "30 respirations = 5 minutes",
+    "phases": [
+     [
+      "in",
+      5,
+      "Inspire par le nez"
+     ],
+     [
+      "out",
+      5,
+      "Expire par la bouche"
+     ]
+    ]
+   },
+   "liens": [
+    "mymooc-coherence",
+    "respirelax"
+   ]
+  },
+  {
+   "id": "448",
+   "em": "🍃",
+   "nom": "Respiration 4-4-8 anti-stress",
+   "besoins": [
+    "stress",
+    "calmer",
+    "dormir",
+    "colere"
+   ],
+   "duree": "2 à 3 min",
+   "preuve": 2,
+   "resume": "Inspire 4, bloque 4, expire 8 : l'expiration deux fois plus longue fait redescendre la pression.",
+   "etapes": [
+    "Inspire par le nez 4 secondes.",
+    "Bloque 4 secondes.",
+    "Expire par la bouche 8 secondes, lentement.",
+    "6 fois."
+   ],
+   "pourquoi": "Plus l'expiration est longue par rapport à l'inspiration, plus le frein du cœur (nerf vague) est activé.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     6,
+     10
+    ],
+    "unite": "Cycle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire par le nez"
+     ],
+     [
+      "holdin",
+      4,
+      "Bloque"
+     ],
+     [
+      "out",
+      8,
+      "Expire lentement par la bouche"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "478",
+   "em": "🌙",
+   "nom": "Respiration 4-7-8",
+   "besoins": [
+    "dormir",
+    "stress"
+   ],
+   "duree": "1 à 2 min",
+   "preuve": 2,
+   "resume": "Inspire 4, bloque 7, expire 8 en soufflant. La respiration du coucher.",
+   "precautions": [
+    "La tête peut tourner un peu les premières fois : **arrête** et respire normalement.",
+    "7 ou 8 secondes, c'est trop long pour toi ? **Compte plus vite**, en gardant le même rythme 4-7-8."
+   ],
+   "etapes": [
+    "Assis le dos droit, ou allongé dans ton lit.",
+    {
+     "t": "Pose le **bout de la langue** juste derrière les dents du haut, et **vide l'air** par la bouche.",
+     "x": "La langue reste là pendant tout l'exercice."
+    },
+    "**Inspire** doucement par le **nez** en comptant jusqu'à **4**.",
+    "**Garde l'air** en comptant jusqu'à **7**, sans forcer.",
+    "**Souffle** lentement par la **bouche** en comptant jusqu'à **8**, avec un petit bruit de souffle.",
+    {
+     "t": "**4 fois** au début, puis jusqu'à 8 fois quand tu es à l'aise.",
+     "x": "Le soir avant de dormir, lors d'un réveil la nuit, ou dans un moment de stress. Deux fois par jour, c'est très bien."
+    }
+   ],
+   "pourquoi": "Retenir l'air puis souffler longtemps met le corps en mode « repos » : le cœur ralentit, la nervosité retombe, et compter occupe l'esprit, ce qui coupe les pensées qui tournent. Idéal pour passer au sommeil.",
+   "guide": {
+    "tours": 4,
+    "tours_choix": [
+     4,
+     6,
+     8
+    ],
+    "unite": "Cycle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire par le nez (1… 4)"
+     ],
+     [
+      "holdin",
+      7,
+      "Bloque (1… 7)"
+     ],
+     [
+      "out",
+      8,
+      "Expire par la bouche en soufflant (1… 8)"
+     ]
+    ]
+   },
+   "liens": [
+    "yt-478"
+   ]
+  },
+  {
+   "id": "descendante",
+   "em": "🪜",
+   "nom": "Respiration descendante",
+   "besoins": [
+    "dormir"
+   ],
+   "duree": "3 min",
+   "preuve": 3,
+   "resume": "10 respirations 4-6, puis 5 respirations 4-8. Celle du protocole du soir.",
+   "etapes": [
+    "Allongé, une main sur le ventre, mâchoire relâchée.",
+    "10 fois : inspire 4 temps par le nez (le ventre se gonfle), expire 6 temps par la bouche, comme dans une paille.",
+    "Puis 5 fois : inspire 4 temps, expire 8 temps.",
+    "Si 8 temps, c'est trop, reste à 6."
+   ],
+   "pourquoi": "L'expiration de plus en plus longue fait passer le corps en mode récupération, étape par étape, comme on descend un escalier vers le sommeil.",
+   "guide": {
+    "tours": 10,
+    "unite": "Respiration",
+    "info": "10 × 4-6, puis 5 × 4-8",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire par le nez, le ventre se gonfle"
+     ],
+     [
+      "out",
+      6,
+      "Expire doucement par la bouche"
+     ]
+    ],
+    "ensuite": {
+     "tours": 5,
+     "phases": [
+      [
+       "in",
+       4,
+       "Inspire par le nez"
+      ],
+      [
+       "out",
+       8,
+       "Expire encore plus lentement"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "abeille",
+   "em": "🐝",
+   "nom": "L'abeille (bourdonnement)",
+   "besoins": [
+    "dormir",
+    "stress",
+    "calmer"
+   ],
+   "duree": "2 min",
+   "preuve": 2,
+   "resume": "Expirer en faisant « mmmm » comme une abeille : la vibration apaise.",
+   "etapes": [
+    "Assis, yeux fermés. Tu peux boucher doucement tes oreilles avec les pouces.",
+    "Inspire par le nez.",
+    "Expire en faisant un long « mmmmm » bouche fermée, comme une abeille.",
+    "Sens la vibration dans ta tête. 6 fois."
+   ],
+   "pourquoi": "Cette respiration du yoga (bhramari) allonge naturellement l'expiration, et le bourdonnement occupe l'attention. Beaucoup de gens la trouvent très apaisante avant de dormir.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     4,
+     6,
+     10
+    ],
+    "unite": "Bourdonnement",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire par le nez"
+     ],
+     [
+      "out",
+      8,
+      "Mmmmmmm… bouche fermée"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "alternee",
+   "em": "👃",
+   "nom": "Respiration alternée",
+   "besoins": [
+    "stress",
+    "concentrer"
+   ],
+   "duree": "3 min",
+   "preuve": 2,
+   "resume": "Une narine après l'autre. Équilibre et calme avant de se concentrer.",
+   "etapes": [
+    "Assis. Pouce droit sur la narine droite, annulaire prêt pour la gauche.",
+    "Bouche la narine droite, inspire par la gauche.",
+    "Bouche les deux, bloque un instant.",
+    "Ouvre la droite, expire par la droite. Puis inspire par la droite, bloque, expire par la gauche.",
+    "5 cycles."
+   ],
+   "pourquoi": "Respiration du yoga (nadi shodhana). Le rythme lent et le geste précis demandent de l'attention : c'est une petite méditation qui calme et recentre.",
+   "guide": {
+    "tours": 5,
+    "tours_choix": [
+     3,
+     5,
+     8
+    ],
+    "unite": "Cycle",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire par la narine GAUCHE (droite bouchée)"
+     ],
+     [
+      "holdin",
+      2,
+      "Bouche les deux narines"
+     ],
+     [
+      "out",
+      6,
+      "Expire par la narine DROITE"
+     ],
+     [
+      "in",
+      4,
+      "Inspire par la narine DROITE"
+     ],
+     [
+      "holdin",
+      2,
+      "Bouche les deux narines"
+     ],
+     [
+      "out",
+      6,
+      "Expire par la narine GAUCHE"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "abdominale",
+   "em": "🎈",
+   "nom": "Respiration du ventre",
+   "besoins": [
+    "apprendre",
+    "stress",
+    "dormir"
+   ],
+   "duree": "3 min",
+   "preuve": 3,
+   "resume": "La base de toutes les autres : respirer avec le ventre plutôt qu'avec les épaules.",
+   "etapes": [
+    "Allongé ou assis. Une main sur la poitrine, une main sur le ventre.",
+    "Inspire par le nez : **la main du ventre monte**, celle de la poitrine bouge à peine.",
+    "Expire par la bouche : le ventre redescend.",
+    "Imagine un ballon qui se gonfle et se dégonfle dans ton ventre. 10 fois."
+   ],
+   "pourquoi": "Stressés, on respire souvent en haut de la poitrine, vite et court. Respirer avec le diaphragme (le muscle sous les poumons) est plus efficace et envoie au cerveau le signal « tout va bien ».",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     6,
+     10,
+     20
+    ],
+    "unite": "Respiration",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire : le ventre se gonfle comme un ballon"
+     ],
+     [
+      "out",
+      6,
+      "Expire : le ventre redescend"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bras-leves",
+   "em": "🙆",
+   "nom": "Bras levés (réveil doux)",
+   "besoins": [
+    "reveil",
+    "apprendre"
+   ],
+   "duree": "1 min",
+   "preuve": 2,
+   "resume": "Lever les bras en inspirant, les baisser en expirant. Un réveil en douceur.",
+   "etapes": [
+    "Assis ou debout, bras le long du corps.",
+    "Inspire par le nez en levant les bras sur les côtés jusqu'au-dessus de la tête.",
+    "Expire par la bouche en les redescendant.",
+    "6 fois. Étire-toi bien vers le haut."
+   ],
+   "pourquoi": "Le mouvement ouvre la cage thoracique et relance la circulation. Plus doux que l'Allumage, il peut se faire debout et par tout le monde.",
+   "guide": {
+    "tours": 6,
+    "tours_choix": [
+     6,
+     10
+    ],
+    "unite": "Mouvement",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire en levant les bras"
+     ],
+     [
+      "out",
+      4,
+      "Expire en les baissant"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "levres-pincees",
+   "em": "😗",
+   "nom": "Lèvres pincées (récupérer)",
+   "besoins": [
+    "sport",
+    "calmer"
+   ],
+   "duree": "1 à 2 min",
+   "preuve": 3,
+   "resume": "Essoufflé après un effort ? Expire lentement à travers les lèvres pincées.",
+   "etapes": [
+    "Inspire par le nez 2 à 3 secondes.",
+    "Pince les lèvres comme pour siffler.",
+    "Expire doucement à travers les lèvres, deux fois plus longtemps.",
+    "Continue jusqu'à retrouver ton souffle."
+   ],
+   "pourquoi": "Les lèvres pincées freinent l'air qui sort : les petites bronches restent ouvertes plus longtemps et on vide mieux les poumons. Cette technique est enseignée aux personnes qui ont du mal à respirer.",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     6,
+     10,
+     15
+    ],
+    "unite": "Respiration",
+    "phases": [
+     [
+      "in",
+      3,
+      "Inspire par le nez"
+     ],
+     [
+      "out",
+      6,
+      "Expire lèvres pincées, doucement"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "comptee",
+   "em": "🔢",
+   "nom": "Respiration comptée (compter jusqu’à 10)",
+   "besoins": [
+    "concentrer",
+    "stress",
+    "apprendre"
+   ],
+   "duree": "5 à 10 min",
+   "preuve": 4,
+   "resume": "Tu respires normalement et tu comptes chaque fois que tu souffles : 1, 2, 3… jusqu'à 10. C'est tout !",
+   "etapes": [
+    "Assieds-toi, ferme les yeux (ou regarde le sol).",
+    {
+     "t": "Respire **comme d'habitude**. Ne change rien.",
+     "x": "Pas besoin de respirer fort ni lentement. Tu laisses ton corps faire, tu regardes seulement."
+    },
+    {
+     "t": "Chaque fois que **tu souffles**, compte dans ta tête : **1**. Le souffle suivant : **2**. Puis **3**… jusqu'à **10**.",
+     "x": "Exemple : j'inspire… je souffle « **un** ». J'inspire… je souffle « **deux** ». J'inspire… je souffle « **trois** »…"
+    },
+    "Arrivé à 10 ? Recommence à **1**.",
+    {
+     "t": "Tu t'es perdu, ou tu es arrivé à 15 sans t'en rendre compte ? **Bravo, tu l'as remarqué !** Recommence à 1.",
+     "x": "Se perdre, ce n'est pas rater : c'est **l'exercice lui-même**. Chaque fois que tu remarques que ton esprit est parti et que tu le ramènes, ton attention devient plus forte, comme un muscle qu'on soulève."
+    }
+   ],
+   "pourquoi": "C'est la méditation la plus simple qui existe. Compter donne à ton esprit un petit travail, et chaque fois qu'il s'échappe et que tu le ramènes, tu entraînes ta concentration.",
+   "guide": {
+    "tours": 10,
+    "tours_choix": [
+     10,
+     20,
+     30
+    ],
+    "unite": "Expiration",
+    "phases": [
+     [
+      "in",
+      4,
+      "Inspire naturellement"
+     ],
+     [
+      "out",
+      6,
+      "Expire… et compte dans ta tête"
+     ]
+    ]
+   }
+  }
+ ]
+}

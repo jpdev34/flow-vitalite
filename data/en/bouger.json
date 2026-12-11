@@ -1,0 +1,3018 @@
+{
+  "intro": [
+    "Moving is the best \"medicine\" for the brain: cardio makes it produce **BDNF**, a kind of fertiliser for neurons, especially memory neurons. It also improves sleep and mood, and helps you lose weight gently.",
+    {
+      "note": "The World Health Organization guidelines for adults: **150 to 300 minutes a week of moderate activity** (brisk walking: you can talk but not sing) **or 75 to 150 minutes of intense activity** (you can only say a few words), **plus 2 strength sessions**. And as little time sitting as possible. But **every minute counts**: 10 minutes is already better than nothing.",
+      "titre": "How much?"
+    },
+    "Choose your level below. Each level has its typical week and sessions with a **sound timer**: you just have to listen to the beeps."
+  ],
+  "securite": [
+    "Before starting intense exercise, **ask your doctor** if you're over 40-45 and weren't active, if you have a heart, blood pressure, diabetes, back or joint problem, or a high weight.",
+    "**Stop immediately** and call emergency services (**112**, **999** UK, **911** US, **15** France) if you have chest pain, unusual breathlessness, palpitations, feel faint or dizzy.",
+    "Pain going down your leg, or worse the next day: cut down, take a break and talk to a professional.",
+    "No intense effort in the 2 h before bed. Drink water before, during and after."
+  ],
+  "niveaux": [
+    {
+      "id": "reprise",
+      "em": "🐢",
+      "nom": "Gentle restart",
+      "pour": "You hardly move, you have a high weight, back or knee pain, or you're starting again after an injury.",
+      "resume": "easy walk 10 to 30 min",
+      "texte": [
+        "Here, **no running, no jumping**. You walk at an easy pace: you should be able to **talk without being out of breath**. Each day, choose the plan that matches how you feel.",
+        {
+          "table": {
+            "head": [
+              "Plan",
+              "For which day",
+              "What you do"
+            ],
+            "rows": [
+              [
+                "**Gentle plan**",
+                "A day when your body aches",
+                "2 short 10-min walks (morning and afternoon), on flat ground"
+              ],
+              [
+                "**Normal plan**",
+                "An ordinary day",
+                "25 to 30 minutes in one go"
+              ],
+              [
+                "**Good-shape plan**",
+                "A day when you feel good",
+                "35 to 40 minutes, with a sitting break if needed"
+              ]
+            ]
+          }
+        },
+        {
+          "note": "Move to Beginner level when you walk 30 minutes without pain, 5 days a week, for 3 weeks (and with your doctor's or physio's agreement if you have a health problem).",
+          "titre": "When to move to the next level?"
+        }
+      ],
+      "semaine": {
+        "head": [
+          "Weeks",
+          "Goal"
+        ],
+        "rows": [
+          [
+            "Week 1",
+            "4 outings, whatever the plan"
+          ],
+          [
+            "Week 2",
+            "5 outings"
+          ],
+          [
+            "Weeks 3 and 4",
+            "5 outings, including at least 1 \"good shape\""
+          ],
+          [
+            "After that",
+            "Gradually go longer, or move to Beginner level"
+          ]
+        ]
+      },
+      "seances": [
+        {
+          "nom": "Guided gentle walk",
+          "duree": "20 min",
+          "texte": [
+            "The timer reminds you to keep an easy pace and stand up straight.",
+            {
+              "exo": "marche"
+            }
+          ],
+          "phases": [
+            [
+              "warm",
+              120,
+              "Slow walk to get going",
+              "marche"
+            ],
+            [
+              "slow",
+              240,
+              "Easy walk, you can talk",
+              "marche"
+            ],
+            [
+              "fast",
+              60,
+              "A bit faster if you feel good (still not out of breath)"
+            ],
+            [
+              "slow",
+              240,
+              "Easy walk, you can talk",
+              "marche"
+            ],
+            [
+              "fast",
+              60,
+              "A bit faster if you feel good (still not out of breath)"
+            ],
+            [
+              "slow",
+              240,
+              "Easy walk, you can talk",
+              "marche"
+            ],
+            [
+              "fast",
+              60,
+              "A bit faster if you feel good (still not out of breath)"
+            ],
+            [
+              "cool",
+              120,
+              "Slow down gently"
+            ]
+          ]
+        },
+        {
+          "nom": "Chair strength workout",
+          "duree": "10 min",
+          "texte": [
+            "Tap each exercise to see **the drawing of the movement** and the mistakes to avoid:",
+            {
+              "steps": [
+                {
+                  "t": "**Sit-to-stand**: stand up and sit down slowly, without your hands if possible.",
+                  "exo": "lever-chaise"
+                },
+                {
+                  "t": "**Wall press-ups**: hands on the wall, arms straight, bend your elbows.",
+                  "exo": "pompes-mur"
+                },
+                {
+                  "t": "**Calf raises**, holding on to a chair.",
+                  "exo": "pointes-pieds"
+                },
+                {
+                  "t": "**Seated knee raises**: sitting, raise one knee then the other.",
+                  "exo": "lever-genoux-assis"
+                }
+              ]
+            }
+          ],
+          "phases": [
+            [
+              "warm",
+              120,
+              "Warm-up: walk on the spot, arm and ankle circles"
+            ],
+            [
+              "fast",
+              30,
+              "Sit-to-stand · round 1/2",
+              "lever-chaise"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Wall press-ups · round 1/2",
+              "pompes-mur"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Calf raises · round 1/2",
+              "pointes-pieds"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Seated knees · round 1/2",
+              "lever-genoux-assis"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Sit-to-stand · round 2/2",
+              "lever-chaise"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Wall press-ups · round 2/2",
+              "pompes-mur"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Calf raises · round 2/2",
+              "pointes-pieds"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Seated knees · round 2/2",
+              "lever-genoux-assis"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "cool",
+              60,
+              "Cool-down and stretches"
+            ]
+          ]
+        },
+        {
+          "nom": "Moving while sitting (desk or sofa)",
+          "duree": "5 min",
+          "texte": [
+            "Shoulder, wrist and ankle circles, stretch one leg then the other, lengthen your back. Do it every hour."
+          ],
+          "phases": [
+            [
+              "warm",
+              60,
+              "Shoulder rolls backwards",
+              "rotations-bras"
+            ],
+            [
+              "slow",
+              60,
+              "Stretch one leg, then the other"
+            ],
+            [
+              "slow",
+              60,
+              "Ankle and wrist circles"
+            ],
+            [
+              "slow",
+              60,
+              "Sit tall, stretch your arms towards the ceiling"
+            ],
+            [
+              "cool",
+              60,
+              "Breathe slowly, relax"
+            ]
+          ]
+        }
+      ],
+      "liens": [
+        "mangerbouger",
+        "geocaching"
+      ]
+    },
+    {
+      "id": "debutant",
+      "em": "🌱",
+      "nom": "Beginner",
+      "pour": "You walk without any problem and want to start really moving.",
+      "resume": "15 min alternating fast and slow",
+      "texte": [
+        "The 15-minute session isn't a specific sport: it's a **way of moving**. You alternate **fast** (you can only say a few words) and **slow** (you recover). Choose an option and stick with it:",
+        {
+          "table": {
+            "head": [
+              "Option",
+              "Fast",
+              "Slow"
+            ],
+            "rows": [
+              [
+                "**Outdoors**",
+                "Very brisk walk or a light jog",
+                "Walk"
+              ],
+              [
+                "**At home, no equipment**",
+                "Knee raises, squats, jumping jacks (mixing them up)",
+                "Walk on the spot"
+              ],
+              [
+                "**Stairs**",
+                "Go up fast (hold the rail)",
+                "Come down calmly"
+              ],
+              [
+                "**Bike**",
+                "Pedal hard",
+                "Pedal gently"
+              ]
+            ]
+          }
+        },
+        "Why 15 minutes is enough: 15 intense min, 5 days a week = 75 min, the recommended minimum for intense effort."
+      ],
+      "semaine": {
+        "head": [
+          "Day",
+          "Session"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "Fast / slow 15 min"
+          ],
+          [
+            "Tuesday",
+            "30-min walk"
+          ],
+          [
+            "Wednesday",
+            "Fast / slow 15 min + beginner strength"
+          ],
+          [
+            "Thursday",
+            "Rest or a stroll"
+          ],
+          [
+            "Friday",
+            "Fast / slow 15 min"
+          ],
+          [
+            "Saturday",
+            "Fun activity (cycling, dancing, swimming…)"
+          ],
+          [
+            "Sunday",
+            "Rest"
+          ]
+        ]
+      },
+      "seances": [
+        {
+          "nom": "Beginner fast / slow",
+          "duree": "15 min",
+          "texte": [
+            "30 seconds fast, 1 minute 30 slow, 5 rounds."
+          ],
+          "phases": [
+            [
+              "warm",
+              180,
+              "Warm-up: brisk walk, move your arms"
+            ],
+            [
+              "fast",
+              30,
+              "FAST: you can only say a few words · round 1/5"
+            ],
+            [
+              "slow",
+              90,
+              "Slow: walk, breathe, recover · round 1/5"
+            ],
+            [
+              "fast",
+              30,
+              "FAST: you can only say a few words · round 2/5"
+            ],
+            [
+              "slow",
+              90,
+              "Slow: walk, breathe, recover · round 2/5"
+            ],
+            [
+              "fast",
+              30,
+              "FAST: you can only say a few words · round 3/5"
+            ],
+            [
+              "slow",
+              90,
+              "Slow: walk, breathe, recover · round 3/5"
+            ],
+            [
+              "fast",
+              30,
+              "FAST: you can only say a few words · round 4/5"
+            ],
+            [
+              "slow",
+              90,
+              "Slow: walk, breathe, recover · round 4/5"
+            ],
+            [
+              "fast",
+              30,
+              "FAST: you can only say a few words · round 5/5"
+            ],
+            [
+              "slow",
+              90,
+              "Slow: walk, breathe, recover · round 5/5"
+            ],
+            [
+              "cool",
+              120,
+              "Cool-down: slow walk, then stretch"
+            ]
+          ]
+        },
+        {
+          "nom": "Beginner strength",
+          "duree": "10 min",
+          "texte": [
+            "Tap each exercise to see **the drawing of the movement** and the mistakes to avoid:",
+            {
+              "steps": [
+                {
+                  "t": "**Squats** (or sit-to-stand): 10.",
+                  "exo": "squat"
+                },
+                {
+                  "t": "**Press-ups** on your knees or against a table: 5 to 10.",
+                  "exo": "pompes-genoux"
+                },
+                {
+                  "t": "**Plank** on forearms and knees: 20 s.",
+                  "exo": "gainage"
+                },
+                {
+                  "t": "**Glute bridge**: lying down, lift your hips: 10.",
+                  "exo": "pont-fessier"
+                }
+              ]
+            }
+          ],
+          "phases": [
+            [
+              "warm",
+              180,
+              "Warm-up: walk on the spot, arm and ankle circles"
+            ],
+            [
+              "fast",
+              30,
+              "Squats · round 1/2",
+              "squat"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Knee press-ups · round 1/2",
+              "pompes-genoux"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Plank · round 1/2",
+              "gainage"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Glute bridge · round 1/2",
+              "pont-fessier"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Squats · round 2/2",
+              "squat"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Knee press-ups · round 2/2",
+              "pompes-genoux"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Plank · round 2/2",
+              "gainage"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              30,
+              "Glute bridge · round 2/2",
+              "pont-fessier"
+            ],
+            [
+              "rest",
+              30,
+              "Rest, breathe"
+            ],
+            [
+              "cool",
+              120,
+              "Cool-down and stretches"
+            ]
+          ]
+        }
+      ],
+      "liens": [
+        "mangerbouger"
+      ]
+    },
+    {
+      "id": "intermediaire",
+      "em": "🔥",
+      "nom": "Intermediate",
+      "pour": "You've been doing 15 min fast / slow easily for 3 weeks.",
+      "resume": "1 min fast / 1 min slow + strength twice",
+      "texte": [
+        "Move to **1 minute fast / 1 minute slow**, and 2 strength sessions a week. You can go up to 20-25 minutes and add a long, easy outing at the weekend."
+      ],
+      "semaine": {
+        "head": [
+          "Day",
+          "Session"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "Fast / slow 1/1 (15-20 min)"
+          ],
+          [
+            "Tuesday",
+            "Intermediate strength"
+          ],
+          [
+            "Wednesday",
+            "Easy outing 30-40 min"
+          ],
+          [
+            "Thursday",
+            "Fast / slow 1/1"
+          ],
+          [
+            "Friday",
+            "Intermediate strength"
+          ],
+          [
+            "Saturday",
+            "Long easy outing (45-60 min) or fun activity"
+          ],
+          [
+            "Sunday",
+            "Rest"
+          ]
+        ]
+      },
+      "seances": [
+        {
+          "nom": "Normal fast / slow",
+          "duree": "15 min",
+          "texte": [
+            "1 minute fast, 1 minute slow, 5 rounds."
+          ],
+          "phases": [
+            [
+              "warm",
+              180,
+              "Warm-up: brisk walk, move your arms"
+            ],
+            [
+              "fast",
+              60,
+              "FAST · round 1/5"
+            ],
+            [
+              "slow",
+              60,
+              "Slow, recover · round 1/5"
+            ],
+            [
+              "fast",
+              60,
+              "FAST · round 2/5"
+            ],
+            [
+              "slow",
+              60,
+              "Slow, recover · round 2/5"
+            ],
+            [
+              "fast",
+              60,
+              "FAST · round 3/5"
+            ],
+            [
+              "slow",
+              60,
+              "Slow, recover · round 3/5"
+            ],
+            [
+              "fast",
+              60,
+              "FAST · round 4/5"
+            ],
+            [
+              "slow",
+              60,
+              "Slow, recover · round 4/5"
+            ],
+            [
+              "fast",
+              60,
+              "FAST · round 5/5"
+            ],
+            [
+              "slow",
+              60,
+              "Slow, recover · round 5/5"
+            ],
+            [
+              "cool",
+              120,
+              "Cool-down: slow walk, then stretch"
+            ]
+          ]
+        },
+        {
+          "nom": "Intermediate strength",
+          "duree": "15 min",
+          "texte": [
+            "Tap each exercise to see **the drawing of the movement** and the mistakes to avoid:",
+            {
+              "steps": [
+                {
+                  "t": "**Squats**: 15.",
+                  "exo": "squat"
+                },
+                {
+                  "t": "**Press-ups** (on feet or knees): 10.",
+                  "exo": "pompes"
+                },
+                {
+                  "t": "**Alternating lunges**: 10 per leg.",
+                  "exo": "fentes"
+                },
+                {
+                  "t": "**Plank**: 30 s.",
+                  "exo": "gainage"
+                },
+                {
+                  "t": "**Superman**: lying on your front, lift arms and legs: 10.",
+                  "exo": "superman"
+                }
+              ]
+            }
+          ],
+          "phases": [
+            [
+              "warm",
+              180,
+              "Warm-up: walk on the spot, arm and ankle circles"
+            ],
+            [
+              "fast",
+              40,
+              "Squats · round 1/3",
+              "squat"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Press-ups · round 1/3",
+              "pompes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Alternating lunges · round 1/3",
+              "fentes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Plank · round 1/3",
+              "gainage"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Superman · round 1/3",
+              "superman"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Squats · round 2/3",
+              "squat"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Press-ups · round 2/3",
+              "pompes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Alternating lunges · round 2/3",
+              "fentes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Plank · round 2/3",
+              "gainage"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Superman · round 2/3",
+              "superman"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Squats · round 3/3",
+              "squat"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Press-ups · round 3/3",
+              "pompes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Alternating lunges · round 3/3",
+              "fentes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Plank · round 3/3",
+              "gainage"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Superman · round 3/3",
+              "superman"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "cool",
+              120,
+              "Cool-down and stretches"
+            ]
+          ]
+        }
+      ],
+      "liens": [
+        "mangerbouger"
+      ]
+    },
+    {
+      "id": "confirme",
+      "em": "🏆",
+      "nom": "Advanced",
+      "pour": "You've been exercising regularly for several months, with no health problems.",
+      "resume": "30/30 intervals or Tabata + strength",
+      "texte": [
+        "At advanced level, you play with **intensity**: short intervals (30 s / 30 s), Tabata (20 s flat out / 10 s rest), and more complete strength work. Keep at least 1 full rest day a week: it's during recovery that the body progresses.",
+        {
+          "warn": "Tabata is very intense: only if you have no heart problems and after a proper warm-up.",
+          "titre": "Careful"
+        }
+      ],
+      "semaine": {
+        "head": [
+          "Day",
+          "Session"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "30/30 intervals (20 min)"
+          ],
+          [
+            "Tuesday",
+            "Advanced strength"
+          ],
+          [
+            "Wednesday",
+            "Easy endurance 45 min"
+          ],
+          [
+            "Thursday",
+            "Tabata + plank"
+          ],
+          [
+            "Friday",
+            "Advanced strength"
+          ],
+          [
+            "Saturday",
+            "Long outing or team sport"
+          ],
+          [
+            "Sunday",
+            "Rest, stretching, gentle yoga"
+          ]
+        ]
+      },
+      "seances": [
+        {
+          "nom": "30/30 intervals",
+          "duree": "20 min",
+          "texte": [
+            "30 s very fast, 30 s slow, 12 rounds."
+          ],
+          "phases": [
+            [
+              "warm",
+              300,
+              "Warm-up: brisk walk, move your arms"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 1/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 1/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 2/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 2/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 3/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 3/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 4/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 4/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 5/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 5/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 6/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 6/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 7/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 7/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 8/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 8/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 9/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 9/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 10/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 10/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 11/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 11/12"
+            ],
+            [
+              "fast",
+              30,
+              "FLAT OUT (but in control) · round 12/12"
+            ],
+            [
+              "slow",
+              30,
+              "Recover by walking · round 12/12"
+            ],
+            [
+              "cool",
+              180,
+              "Cool-down: slow walk, then stretch"
+            ]
+          ]
+        },
+        {
+          "nom": "Tabata",
+          "duree": "14 min",
+          "texte": [
+            "8 × (20 s flat out / 10 s rest), after a proper warm-up. Burpees, jump squats, knee raises…"
+          ],
+          "phases": [
+            [
+              "warm",
+              300,
+              "Full warm-up: jog, knee raises, circles",
+              "montees-genoux"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 1/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 1/8"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 2/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 2/8"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 3/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 3/8"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 4/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 4/8"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 5/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 5/8"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 6/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 6/8"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 7/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 7/8"
+            ],
+            [
+              "fast",
+              20,
+              "FLAT OUT! · round 8/8"
+            ],
+            [
+              "slow",
+              10,
+              "Rest · round 8/8"
+            ],
+            [
+              "cool",
+              300,
+              "5-min cool-down: walk, stretches"
+            ]
+          ]
+        },
+        {
+          "nom": "Advanced strength",
+          "duree": "20 min",
+          "texte": [
+            "Tap each exercise to see **the drawing of the movement** and the mistakes to avoid:",
+            {
+              "steps": [
+                {
+                  "t": "**Jump squats** or weighted squats: 15.",
+                  "exo": "squat-saute"
+                },
+                {
+                  "t": "**Press-ups**: 15.",
+                  "exo": "pompes"
+                },
+                {
+                  "t": "**Jump lunges** or reverse lunges: 10 per leg.",
+                  "exo": "fentes"
+                },
+                {
+                  "t": "**Side plank**: 30 s per side.",
+                  "exo": "gainage-lateral"
+                },
+                {
+                  "t": "**Burpees**: 8.",
+                  "exo": "burpees"
+                },
+                {
+                  "t": "**Mountain climbers**: 30 s.",
+                  "exo": "mountain-climbers"
+                }
+              ]
+            }
+          ],
+          "phases": [
+            [
+              "warm",
+              300,
+              "Warm-up: walk on the spot, arm and ankle circles"
+            ],
+            [
+              "fast",
+              40,
+              "Jump squats · round 1/3",
+              "squat-saute"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Press-ups · round 1/3",
+              "pompes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Lunges · round 1/3",
+              "fentes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Side plank · round 1/3",
+              "gainage-lateral"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Burpees · round 1/3",
+              "burpees"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Mountain climbers · round 1/3",
+              "mountain-climbers"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Jump squats · round 2/3",
+              "squat-saute"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Press-ups · round 2/3",
+              "pompes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Lunges · round 2/3",
+              "fentes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Side plank · round 2/3",
+              "gainage-lateral"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Burpees · round 2/3",
+              "burpees"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Mountain climbers · round 2/3",
+              "mountain-climbers"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Jump squats · round 3/3",
+              "squat-saute"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Press-ups · round 3/3",
+              "pompes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Lunges · round 3/3",
+              "fentes"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Side plank · round 3/3",
+              "gainage-lateral"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Burpees · round 3/3",
+              "burpees"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "fast",
+              40,
+              "Mountain climbers · round 3/3",
+              "mountain-climbers"
+            ],
+            [
+              "rest",
+              20,
+              "Rest, breathe"
+            ],
+            [
+              "cool",
+              180,
+              "Cool-down and stretches"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "em": "🚶",
+      "titre": "Moving during the day, without effort",
+      "texte": [
+        {
+          "ul": [
+            "Get up and take a few steps every 30 to 45 minutes of sitting (set a timer).",
+            "Take the stairs instead of the lift, at least for 1 or 2 floors.",
+            "Get off the bus one stop early.",
+            "Walk for 10 minutes after a meal: it's excellent for blood sugar.",
+            "Walk while you're on the phone.",
+            "Step-counter goal: beat last week's average, gently (7,000 to 10,000 steps a day is great)."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🎈",
+      "titre": "Ideas so you don't get bored",
+      "texte": [
+        {
+          "ul": [
+            "**Geocaching**: a free treasure-hunt app. Thousands of little boxes are hidden near you.",
+            "**A new route every week**: a neighbourhood, a riverbank, a nearby village.",
+            "**The filmed walk**: 10 seconds per outing, a little film after a month.",
+            "**Podcast or audiobook** while walking: time goes twice as fast.",
+            "**Dance** in your living room to 3 songs.",
+            "Nordic walking, exercise bike, swimming, aqua aerobics, qi gong, tai chi, gentle yoga, group hikes."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🔥",
+      "titre": "The warm-up (always!)",
+      "texte": [
+        {
+          "steps": [
+            {
+              "t": "2 min of **brisk walking** or walking on the spot.",
+              "exo": "marche"
+            },
+            {
+              "t": "**Circles**: ankles, knees, hips, shoulders, neck (gently).",
+              "exo": "rotations-bras"
+            },
+            {
+              "t": "A few slow **knee raises** and **butt kicks**.",
+              "exo": "montees-genoux"
+            },
+            "Gradually increase the pace."
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🧘",
+      "titre": "Stretching after exercise",
+      "texte": [
+        "Gently, without jerking, 20 to 30 seconds each, breathing:",
+        {
+          "steps": [
+            {
+              "t": "**Calves**, against a wall.",
+              "exo": "etirement-mollet"
+            },
+            {
+              "t": "**Front of the thighs**: grab your foot behind you, holding on to something.",
+              "exo": "etirement-cuisse"
+            },
+            {
+              "t": "**Back of the thighs**: heel on a step, lean forward slightly, back straight.",
+              "exo": "etirement-ischio"
+            },
+            {
+              "t": "**Back**: on all fours, round your back then arch it, 5 times.",
+              "exo": "chat-vache"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "em": "🧠",
+      "titre": "Why exercise makes you smarter",
+      "texte": [
+        "Cardio increases blood flow to the brain and the production of **BDNF**, which helps create new neurons in the hippocampus (the memory area). A single session already improves mood and attention for 1 to 2 hours. Over months, the hippocampus can even grow.",
+        "Strength training improves sleep and blood sugar and protects the joints."
+      ]
+    },
+    {
+      "em": "🛑",
+      "titre": "When to stop",
+      "texte": [
+        {
+          "ul": [
+            "Chest pain, feeling faint, unusual breathlessness, palpitations: **stop and call emergency services**.",
+            "Sharp joint pain or pain going down the leg: stop, rest, see a doctor if it lasts.",
+            "Mild soreness the next day: normal, an easy walk relieves it.",
+            "Huge fatigue, poor sleep for several days: you may be doing too much, take 2 days off."
+          ]
+        }
+      ]
+    }
+  ],
+  "liens": [
+    "oms-activite",
+    "mangerbouger",
+    "ted-sport",
+    "geocaching"
+  ],
+  "exos": [
+    {
+      "id": "jumping-jacks",
+      "nom": "Jumping jacks",
+      "resume": "Jump spreading your arms and legs, like a star.",
+      "legendes": [
+        "Feet together, arms by your sides",
+        "Jump: legs apart, arms up"
+      ],
+      "etapes": [
+        "Standing, feet together, arms by your sides.",
+        "Small jump: spread your legs and raise your arms above your head, out to the sides.",
+        "Small jump: come back to feet together, arms by your sides.",
+        "Repeat, at your own pace."
+      ],
+      "erreurs": [
+        "Landing on your heels, legs stiff: land softly on the front of your foot, knees slightly bent.",
+        "Jumping too high: a few centimetres is enough."
+      ],
+      "respire": "Breathe normally, don't hold your breath.",
+      "facile": "**Without jumping**: step one leg out to the side as you raise your arms, come back, then the other leg.",
+      "dur": "Faster, or 1 minute without stopping.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                58,
+                92
+              ],
+              "vers": [
+                46,
+                92
+              ]
+            },
+            {
+              "a": "fleche",
+              "de": [
+                62,
+                92
+              ],
+              "vers": [
+                74,
+                92
+              ]
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                44,
+                92
+              ],
+              "vers": [
+                54,
+                92
+              ]
+            },
+            {
+              "a": "fleche",
+              "de": [
+                76,
+                92
+              ],
+              "vers": [
+                66,
+                92
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1
+        }
+      ]
+    },
+    {
+      "id": "squat",
+      "nom": "Squat",
+      "resume": "Like sitting on an invisible chair, then standing up.",
+      "legendes": [
+        "Standing, arms in front",
+        "Bottom back, as if sitting down"
+      ],
+      "etapes": [
+        "Standing, feet shoulder-width apart, toes pointing slightly outwards.",
+        "Stretch your arms out in front of you for balance.",
+        "Go down by pushing your **bottom back**, as if sitting on a chair.",
+        "Go down as far as is comfortable (thighs parallel to the floor at most).",
+        "Come back up by pushing through your heels."
+      ],
+      "erreurs": [
+        "**Knees caving inwards**: they stay in line with your feet.",
+        "**Rounded back**: keep your chest proud, eyes forward.",
+        "**Heels lifting**: the whole foot stays flat."
+      ],
+      "respire": "Breathe in going down, breathe out coming up.",
+      "facile": "Do the **sit-to-stand**: a real chair behind you, you sit and stand up.",
+      "dur": "Go down more slowly (3 seconds), or do jump squats.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "pieds",
+          "n": [
+            {
+              "a": "ligne",
+              "de": [
+                50,
+                95
+              ],
+              "vers": [
+                70,
+                95
+              ]
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "bras",
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                70,
+                30
+              ],
+              "vers": [
+                88,
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                52,
+                62
+              ],
+              "vers": [
+                38,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "zoom": "jambes",
+          "n": [
+            {
+              "a": "ligne",
+              "de": [
+                40,
+                64
+              ],
+              "vers": [
+                70,
+                66
+              ]
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                40,
+                70
+              ],
+              "vers": [
+                40,
+                50
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lever-chaise",
+      "nom": "Sit-to-stand",
+      "resume": "Standing up and sitting down, without your hands if possible. The easiest squat.",
+      "legendes": [
+        "Sitting, arms crossed",
+        "Standing, without using your hands"
+      ],
+      "etapes": [
+        "Sitting on the edge of a stable chair (against a wall), feet flat.",
+        "Cross your arms over your chest.",
+        "Lean forward a little and stand up by pushing with your legs.",
+        "Sit back down **slowly**, without dropping."
+      ],
+      "erreurs": [
+        "Dropping onto the chair: control the descent.",
+        "A chair on wheels: never!"
+      ],
+      "respire": "Breathe out as you stand up.",
+      "facile": "Use your hands on your thighs or the armrests.",
+      "dur": "Touch the chair lightly without sitting, and come back up.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 0,
+          "zoom": "bras"
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                78,
+                60
+              ],
+              "vers": [
+                78,
+                40
+              ]
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                40,
+                40
+              ],
+              "vers": [
+                40,
+                58
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pompes-mur",
+      "nom": "Wall press-ups",
+      "resume": "The gentlest press-up, to start with.",
+      "legendes": [
+        "Hands on the wall, arms straight",
+        "Bend your elbows, move closer to the wall"
+      ],
+      "etapes": [
+        "Facing a wall, one big step away.",
+        "Hands flat on the wall, at shoulder height.",
+        "Bend your elbows to bring your face towards the wall. Your body stays straight, like a plank.",
+        "Push to come back to straight arms."
+      ],
+      "erreurs": [
+        "Bottom sticking out: the whole body stays aligned.",
+        "Elbows too wide: they go slightly backwards, not out to the sides."
+      ],
+      "respire": "Breathe in going down, breathe out as you push.",
+      "facile": "Move closer to the wall.",
+      "dur": "Move your feet back a little, then move on to press-ups on a table or on your knees.",
+      "figs": [
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "ligne",
+              "de": [
+                40,
+                95
+              ],
+              "vers": [
+                100,
+                95
+              ]
+            },
+            {
+              "a": "txt",
+              "at": [
+                62,
+                90
+              ],
+              "s": "1 pas",
+              "size": 10
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "bras"
+        },
+        {
+          "i": 1
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                80,
+                50
+              ],
+              "vers": [
+                70,
+                58
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pompes-genoux",
+      "nom": "Knee press-ups",
+      "resume": "Between the wall press-up and the real press-up.",
+      "legendes": [
+        "Knees on the floor, arms straight",
+        "Lower your chest towards the floor"
+      ],
+      "etapes": [
+        "On all fours, then walk your hands forward: knees on the floor, feet in the air.",
+        "Hands under your shoulders, slightly wider.",
+        "Your body forms a straight line **from your knees to your head**.",
+        "Bend your elbows to lower your chest towards the floor, then push."
+      ],
+      "erreurs": [
+        "Bottom in the air or sagging belly: tighten your tummy.",
+        "Head dropping towards the floor: look slightly in front of your hands."
+      ],
+      "respire": "Breathe in going down, breathe out as you push.",
+      "facile": "Press-ups against a table or the wall.",
+      "dur": "Real press-ups, on your feet.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 0,
+          "zoom": "bras",
+          "n": [
+            {
+              "a": "rond",
+              "at": "m1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "ligne",
+              "de": "g1",
+              "vers": "hd",
+              "dy": -3
+            }
+          ]
+        },
+        {
+          "i": 1
+        }
+      ]
+    },
+    {
+      "id": "pompes",
+      "nom": "Press-ups",
+      "resume": "The classic press-up, on your feet.",
+      "legendes": [
+        "Body straight, arms straight",
+        "Go down keeping your body straight"
+      ],
+      "etapes": [
+        "Hands on the floor under your shoulders, feet behind you.",
+        "Your body is straight as a plank, from heels to head.",
+        "Lower your chest close to the floor by bending your elbows.",
+        "Push to come back up."
+      ],
+      "erreurs": [
+        "Back sagging or bottom in the air.",
+        "Elbows at 90° out to the sides: keep them a little along your body."
+      ],
+      "respire": "Breathe in going down, breathe out as you push.",
+      "facile": "Knee press-ups.",
+      "dur": "Go down in 3 seconds, or feet on a step.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "bras",
+          "n": [
+            {
+              "a": "rond",
+              "at": "m1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "ligne",
+              "de": "f1",
+              "vers": "hd",
+              "dy": -4
+            }
+          ]
+        },
+        {
+          "i": 1
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                90,
+                90
+              ],
+              "vers": [
+                90,
+                70
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gainage",
+      "nom": "Plank",
+      "resume": "Hold still, straight as a plank, on your forearms.",
+      "legendes": [
+        "Easy version: on your knees",
+        "Normal version: on your feet, flat back"
+      ],
+      "etapes": [
+        "Forearms on the floor, elbows under your shoulders.",
+        "On your knees (easy) or on your toes.",
+        "Squeeze your tummy and bottom: your body forms a straight line.",
+        "Hold for 20 to 30 seconds, breathing."
+      ],
+      "erreurs": [
+        "**Bottom too high** or **arched back** (back pain): the body stays flat like a table.",
+        "**Holding your breath**: breathe calmly."
+      ],
+      "respire": "Breathe normally, through your nose.",
+      "facile": "On your knees, or just 10 seconds.",
+      "dur": "Hold longer, or lift one foot.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "bras",
+          "n": [
+            {
+              "a": "rond",
+              "at": "c1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "ligne",
+              "de": "f1",
+              "vers": "n",
+              "dy": -6
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "txt",
+              "at": [
+                40,
+                60
+              ],
+              "s": "20-30 s",
+              "size": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pont-fessier",
+      "nom": "Glute bridge",
+      "resume": "Lying on your back, lift your hips. Excellent for the back.",
+      "legendes": [
+        "Lying down, knees bent",
+        "Lift your hips"
+      ],
+      "etapes": [
+        "Lying on your back, knees bent, feet flat near your bottom.",
+        "Arms by your sides.",
+        "Squeeze your bottom and lift your hips until you form a line from shoulders to knees.",
+        "Hold for 2 seconds, then lower gently."
+      ],
+      "erreurs": [
+        "Going too high and arching your back: stop at the straight line.",
+        "Pushing on your neck: the weight is on your shoulders and feet."
+      ],
+      "respire": "Breathe out going up.",
+      "facile": "Don't go as high.",
+      "dur": "One leg straight in the air.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 0,
+          "zoom": "bras"
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "ligne",
+              "de": "n",
+              "vers": "g1",
+              "dy": -4
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                54,
+                74
+              ],
+              "vers": [
+                54,
+                86
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fentes",
+      "nom": "Lunges",
+      "resume": "A big step forward and you lower the back knee.",
+      "legendes": [
+        "Standing, hands on hips",
+        "Big step, back knee towards the floor"
+      ],
+      "etapes": [
+        "Standing, hands on your hips.",
+        "Take a big step forward.",
+        "Lower your back knee towards the floor, without touching it. Your upper body stays straight.",
+        "Push on your front leg to come back. Switch legs."
+      ],
+      "erreurs": [
+        "Front knee going far past your toes.",
+        "Upper body leaning forward."
+      ],
+      "respire": "Breathe out coming up.",
+      "facile": "Take smaller steps, holding on to a chair.",
+      "dur": "Reverse lunges, or jump lunges.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                66,
+                92
+              ],
+              "vers": [
+                84,
+                92
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "zoom": "jambes",
+          "n": [
+            {
+              "a": "rond",
+              "at": "g1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                76,
+                80
+              ],
+              "vers": [
+                62,
+                80
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montees-genoux",
+      "nom": "Knee raises",
+      "resume": "Running on the spot, lifting your knees.",
+      "legendes": [
+        "Right knee up",
+        "Left knee up"
+      ],
+      "etapes": [
+        "Standing, lift one knee to hip height.",
+        "Put it down and lift the other, swinging your arms as if running.",
+        "Go at your own pace: fast for cardio, slowly to warm up."
+      ],
+      "erreurs": [
+        "Leaning back: stay upright.",
+        "Landing heavily: stay light on the front of your foot."
+      ],
+      "respire": "Breathe regularly.",
+      "facile": "**Walk on the spot** lifting your knees a little, without jumping.",
+      "dur": "Faster, higher.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "jambes",
+          "n": [
+            {
+              "a": "ligne",
+              "de": [
+                60,
+                50
+              ],
+              "vers": [
+                86,
+                50
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1
+        },
+        {
+          "i": 0
+        }
+      ]
+    },
+    {
+      "id": "marche",
+      "nom": "Brisk walking (walking at a good pace)",
+      "resume": "Walking a bit faster than usual, back straight, letting your arms move.",
+      "legendes": [
+        "Right leg and left arm forward",
+        "Then the opposite"
+      ],
+      "etapes": [
+        {
+          "t": "**Stand up straight.**",
+          "x": "Imagine a thread attached to the top of your head gently pulling you towards the sky. Your shoulders drop, relaxed."
+        },
+        {
+          "t": "**Look ahead**, not at your feet or your phone.",
+          "x": "Fix your eyes on a point about ten metres away. Your back straightens by itself."
+        },
+        {
+          "t": "**Let your arms move**, like when you walk fast.",
+          "x": "When your right leg goes forward, your left arm goes forward, and vice versa. It's natural: don't force anything."
+        },
+        "**Put your heel down first**, then the rest of your foot.",
+        "**The right speed**: you can talk, but not sing."
+      ],
+      "erreurs": [
+        "Walking with a rounded back, looking at your feet.",
+        "Starting too fast: you should be able to talk."
+      ],
+      "respire": "Breathe normally, through your nose and mouth.",
+      "facile": "Short 10-minute walks.",
+      "dur": "Speed up 1 minute out of 3.",
+      "figs": [
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fil"
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "tete",
+          "n": [
+            {
+              "a": "regard",
+              "dx": 34
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "bras",
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                70,
+                48
+              ],
+              "vers": [
+                78,
+                44
+              ]
+            },
+            {
+              "a": "fleche",
+              "de": [
+                52,
+                49
+              ],
+              "vers": [
+                46,
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "pieds",
+          "n": [
+            {
+              "a": "rond",
+              "at": "f2",
+              "r": 5
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "txt",
+              "at": [
+                70,
+                12
+              ],
+              "s": "bla bla 💬",
+              "size": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talons-fesses",
+      "nom": "Butt kicks",
+      "resume": "Running on the spot bringing your heels towards your bottom.",
+      "legendes": [
+        "Left heel to bottom",
+        "Right heel to bottom"
+      ],
+      "etapes": [
+        "Standing, bring one heel towards your bottom.",
+        "Put it down and do the other, at your own pace.",
+        "Arms bent, swinging as if running."
+      ],
+      "erreurs": [
+        "Arching your back: keep your tummy tight."
+      ],
+      "respire": "Breathe regularly.",
+      "facile": "Without jumping, one heel after the other, holding on to a chair.",
+      "dur": "Faster.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "jambes",
+          "n": [
+            {
+              "a": "rond",
+              "at": "f1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 1
+        },
+        {
+          "i": 0,
+          "zoom": "bras"
+        }
+      ]
+    },
+    {
+      "id": "pointes-pieds",
+      "nom": "Calf raises",
+      "resume": "Strengthening your calves and balance, holding on to a chair.",
+      "legendes": [
+        "Feet flat, hand on the chair",
+        "Rise up on your toes"
+      ],
+      "etapes": [
+        "Standing, one hand on the back of a chair.",
+        "Rise up on your toes as high as possible.",
+        "Come down slowly."
+      ],
+      "erreurs": [
+        "Dropping down suddenly: control it."
+      ],
+      "respire": "Breathe out going up.",
+      "facile": "Small raises.",
+      "dur": "On one foot.",
+      "figs": [
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "rond",
+              "at": "m1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "zoom": "pieds",
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                68,
+                96
+              ],
+              "vers": [
+                68,
+                84
+              ]
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                44,
+                74
+              ],
+              "vers": [
+                44,
+                86
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superman",
+      "nom": "Superman",
+      "resume": "Lying on your front, lift your arms and legs. Strengthens the back.",
+      "legendes": [
+        "Lying on your front",
+        "Lift your arms and legs at the same time"
+      ],
+      "etapes": [
+        "Lying on your front, arms stretched in front.",
+        "Lift your arms, chest and legs a few centimetres at the same time.",
+        "Hold for 2 seconds, lower."
+      ],
+      "erreurs": [
+        "Lifting too high or raising your head: look at the floor.",
+        "Hurting your back: if it hurts, stop."
+      ],
+      "respire": "Breathe out going up.",
+      "facile": "Lift only your arms, then only your legs.",
+      "dur": "Hold for 5 seconds.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                104,
+                86
+              ],
+              "vers": [
+                106,
+                74
+              ]
+            },
+            {
+              "a": "fleche",
+              "de": [
+                22,
+                90
+              ],
+              "vers": [
+                20,
+                80
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "txt",
+              "at": [
+                40,
+                66
+              ],
+              "s": "2 s",
+              "size": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gainage-lateral",
+      "nom": "Side plank",
+      "resume": "The plank on your side.",
+      "legendes": [
+        "Easy: on your knee",
+        "Normal: on your feet"
+      ],
+      "etapes": [
+        "Lying on your side, elbow under your shoulder.",
+        "Lift your hips: your body forms a straight line.",
+        "Other hand on your hip. Hold, then switch sides."
+      ],
+      "erreurs": [
+        "Hips dropping."
+      ],
+      "respire": "Breathe normally.",
+      "facile": "On your knees.",
+      "dur": "Lift your top leg.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "bras",
+          "n": [
+            {
+              "a": "rond",
+              "at": "c1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "ligne",
+              "de": "f1",
+              "vers": "n",
+              "dy": -6
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "txt",
+              "at": [
+                30,
+                58
+              ],
+              "s": "de l'autre côté ↺",
+              "size": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burpees",
+      "nom": "Burpees",
+      "resume": "Squat, plank, jump: the complete exercise (advanced level).",
+      "legendes": [
+        "Squatting, hands on the floor",
+        "Feet back: the plank",
+        "Jump, arms up"
+      ],
+      "etapes": [
+        "Squat down, hands on the floor.",
+        "Kick your feet back: you're in a plank.",
+        "Bring your feet back towards your hands.",
+        "Jump, raising your arms."
+      ],
+      "erreurs": [
+        "Back sagging in the plank.",
+        "Going too fast and losing form."
+      ],
+      "respire": "Breathe out as you jump.",
+      "facile": "No jump and no plank: squat, stand.",
+      "dur": "Add a press-up in the plank.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 1
+        },
+        {
+          "i": 0
+        },
+        {
+          "i": 2
+        }
+      ]
+    },
+    {
+      "id": "mountain-climbers",
+      "nom": "Mountain climbers",
+      "resume": "In a plank, bring your knees towards your chest, as if climbing.",
+      "legendes": [
+        "One knee towards the chest",
+        "Switch legs"
+      ],
+      "etapes": [
+        "Plank position, arms straight.",
+        "Bring one knee towards your chest, then put it back.",
+        "Alternate legs, faster and faster."
+      ],
+      "erreurs": [
+        "Bottom in the air."
+      ],
+      "respire": "Breathe regularly.",
+      "facile": "Slowly, or hands on a step.",
+      "dur": "Faster.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 0,
+          "zoom": "jambes",
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                52,
+                88
+              ],
+              "vers": [
+                64,
+                88
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1
+        }
+      ]
+    },
+    {
+      "id": "squat-saute",
+      "nom": "Jump squats",
+      "resume": "A squat followed by a jump (advanced level).",
+      "legendes": [
+        "Go down into a squat",
+        "Jump, then land softly"
+      ],
+      "etapes": [
+        "Go down into a squat.",
+        "Jump as high as possible, raising your arms.",
+        "Land softly, knees bent, and go straight into the next one."
+      ],
+      "erreurs": [
+        "Landing with straight legs: knees bent, always."
+      ],
+      "respire": "Breathe out as you jump.",
+      "facile": "Normal squats.",
+      "dur": "Faster.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                40,
+                80
+              ],
+              "vers": [
+                40,
+                50
+              ]
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "pieds"
+        }
+      ]
+    },
+    {
+      "id": "rotations-bras",
+      "nom": "Arm circles",
+      "resume": "Circles with straight arms, to wake up the shoulders.",
+      "legendes": [
+        "Arms straight out to the sides",
+        "Hands go up…",
+        "…then down: a circle"
+      ],
+      "etapes": [
+        "Standing, arms straight out to the sides.",
+        "Make 10 small circles forwards, then 10 backwards.",
+        "Then big circles."
+      ],
+      "erreurs": [
+        "Shrugging your shoulders up to your ears."
+      ],
+      "respire": "Breathe calmly.",
+      "facile": "One arm at a time.",
+      "dur": "Bigger, slower.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 0,
+          "zoom": "bras"
+        },
+        {
+          "i": 0
+        }
+      ]
+    },
+    {
+      "id": "lever-genoux-assis",
+      "nom": "Seated knee raises",
+      "resume": "To move even when sitting.",
+      "legendes": [
+        "Sitting, back straight",
+        "Lift one knee"
+      ],
+      "etapes": [
+        "Sitting on the edge of a chair, back straight.",
+        "Lift one knee towards your chest, put it down, then the other."
+      ],
+      "erreurs": [
+        "Slumping in the chair."
+      ],
+      "respire": "Breathe out going up.",
+      "facile": "Lift a little less high.",
+      "dur": "Hold for 2 seconds at the top.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "buste"
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                60,
+                64
+              ],
+              "vers": [
+                64,
+                50
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etirement-mollet",
+      "nom": "Calf stretch",
+      "resume": "Against a wall, back leg straight.",
+      "legendes": [
+        "Back heel on the floor, push the wall"
+      ],
+      "etapes": [
+        "Facing a wall, hands on it.",
+        "One leg back, straight, heel on the floor.",
+        "Bend your front leg until you feel the stretch in the back calf.",
+        "20 to 30 seconds, then switch."
+      ],
+      "erreurs": [
+        "Lifting the back heel.",
+        "Bouncing."
+      ],
+      "respire": "Breathe slowly.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "bras",
+          "n": [
+            {
+              "a": "rond",
+              "at": "m1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "pieds",
+          "n": [
+            {
+              "a": "rond",
+              "at": "f1",
+              "r": 5
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "jambes",
+          "n": [
+            {
+              "a": "rond",
+              "at": "g2",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "txt",
+              "at": [
+                12,
+                40
+              ],
+              "s": "20-30 s",
+              "size": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etirement-cuisse",
+      "nom": "Front thigh stretch",
+      "resume": "Grabbing your foot behind you.",
+      "legendes": [
+        "Grab your foot, hold on to the chair"
+      ],
+      "etapes": [
+        "Standing, hold on to a chair.",
+        "Grab your foot behind you and bring your heel towards your bottom.",
+        "Knees side by side. 20 to 30 seconds, then switch."
+      ],
+      "erreurs": [
+        "Arching your back: tighten your tummy a little."
+      ],
+      "respire": "Breathe slowly.",
+      "facile": "Use a towel around your foot if you can't reach it.",
+      "figs": [
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "rond",
+              "at": "m2",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "zoom": "jambes",
+          "n": [
+            {
+              "a": "rond",
+              "at": "f1",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "txt",
+              "at": [
+                12,
+                40
+              ],
+              "s": "20-30 s",
+              "size": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etirement-ischio",
+      "nom": "Back thigh stretch",
+      "resume": "Heel on a step, lean forward slightly.",
+      "legendes": [
+        "Heel on the step, back straight"
+      ],
+      "etapes": [
+        "Put one heel on a step, leg straight.",
+        "Lean forward a little, **back straight**.",
+        "20 to 30 seconds, then switch."
+      ],
+      "erreurs": [
+        "Rounding your back to go further."
+      ],
+      "respire": "Breathe slowly.",
+      "figs": [
+        {
+          "i": 0,
+          "zoom": "pieds",
+          "n": [
+            {
+              "a": "rond",
+              "at": "f2",
+              "r": 6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "ligne",
+              "de": "p",
+              "vers": "n",
+              "dy": -6
+            }
+          ]
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "txt",
+              "at": [
+                12,
+                40
+              ],
+              "s": "20-30 s",
+              "size": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-vache",
+      "nom": "Cat and cow",
+      "resume": "On all fours, rounded back then arched back. Relieves the back.",
+      "legendes": [
+        "Rounded back (the cat)",
+        "Arched back (the cow)"
+      ],
+      "etapes": [
+        "On all fours, hands under your shoulders, knees under your hips.",
+        "Round your back towards the ceiling, tucking your head in (the cat).",
+        "Then gently arch your back, lifting your head (the cow).",
+        "5 to 10 times, slowly."
+      ],
+      "erreurs": [
+        "Forcing it: it's a gentle movement."
+      ],
+      "respire": "Breathe out as you round your back, breathe in as you arch.",
+      "figs": [
+        {
+          "i": 0
+        },
+        {
+          "i": 0,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                64,
+                40
+              ],
+              "vers": [
+                64,
+                30
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "n": [
+            {
+              "a": "fleche",
+              "de": [
+                64,
+                72
+              ],
+              "vers": [
+                64,
+                82
+              ]
+            }
+          ]
+        },
+        {
+          "i": 1
+        }
+      ]
+    }
+  ]
+}
