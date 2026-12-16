@@ -15,6 +15,7 @@
   --sketch:255px 15px 225px 15px/15px 225px 15px 255px;
   --sketch2:15px 255px 15px 225px/225px 15px 255px 15px;
   --shadow:3px 4px 0 var(--ink);
+  --card:#fffdf7;
   color-scheme:light;
 }
 :root[data-theme="dark"]{
@@ -25,6 +26,7 @@
   --ok:#7cc796; --warn:#f08f70;
   --shadow:3px 4px 0 rgba(0,0,0,.55);
   color-scheme:dark;
+  --card:#232a42;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -322,3 +324,6 @@ label.chk input:checked+*,label.chk:has(input:checked){text-decoration:line-thro
 
 .orb.ha{background:#f4a259;border-width:6px}.orb.ha span{font-size:2.6rem;color:#7a1f00}
 #bcard.fs .orb.ha span{font-size:3.6rem}
+
+/* Mode sombre : cases à fond clair → texte foncé lisible */
+:root[data-theme="dark"] .tag.p1,:root[data-theme="dark"] .tag.p2,:root[data-theme="dark"] .tag.p3,:root[data-theme="dark"] .tag.p4,:root[data-theme="dark"] .memlist li.ok,:root[data-theme="dark"] .memlist li.ko{color:#2a3350}
