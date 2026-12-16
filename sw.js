@@ -1,11 +1,11 @@
 /* Version du cache : à changer à chaque publication pour déclencher la mise à jour. */
-const VERSION = 'flow-vitalite-0.5.6';
+const VERSION = 'flow-vitalite-0.5.7';
 const FILES = ['ui', 'programme', 'techniques', 'respirations', 'sommeil', 'manger', 'recettes', 'bouger', 'fiches', 'liens', 'mental'];
 const DATA = FILES.map(f => './data/fr/' + f + '.json').concat(FILES.map(f => './data/en/' + f + '.json')).concat(FILES.map(f => './data/es/' + f + '.json'));
 const SHELL = ['./', './index.html', './app.css', './app.js', './dessins.js', './manifest.webmanifest', './icons/qr.svg',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
   './fonts/caveat.woff2', './fonts/patrick-hand.woff2', './fonts/lexend.woff2'].concat(DATA);
-self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { }))))); /* un fichier manquant (langue pas encore traduite) ne bloque pas l'installation */ });
+self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { }))))); /* un fichier manquant (langue pas encore traduite) ne bloque pas l'installation */ });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });

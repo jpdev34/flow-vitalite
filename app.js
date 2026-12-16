@@ -2,7 +2,7 @@
    Contenu : data/<langue>/*.json. Données de l'utilisateur : localStorage de l'appareil, jamais envoyées. */
 (function () {
   'use strict';
-  var APP_VERSION = '0.5.6';
+  var APP_VERSION = '0.5.7';
   var SITE = { url: 'https://jpdev34.github.io/flow-vitalite/', editeur: 'JPdev34', contact: 'jptdev34@gmail.com', dons: 'https://ko-fi.com/jpdev34', site: 'https://jpdev34.github.io/' };
   var KEY = 'fv-donnees', LANGS = ['fr', 'en', 'es'], LANG = 'fr';
   var FILES = ['ui', 'programme', 'techniques', 'respirations', 'sommeil', 'manger', 'recettes', 'bouger', 'fiches', 'liens', 'mental'];
@@ -1107,11 +1107,13 @@
   VIEWS.plus = function () {
     var body = [['#partager', '💛', t('partager_titre'), t('partager_accroche')], ['#mental', '💪', t('porte_mental'), t('porte_mental_s')], ['#exos', '✏️', t('exos_dessins'), t('exos_dessins_d')], ['#liens', '🔗', t('liens_titre'), t('liens_d')], ['#page/aide', '❓', t('aide_titre'), t('aide_d')], ['#page/installer', '📲', t('installer_titre'), t('installer_d')], ['#page/apropos', 'ℹ️', t('apropos_titre'), t('apropos_d')]].map(function (a) { return '<a class="item" href="' + a[0] + '"><span class="em">' + a[1] + '</span><div><b>' + a[2] + '</b><span class="d">' + a[3] + '</span></div><span class="go">→</span></a>'; }).join('') +
       '<div class="card"><h3 style="margin-top:0">⚙️ ' + t('reglages') + '</h3><label class="f">' + t('ton_prenom') + '<input class="inp" id="pr" value="' + esc(S.prenom) + '"></label><p></p><div class="seg" id="th"><button data-v="" aria-pressed="' + (!S.theme) + '">🖥️ ' + t('auto') + '</button><button data-v="light" aria-pressed="' + (S.theme === 'light') + '">☀️ ' + t('jour_theme') + '</button><button data-v="dark" aria-pressed="' + (S.theme === 'dark') + '">🌙 ' + t('nuit_theme') + '</button></div><p></p><p class="label">🌐 ' + t('langue') + '</p>' + langSeg() + '<p></p><button class="btn ghost small" id="onb">👋 ' + t('revoir_presentation') + '</button></div>' +
+      '<div class="card center"><h3 style="margin-top:0">🔄 ' + t('maj_titre') + '</h3><p>' + t('maj_version') + ' <b>' + APP_VERSION + '</b></p><button class="btn main" id="majbtn">' + t('maj_verifier') + '</button><p class="small muted" id="majetat"></p></div>' +
       '<div class="card note center"><h3>☕ ' + t('soutenir') + '</h3><p>' + t('soutenir_d') + '</p><a class="btn main" href="' + SITE.dons + '" target="_blank" rel="noopener">Ko-fi ↗</a></div>';
     page(t('nav_plus'), '', body);
     $('pr').oninput = function () { S.prenom = $('pr').value.trim(); save(); };
     $('th').querySelectorAll('button').forEach(function (b) { b.onclick = function () { S.theme = b.dataset.v; save(); applyTheme(); route(); }; });
     $('onb').onclick = function () { S.onboard = false; save(); route(); }; bindLang();
+    $('majbtn').onclick = function () { checkUpdate(true); };
   };
   VIEWS.liens = function () {
     page(t('liens_titre'), t('liens_d'), blocks(D.liens.intro) + '<p>' + [0, 1, 2, 3].map(function (c) { return '<span class="cost c' + c + '">' + t('cout_' + COSTS[c]) + '</span>'; }).join(' ') + '</p>' + D.liens.categories.map(function (c) { return '<h2>' + c.em + ' ' + esc(c.nom) + '</h2>' + c.liens.slice().sort(byCost).map(linkRow).join(''); }).join(''));
@@ -1141,9 +1143,24 @@
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('sw.js').then(function (reg) {
+      SWREG = reg;
+      if (reg.waiting && navigator.serviceWorker.controller) showUpdate(reg.waiting);
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') reg.update().catch(function () { }); });
+      setInterval(function () { reg.update().catch(function () { }); }, 30 * 60 * 1000);
       reg.addEventListener('updatefound', function () { var w = reg.installing; w && w.addEventListener('statechange', function () { if (w.state === 'installed' && navigator.serviceWorker.controller) showUpdate(w); }); });
     }).catch(function () { });
     var reloaded = false; navigator.serviceWorker.addEventListener('controllerchange', function () { if (!reloaded) { reloaded = true; location.reload(); } });
   }
-  function showUpdate(w) { var b = document.createElement('div'); b.className = 'update'; b.innerHTML = '<span class="label">✨ ' + t('maj_dispo') + '</span><button class="btn small main">' + t('mettre_a_jour') + '</button>'; b.querySelector('button').onclick = function () { w.postMessage('skipWaiting'); }; document.body.appendChild(b); }
+  var SWREG = null;
+  function checkUpdate(manual) {
+    var et = $('majetat'); if (et) et.textContent = t('maj_recherche');
+    if (!SWREG) { if (et) et.textContent = t('maj_ok'); return; }
+    SWREG.update().then(function () {
+      setTimeout(function () {
+        if (SWREG.waiting || SWREG.installing) { if (et) et.textContent = t('maj_dispo'); if (SWREG.waiting) showUpdate(SWREG.waiting); }
+        else if (et) et.textContent = t('maj_ok');
+      }, 1500);
+    }).catch(function () { if (et) et.textContent = t('maj_horsligne'); });
+  }
+  function showUpdate(w) { if (document.querySelector('.update')) return; var b = document.createElement('div'); b.className = 'update'; b.innerHTML = '<span class="label">✨ ' + t('maj_dispo') + '</span><button class="btn small main">' + t('mettre_a_jour') + '</button>'; b.querySelector('button').onclick = function () { w.postMessage('skipWaiting'); }; document.body.appendChild(b); }
 })();
