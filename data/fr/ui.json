@@ -176,7 +176,7 @@
   "la_serie_etait": "La bonne réponse était",
   "je_me_suis_evade": "Je me suis évadé",
   "evasions": "évasions",
-  "mon_but": "Ce que je veux finir (1 seule chose)",
+  "mon_but": "Ce que je veux finir pendant cette séance (1 seule chose)",
   "mon_but_ph": "Ex. : écrire l'introduction de mon dossier",
   "liste_parking": "Ma liste parking : les idées qui me passent par la tête, à voir plus tard",
   "liste_parking_ph": "Une idée te traverse ? Note-la ici et reviens à ta tâche.",
@@ -931,7 +931,7 @@
   "bloc": {
    "intro": "Le but : travailler **sur une seule chose** pendant un temps fixé, sans te laisser distraire.",
    "etapes": [
-    "Écris ce que tu veux finir, **précisément**. Pas « réviser », mais « faire les 10 fiches du chapitre 3 ».",
+    "Écris ce que tu veux finir **pendant cette séance**, précisément. Pas « réviser », mais « faire les 10 fiches du chapitre 3 ».",
     "Prépare-toi : mets ton téléphone **dans une autre pièce** et garde un verre d'eau près de toi.",
     "Choisis une durée (25 min, c'est bien pour commencer) et appuie sur **Démarrer**. Les 10 premières minutes sont souvent difficiles : c'est normal, ça passe.",
     "Une autre idée te vient en tête ? **Écris-la dans la case du bas** (ta « liste parking ») pour ne pas l'oublier, puis reviens à ton travail. Tu t'en occuperas plus tard.",

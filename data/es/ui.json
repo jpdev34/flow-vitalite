@@ -176,7 +176,7 @@
   "la_serie_etait": "La respuesta correcta era",
   "je_me_suis_evade": "Me he distraído",
   "evasions": "distracciones",
-  "mon_but": "Lo que quiero terminar (1 sola cosa)",
+  "mon_but": "Lo que quiero terminar en esta sesión (1 sola cosa)",
   "mon_but_ph": "Ej.: escribir la introducción de mi trabajo",
   "liste_parking": "Mi lista de aparcamiento: las ideas que se me pasan por la cabeza, para después",
   "liste_parking_ph": "¿Se te pasa una idea por la cabeza? Apúntala aquí y vuelve a tu tarea.",
@@ -944,7 +944,7 @@
   "bloc": {
    "intro": "El objetivo: trabajar **en una sola cosa** durante un tiempo fijo, sin distraerte.",
    "etapes": [
-    "Escribe lo que quieres terminar, **con precisión**. No «estudiar», sino «hacer las 10 tarjetas del tema 3».",
+    "Escribe lo que quieres terminar **en esta sesión**, con precisión. No «estudiar», sino «hacer las 10 tarjetas del tema 3».",
     "Prepárate: deja el móvil **en otra habitación** y ten un vaso de agua cerca.",
     "Elige una duración (25 min está bien para empezar) y pulsa **Empezar**. Los 10 primeros minutos suelen ser difíciles: es normal, se pasa.",
     "¿Te viene otra idea a la cabeza? **Escríbela en el recuadro de abajo** (tu «lista de aparcamiento») para no olvidarla y vuelve al trabajo. Te ocuparás de ella después.",

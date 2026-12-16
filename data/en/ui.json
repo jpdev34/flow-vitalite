@@ -176,7 +176,7 @@
   "la_serie_etait": "The right answer was",
   "je_me_suis_evade": "My mind wandered",
   "evasions": "wanderings",
-  "mon_but": "What I want to finish (just 1 thing)",
+  "mon_but": "What I want to finish during this session (just 1 thing)",
   "mon_but_ph": "E.g.: write the introduction of my report",
   "liste_parking": "My parking list: ideas that pop into my head, to look at later",
   "liste_parking_ph": "An idea pops up? Write it here and go back to your task.",
@@ -944,7 +944,7 @@
   "bloc": {
    "intro": "The goal: work **on one single thing** for a set time, without getting distracted.",
    "etapes": [
-    "Write down what you want to finish, **precisely**. Not \"revise\", but \"do the 10 cards for chapter 3\".",
+    "Write down what you want to finish **during this session**, precisely. Not \"revise\", but \"do the 10 cards for chapter 3\".",
     "Get ready: put your phone **in another room** and keep a glass of water nearby.",
     "Pick a duration (25 min is good to start) and press **Start**. The first 10 minutes are often hard: that's normal, it passes.",
     "Another idea pops into your head? **Write it in the box below** (your \"parking list\") so you don't forget it, then go back to work. You'll deal with it later.",
