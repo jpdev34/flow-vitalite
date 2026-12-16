@@ -2,7 +2,7 @@
    Contenu : data/<langue>/*.json. Données de l'utilisateur : localStorage de l'appareil, jamais envoyées. */
 (function () {
   'use strict';
-  var APP_VERSION = '0.5.7';
+  var APP_VERSION = '0.5.8';
   var SITE = { url: 'https://jpdev34.github.io/flow-vitalite/', editeur: 'JPdev34', contact: 'jptdev34@gmail.com', dons: 'https://ko-fi.com/jpdev34', site: 'https://jpdev34.github.io/' };
   var KEY = 'fv-donnees', LANGS = ['fr', 'en', 'es'], LANG = 'fr';
   var FILES = ['ui', 'programme', 'techniques', 'respirations', 'sommeil', 'manger', 'recettes', 'bouger', 'fiches', 'liens', 'mental'];

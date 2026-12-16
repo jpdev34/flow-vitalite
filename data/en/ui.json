@@ -176,9 +176,9 @@
   "la_serie_etait": "The right answer was",
   "je_me_suis_evade": "My mind wandered",
   "evasions": "wanderings",
-  "mon_but": "My precise goal for this block",
+  "mon_but": "What I want to finish (just 1 thing)",
   "mon_but_ph": "E.g.: write the introduction of my report",
-  "liste_parking": "My parking list (distracting ideas, for later)",
+  "liste_parking": "My parking list: ideas that pop into my head, to look at later",
   "liste_parking_ph": "An idea pops up? Write it here and go back to your task.",
   "bloc_fini": "Block finished! Stand up, move for 5 min, drink a glass of water.",
   "bloc_arrete": "Block stopped.",
@@ -942,12 +942,13 @@
    "technique": "pointfixe"
   },
   "bloc": {
-   "intro": "A timer to work **on one single task**, with your parking list to note distracting ideas instead of following them.",
+   "intro": "The goal: work **on one single thing** for a set time, without getting distracted.",
    "etapes": [
-    "Write your precise goal (not \"revise\", but \"do the 10 cards for chapter 3\").",
-    "Phone in another room, glass of water, key phrase.",
-    "Start the timer. The first 10 minutes are often hard: that's the struggle phase, it's normal.",
-    "An idea pops up? Write it on the parking list and come back. At the end: 5-minute active break."
+    "Write down what you want to finish, **precisely**. Not \"revise\", but \"do the 10 cards for chapter 3\".",
+    "Get ready: put your phone **in another room** and keep a glass of water nearby.",
+    "Pick a duration (25 min is good to start) and press **Start**. The first 10 minutes are often hard: that's normal, it passes.",
+    "Another idea pops into your head? **Write it in the box below** (your \"parking list\") so you don't forget it, then go back to work. You'll deal with it later.",
+    "When the timer rings: take a **5-minute break** moving around (walk, stretch, drink water). No screens."
    ],
    "technique": "bloc25"
   },

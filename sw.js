@@ -1,5 +1,5 @@
 /* Version du cache : à changer à chaque publication pour déclencher la mise à jour. */
-const VERSION = 'flow-vitalite-0.5.7';
+const VERSION = 'flow-vitalite-0.5.8';
 const FILES = ['ui', 'programme', 'techniques', 'respirations', 'sommeil', 'manger', 'recettes', 'bouger', 'fiches', 'liens', 'mental'];
 const DATA = FILES.map(f => './data/fr/' + f + '.json').concat(FILES.map(f => './data/en/' + f + '.json')).concat(FILES.map(f => './data/es/' + f + '.json'));
 const SHELL = ['./', './index.html', './app.css', './app.js', './dessins.js', './manifest.webmanifest', './icons/qr.svg',

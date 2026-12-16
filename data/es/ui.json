@@ -176,9 +176,9 @@
   "la_serie_etait": "La respuesta correcta era",
   "je_me_suis_evade": "Me he distraído",
   "evasions": "distracciones",
-  "mon_but": "Mi objetivo concreto para este bloque",
+  "mon_but": "Lo que quiero terminar (1 sola cosa)",
   "mon_but_ph": "Ej.: escribir la introducción de mi trabajo",
-  "liste_parking": "Mi lista de aparcamiento (las ideas parásitas, para después)",
+  "liste_parking": "Mi lista de aparcamiento: las ideas que se me pasan por la cabeza, para después",
   "liste_parking_ph": "¿Se te pasa una idea por la cabeza? Apúntala aquí y vuelve a tu tarea.",
   "bloc_fini": "¡Bloque terminado! Levántate, muévete 5 min, bebe un vaso de agua.",
   "bloc_arrete": "Bloque parado.",
@@ -942,12 +942,13 @@
    "technique": "pointfixe"
   },
   "bloc": {
-   "intro": "Un temporizador para trabajar **en una sola tarea**, con tu lista de aparcamiento para apuntar las ideas parásitas en lugar de seguirlas.",
+   "intro": "El objetivo: trabajar **en una sola cosa** durante un tiempo fijo, sin distraerte.",
    "etapes": [
-    "Escribe tu objetivo concreto (no «estudiar», sino «hacer las 10 tarjetas del tema 3»).",
-    "Móvil en otra habitación, vaso de agua, frase clave.",
-    "Pon el temporizador. Los 10 primeros minutos suelen ser duros: es la fase de lucha, es normal.",
-    "¿Se te pasa una idea? Apúntala en la lista de aparcamiento y vuelve. Al final: pausa activa de 5 minutos."
+    "Escribe lo que quieres terminar, **con precisión**. No «estudiar», sino «hacer las 10 tarjetas del tema 3».",
+    "Prepárate: deja el móvil **en otra habitación** y ten un vaso de agua cerca.",
+    "Elige una duración (25 min está bien para empezar) y pulsa **Empezar**. Los 10 primeros minutos suelen ser difíciles: es normal, se pasa.",
+    "¿Te viene otra idea a la cabeza? **Escríbela en el recuadro de abajo** (tu «lista de aparcamiento») para no olvidarla y vuelve al trabajo. Te ocuparás de ella después.",
+    "Cuando suene el temporizador: haz **5 minutos de pausa** moviéndote (camina, estírate, bebe agua). Sin pantallas."
    ],
    "technique": "bloc25"
   },
